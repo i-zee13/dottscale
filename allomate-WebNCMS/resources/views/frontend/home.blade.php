@@ -571,18 +571,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <section class="py-4 md:py-10 IDMELHLKGP4KI8K1" style="order:{{ $so('about') }}">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon1 z-[10]">
+        <div class="relative flex flex-col gap-3 md:block">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="hidden md:inline-flex plus-icon1 z-[10]">
                 <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
             </svg>
-            <figure> <img width="1200" height="800" src="{{ $aboutImg }}" alt="{{ $aboutHeading }}" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]" style="object-position:22% center"></figure>
-            <div class="absolute bottom-[30px] right-0 sm:right-[10px] md:right-[30px] w-full sm:w-[50%] lg:w-[40%] p-3 md:p-6 bg-black/55 sm:bg-black/60 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] backdrop-blur-[20px] sm:backdrop-blur-[40px] rounded-[6px] IDMELHLKGT9FEAJ2">
-                <div class="min-h-[250px] md:min-h-[300px] flex flex-col justify-between items-start">
+            <figure class="m-0">
+                <img width="1200" height="800" src="{{ $aboutImg }}" alt="{{ $aboutHeading }}" class="w-full h-[260px] sm:h-[360px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]" style="object-position:22% center">
+            </figure>
+            <div class="relative md:absolute md:bottom-[30px] md:right-[30px] w-full md:w-[50%] lg:w-[40%] p-4 md:p-6 bg-bodybg/10 md:bg-black/60 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] backdrop-blur-[30px] md:backdrop-blur-[40px] rounded-[6px] IDMELHLKGT9FEAJ2">
+                <div class="flex flex-col justify-between items-start md:min-h-[300px]">
                     <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px] IDMELHLKGTZ46X23">
                         <p data-raw-content="true"> <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex">
                                 <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
                             </svg> {{ $aboutEyebrow }}</p>
                     </div>
-                    <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3 sm:mb-5 flex">{{ $aboutHeading }}</h2>
+                    <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3 sm:mb-5 flex">{{ $aboutHeading }}</h2>
                     <p data-raw-content="true" class="font-secondary font-normal text-sm md:text-base text-bodybg/70 mb-3 md:mb-4">{{ $aboutParagraph }}</p>
                     <ul class="font-secondary text-xs sm:text-sm text-bodybg/70 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 mb-3 md:mb-5 list-disc pl-5 w-full">
                         @foreach($aboutList as $item)
@@ -714,9 +717,9 @@ document.addEventListener('DOMContentLoaded', function () {
                     </div>
                 </div>
                 <div class="w-full md:w-8/12 relative">
-                    <figure class="float-right relative overflow-hidden" style="-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect;">
-                        <img id="horizon-preview-img" width="864" height="1152" src="/images/horizon-vr-closeup.jpg?v=5" alt="Nothing Stays the Same" class="w-full h-full sm:h-[400px] md:h-[550px] xl:h-[700px] 2xl:h-[830px] object-cover object-top" style="object-position:68% 12%; transform:scale(1.22); transform-origin:65% 18%;">
-                        <div class="pointer-events-none absolute inset-0" style="background:linear-gradient(90deg,#080501 0%,rgba(8,5,1,0.65) 16%,rgba(8,5,1,0.15) 38%,transparent 55%),linear-gradient(180deg,transparent 58%,rgba(8,5,1,0.5) 84%,#080501 100%);"></div>
+                    <figure class="float-right relative overflow-hidden" style="-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect;">
+                        <img id="horizon-preview-img" width="864" height="1152" src="/images/horizon-vr-closeup.jpg?v=6" alt="Nothing Stays the Same" class="w-full h-full sm:h-[400px] md:h-[550px] xl:h-[700px] 2xl:h-[830px] object-cover object-top" style="object-position:58% 14%; transform:scale(1.18); transform-origin:55% 20%; filter:brightness(1.12) contrast(1.06) saturate(1.08);">
+                        <div class="pointer-events-none absolute inset-0" style="background:linear-gradient(90deg,#080501 0%,rgba(8,5,1,0.35) 10%,rgba(8,5,1,0.08) 28%,transparent 42%),linear-gradient(180deg,transparent 58%,rgba(8,5,1,0.45) 84%,#080501 100%);"></div>
                     </figure>
                 </div>
             </div>
