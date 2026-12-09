@@ -594,8 +594,8 @@ document.addEventListener('DOMContentLoaded', function () {
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3 md:mb-5">{{ $proofIntro }}</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 m-auto">
-            <div class="h-auto md:h-[500px] order-2 md:order-1">
-                <div class="h-auto md:h-[200px] mb-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+            <div class="h-auto md:h-[500px] order-1 flex flex-col gap-3">
+                <div class="h-auto md:h-[200px] justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                     <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatLeftTitle }}</h2>
                     <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatLeftText }}</p>
@@ -604,7 +604,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <img src="{{ $proofLeftImg }}" alt="Modern yellow architecture" class="w-full h-full object-cover" style="object-position:center 72%" width="800" height="1200">
                 </div>
             </div>
-            <div class="h-auto sm:h-[230px] md:h-[500px] order-1 md:order-2">
+            <div class="h-auto sm:h-[230px] md:h-[500px] order-3 md:order-2">
                 <div class="relative flex flex-col justify-between h-full rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] transition duration-300">
                     <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-white font-semibold">{{ $proofMidTitle }}</h3>
                     <div>
@@ -615,8 +615,8 @@ document.addEventListener('DOMContentLoaded', function () {
                     </div>
                 </div>
             </div>
-            <div class="h-auto md:h-[500px] order-3">
-                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px] mb-3">
+            <div class="h-auto md:h-[500px] order-2 md:order-3 flex flex-col-reverse md:flex-col gap-3">
+                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px]">
                     <img src="{{ $proofRightImg }}" alt="Celebrating digital growth results" class="w-full h-full object-cover" style="object-position:center 38%" width="1200" height="1600">
                 </div>
                 <div class="h-auto md:h-[200px] justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
