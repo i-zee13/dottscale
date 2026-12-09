@@ -1141,8 +1141,16 @@ body {
   height: 220px;
 }
 
+.h-\[240px\] {
+  height: 240px;
+}
+
 .h-\[24px\] {
   height: 24px;
+}
+
+.h-\[260px\] {
+  height: 260px;
 }
 
 .h-\[26px\] {
@@ -1233,14 +1241,6 @@ body {
   height: 100vh;
 }
 
-.h-\[240px\] {
-  height: 240px;
-}
-
-.h-\[260px\] {
-  height: 260px;
-}
-
 .max-h-\[250px\] {
   max-height: 250px;
 }
@@ -1251,6 +1251,10 @@ body {
 
 .min-h-\[150px\] {
   min-height: 150px;
+}
+
+.min-h-\[220px\] {
+  min-height: 220px;
 }
 
 .min-h-\[230px\] {
@@ -1283,10 +1287,6 @@ body {
 
 .min-h-screen {
   min-height: 100vh;
-}
-
-.min-h-\[220px\] {
-  min-height: 220px;
 }
 
 .w-1\.5 {
@@ -1369,6 +1369,10 @@ body {
   width: 90;
 }
 
+.w-\[90px\] {
+  width: 90px;
+}
+
 .w-auto {
   width: auto;
 }
@@ -1384,10 +1388,6 @@ body {
 
 .w-screen {
   width: 100vw;
-}
-
-.w-\[90px\] {
-  width: 90px;
 }
 
 .max-w-2xl {
@@ -1768,10 +1768,6 @@ body {
   background-color: rgb(0 0 0 / 0.5);
 }
 
-.bg-black\/55 {
-  background-color: rgb(0 0 0 / 0.55);
-}
-
 .bg-bodybg {
   --tw-bg-opacity: 1;
   background-color: rgb(246 246 246 / var(--tw-bg-opacity, 1));
@@ -1930,16 +1926,16 @@ body {
   padding: 12px;
 }
 
+.p-\[14px\] {
+  padding: 14px;
+}
+
 .p-\[15px\] {
   padding: 15px;
 }
 
 .p-\[20px\] {
   padding: 20px;
-}
-
-.p-\[14px\] {
-  padding: 14px;
 }
 
 .px-0 {
@@ -2050,6 +2046,10 @@ body {
   padding-bottom: 0px;
 }
 
+.pb-2 {
+  padding-bottom: 0.5rem;
+}
+
 .pb-20 {
   padding-bottom: 5rem;
 }
@@ -2136,10 +2136,6 @@ body {
 
 .pt-\[5px\] {
   padding-top: 5px;
-}
-
-.pb-2 {
-  padding-bottom: 0.5rem;
 }
 
 .text-left {
@@ -5763,6 +5759,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     margin-bottom: 15px;
   }
 
+  .sm\:me-8 {
+    margin-inline-end: 2rem;
+  }
+
   .sm\:mr-10 {
     margin-right: 2.5rem;
   }
@@ -5777,10 +5777,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .sm\:mt-3 {
     margin-top: 0.75rem;
-  }
-
-  .sm\:me-8 {
-    margin-inline-end: 2rem;
   }
 
   .sm\:block {
@@ -5807,12 +5803,20 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     height: 280px;
   }
 
+  .sm\:h-\[288px\] {
+    height: 288px;
+  }
+
   .sm\:h-\[320px\] {
     height: 320px;
   }
 
   .sm\:h-\[350px\] {
     height: 350px;
+  }
+
+  .sm\:h-\[360px\] {
+    height: 360px;
   }
 
   .sm\:h-\[38px\] {
@@ -5841,14 +5845,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .sm\:h-\[60px\] {
     height: 60px;
-  }
-
-  .sm\:h-\[288px\] {
-    height: 288px;
-  }
-
-  .sm\:h-\[360px\] {
-    height: 360px;
   }
 
   .sm\:min-h-\[350px\] {
@@ -5913,10 +5909,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .sm\:rounded-\[6px\] {
     border-radius: 6px;
-  }
-
-  .sm\:bg-black\/60 {
-    background-color: rgb(0 0 0 / 0.6);
   }
 
   .sm\:bg-bodybg\/10 {
@@ -6054,6 +6046,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     position: absolute;
   }
 
+  .md\:bottom-\[30px\] {
+    bottom: 30px;
+  }
+
   .md\:left-\[30px\] {
     left: 30px;
   }
@@ -6072,10 +6068,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .md\:top-5 {
     top: 1.25rem;
-  }
-
-  .md\:bottom-\[30px\] {
-    bottom: 30px;
   }
 
   .md\:order-1 {
@@ -6327,6 +6319,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     width: 46px;
   }
 
+  .md\:w-\[50\%\] {
+    width: 50%;
+  }
+
   .md\:w-\[50px\] {
     width: 50px;
   }
@@ -6349,10 +6345,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .md\:w-\[85\%\] {
     width: 85%;
-  }
-
-  .md\:w-\[50\%\] {
-    width: 50%;
   }
 
   .md\:grid-cols-2 {
@@ -6480,16 +6472,32 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     padding-bottom: 15px;
   }
 
+  .md\:pb-0 {
+    padding-bottom: 0px;
+  }
+
   .md\:pb-10 {
     padding-bottom: 2.5rem;
+  }
+
+  .md\:pb-4 {
+    padding-bottom: 1rem;
   }
 
   .md\:pb-6 {
     padding-bottom: 1.5rem;
   }
 
+  .md\:pb-8 {
+    padding-bottom: 2rem;
+  }
+
   .md\:pt-0 {
     padding-top: 0px;
+  }
+
+  .md\:pt-10 {
+    padding-top: 2.5rem;
   }
 
   .md\:pt-4 {
@@ -6498,22 +6506,6 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .md\:pt-6 {
     padding-top: 1.5rem;
-  }
-
-  .md\:pb-0 {
-    padding-bottom: 0px;
-  }
-
-  .md\:pb-8 {
-    padding-bottom: 2rem;
-  }
-
-  .md\:pt-10 {
-    padding-top: 2.5rem;
-  }
-
-  .md\:pb-4 {
-    padding-bottom: 1rem;
   }
 
   .md\:text-2xl {
