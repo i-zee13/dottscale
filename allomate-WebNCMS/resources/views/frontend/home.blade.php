@@ -42,8 +42,8 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $aboutParagraph = $home?->paragraph ?? "Austin's business market is crowded and search-driven — customers decide who to call largely based on who shows up first in Google Search and Maps. We build that visibility from the ground up: a Google Business Profile that ranks, a website that converts once someone clicks, and a reputation that holds up under scrutiny. Local SEO and paid advertising work together so you're found in the moment someone's ready to hire, and every channel feeds a website built to close the deal, not just collect a visit.";
     $aboutCta = $home?->award_heading ?? 'Learn More About Us';
     $aboutEyebrow = $home?->about_eyebrow ?? 'Local to Austin';
-    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=14';
-    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=14';
+    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=15';
+    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=15';
     $aboutImg = '/images/about-local-austin.jpg?v=2';
     $stats = $homeJson($home?->stats_json ?? null, [
         ['value' => '40+', 'label' => 'Businesses helped'],
@@ -109,7 +109,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $ctaSecondary = $home?->cta_secondary_text ?? 'Explore Our Services';
     $defaultSectionOrder = [
         'hero' => 1, 'stats' => 2, 'services' => 3, 'about' => 4, 'why' => 5,
-        'process' => 6, 'proof' => 7, 'industries' => 8, 'visibility' => 9, 'cta' => 10,
+        'process' => 6, 'proof' => 7, 'industries' => 8, 'visibility' => 9, 'horizon' => 10, 'cta' => 110,
     ];
     $sectionOrder = $homeJson($home?->sections_order_json ?? null, $defaultSectionOrder);
     foreach ($defaultSectionOrder as $key => $priority) {
@@ -176,7 +176,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 
 <section id="services" class="py-5 md:py-10 home-our-services IDMEH5PS2RJVLE01" style="order:{{ $so('services') }}">
     @php
-        $svcList = ($services ?? collect())->values();
+        $svcList = ($services ?? collect())->values()->take(6)->values();
         $svc = fn ($i) => $svcList->get($i);
         $svcHref = fn ($i) => ltrim(optional($svc($i))->route ?? '#', '/');
         $arrow = '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>';
@@ -271,30 +271,6 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                     </div>
                     @endif
                 </div>
-                @if($svc(6) || $svc(7))
-                <div class="grid grid-cols-12 gap-4 sm:gap-6">
-                    @foreach([6,7] as $i)
-                    @if($svc($i))
-                    <div class="group col-span-12 sm:col-span-6">
-                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
-                            <div class="flex flex-row items-start justify-between">
-                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc($i)->service_name }}</h3>
-                                @if(!empty($svc($i)->icon))
-                                <div class="shrink-0"><img src="{{ $svc($i)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
-                                @endif
-                            </div>
-                            <div class="flex flex-row items-end justify-between">
-                                <p data-raw-content="true" class="font-secondary font-normal text-xs sm:text-sm text-bodybg/70 mr-3">{{ $svc($i)->description }}</p>
-                                <div>
-                                    <div class="w-[100px]"><a href="{{ $svcHref($i) }}" title="Learn More" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    @endif
-                    @endforeach
-                </div>
-                @endif
             </div>
         </div>
         @endif
@@ -425,9 +401,14 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 
 <section class="py-5 md:py-10" style="order:{{ $so('visibility') }}">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="relative flex flex-col md:flex-row justify-between gap-4 md:gap-8 rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
+        <div class="relative flex flex-col md:flex-row items-stretch justify-between gap-4 md:gap-8 rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
-            <div class="w-full md:w-7/12">
+            <div class="w-full md:w-5/12 order-2 md:order-1">
+                <figure class="overflow-hidden rounded-[6px] h-full min-h-[280px] md:min-h-[360px]">
+                    <img src="/images/visibility-local.webp?v=1" width="560" height="820" alt="{{ $visibilityHeading }}" class="w-full h-full object-cover object-center">
+                </figure>
+            </div>
+            <div class="w-full md:w-7/12 order-1 md:order-2 flex flex-col justify-center">
                 <div class="font-primary inline-block bg-bodybg/20 text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
                     <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $visibilityEyebrow }}</p>
                 </div>
@@ -439,17 +420,11 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                 </ul>
                 <a href="{{ ltrim($visibilityCtaLink, '/') }}" title="{{ $visibilityCtaText }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $visibilityCtaText }}</a>
             </div>
-            <div class="w-full md:w-5/12 bg-bodybg/10 border border-white/10 rounded-[6px] p-5 md:p-8 flex flex-col justify-center">
-                <div class="w-10 h-10 rounded-full bg-secondary text-primary flex items-center justify-center font-bold mb-4">◎</div>
-                <div class="font-primary text-xl text-bodybg mb-1">{{ $visibilityCardTitle }}</div>
-                <div class="font-secondary text-sm text-bodybg/70">{{ $visibilityCardSubtitle }}</div>
-                <div class="font-secondary text-sm text-bodybg/70 mt-4">{{ $visibilityCardRating }}</div>
-            </div>
         </div>
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:95" id="next-horizon-preview">
+<section class="py-5 md:py-10" style="order:{{ $so('horizon') }}" id="next-horizon-preview">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative flex flex-col justify-between h-full overflow-hidden rounded-[6px] px-3 md:px-6 pt-3 md:pt-6 bg-bodybg/5 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] backdrop-blur-[20px]">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>

@@ -1249,6 +1249,10 @@ body {
   min-height: 100vh;
 }
 
+.min-h-\[280px\] {
+  min-height: 280px;
+}
+
 .w-1\.5 {
   width: 0.375rem;
 }
@@ -2080,6 +2084,14 @@ body {
 
 .pt-\[5px\] {
   padding-top: 5px;
+}
+
+.pb-\[15px\] {
+  padding-bottom: 15px;
+}
+
+.pt-0 {
+  padding-top: 0px;
 }
 
 .text-left {
@@ -3298,8 +3310,8 @@ header .mil-frame-top .mil-logo svg,
   }
 
   header {
-    top: 5px !important;
-    padding: 5px 10px 15px;
+    top: 0 !important;
+    padding: 0 10px 15px;
   }
 
   header .mil-frame-top .mil-logo svg,
@@ -3308,7 +3320,7 @@ header .mil-frame-top .mil-logo svg,
   }
 
   .mil-menu-btn {
-    top: 5px;
+    top: 0;
     right: 9px;
   }
 
@@ -5982,6 +5994,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     top: 2.5rem;
   }
 
+  .md\:top-5 {
+    top: 1.25rem;
+  }
+
   .md\:order-1 {
     order: 1;
   }
@@ -6171,6 +6187,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     min-height: 470px;
   }
 
+  .md\:min-h-\[360px\] {
+    min-height: 360px;
+  }
+
   .md\:w-4\/12 {
     width: 33.333333%;
   }
@@ -6357,6 +6377,11 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
   .md\:py-\[110px\] {
     padding-top: 110px;
     padding-bottom: 110px;
+  }
+
+  .md\:py-\[15px\] {
+    padding-top: 15px;
+    padding-bottom: 15px;
   }
 
   .md\:pb-10 {

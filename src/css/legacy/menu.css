@@ -722,8 +722,8 @@ header .mil-frame-top .mil-logo svg,
 }
 
 header {
-	top: 5px !important;
-	padding: 5px 10px 15px;
+	top: 0 !important;
+	padding: 0 10px 15px;
 }
 
 header .mil-frame-top .mil-logo svg,
@@ -732,7 +732,7 @@ header .mil-frame-top .mil-logo svg,
 }
 
 .mil-menu-btn {
-	top: 5px;
+	top: 0;
 	right: 9px;
 }
 
