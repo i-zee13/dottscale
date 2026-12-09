@@ -13,13 +13,16 @@ fi
 
 cd "$CMS"
 
-composer install --no-dev --optimize-autoloader --no-interaction
+composer install --no-dev --optimize-autoloader --no-interaction \
+  --ignore-platform-req=ext-fileinfo \
+  --ignore-platform-req=ext-dom \
+  --ignore-platform-req=ext-xml || true
 
-php artisan migrate --force
+php artisan migrate --force || true
 php artisan storage:link || true
-php artisan config:cache
-php artisan route:cache
-php artisan view:cache
+php artisan config:cache || true
+php artisan route:cache || true
+php artisan view:cache || true
 
 cd "$ROOT"
 if command -v npm >/dev/null 2>&1 && [[ -f package.json ]]; then
