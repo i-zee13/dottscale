@@ -430,11 +430,27 @@ class WebPagesController extends Controller
     }
     public function getLatestBlogs()
     {
-        $blogs  =   Blogs::where('published', '1')->latest('blog_date')->take('3')->get();
-        foreach ($blogs as $blog) {
-            $date               =  new DateTime($blog->blog_date);
-            $blog->category     =  $blog->blog_type == 1 ? 'General' : DB::table('blog_categories')->select('service_name')->where('id', $blog->blog_category_id)->value('service_name');
-            $blog->blog_date    =  $date->format('d F Y');
+        $blogs = Blogs::where('published', '1')->latest('blog_date')->take(3)->get();
+        foreach ($blogs as $i => $blog) {
+            $date = new DateTime($blog->blog_date);
+            $category = 'General';
+            if ((int) $blog->blog_type !== 1 && \Illuminate\Support\Facades\Schema::hasTable('blog_categories') && !empty($blog->blog_category_id)) {
+                $category = DB::table('blog_categories')->where('id', $blog->blog_category_id)->value('service_name') ?: $category;
+            } elseif (!empty($blog->tags)) {
+                $category = explode(',', $blog->tags)[0];
+            }
+            $blog->category = trim($category);
+            $blog->blog_date = $date->format('d F Y');
+            $blog->sequence = $i + 1;
+            $img = $blog->cover_image ?: $blog->image;
+            if ($img && !str_starts_with($img, 'http') && !str_starts_with($img, '/')) {
+                $img = '/storage/' . ltrim($img, '/');
+            }
+            $blog->homepage_thumbnail_image = $img ?: '/images/blogs/thumbnail-blog-card-744x550.webp';
+            $blog->image = $img ?: '/images/blogs/thumbnail-blog-card200x200.jpg';
+            if (empty($blog->slug) && !empty($blog->page_slug)) {
+                $blog->slug = $blog->page_slug;
+            }
         }
         return response()->json(['blogs' => $blogs]);
     }

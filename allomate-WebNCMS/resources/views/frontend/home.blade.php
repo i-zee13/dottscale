@@ -42,8 +42,8 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $aboutParagraph = $home?->paragraph ?? "Austin's business market is crowded and search-driven — customers decide who to call largely based on who shows up first in Google Search and Maps. We build that visibility from the ground up: a Google Business Profile that ranks, a website that converts once someone clicks, and a reputation that holds up under scrutiny. Local SEO and paid advertising work together so you're found in the moment someone's ready to hire, and every channel feeds a website built to close the deal, not just collect a visit.";
     $aboutCta = $home?->award_heading ?? 'Learn More About Us';
     $aboutEyebrow = $home?->about_eyebrow ?? 'Local to Austin';
-    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=13';
-    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=13';
+    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=14';
+    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=14';
     $aboutImg = '/images/about-local-austin.jpg?v=2';
     $stats = $homeJson($home?->stats_json ?? null, [
         ['value' => '40+', 'label' => 'Businesses helped'],
@@ -574,10 +574,10 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 <section class="py-5 md:py-10 IDMEQRUU5ALEO671" style="order:104">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Insights</p>
+            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Blogs</p>
         </div>
         <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">Our Blogs</h2>
-        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Practical guides on SEO, ads, and digital growth for local businesses.</p>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore some of our latest insights.</p>
     </div>
 </section>
 <section class="py-5 md:py-10 has-latest-blogs-main IDMEQRTEKNJ4WTN4" style="order:105">
