@@ -753,7 +753,9 @@ document.addEventListener('DOMContentLoaded', function () {
     $clientLogos = \Illuminate\Support\Facades\Schema::hasTable('client_logos')
         ? \Illuminate\Support\Facades\DB::table('client_logos')->orderBy('sequence', 'ASC')->get()
         : collect();
-    $homeReviews = \App\Models\ClientReviews::where('status', 1)->get();
+    $homeReviews = \Illuminate\Support\Facades\Schema::hasTable('testimonials')
+        ? \App\Models\ClientReviews::where('status', 1)->get()
+        : collect();
 @endphp
 <section class="pt-4 pb-0 md:pt-10 md:pb-0 IDMFDSYSGNP32GC1 all-client-logos-main" style="order:100">
     <div class="container mx-auto px-3 sm:px-4">
