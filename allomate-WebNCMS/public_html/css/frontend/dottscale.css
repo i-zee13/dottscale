@@ -817,6 +817,10 @@ body {
   top: 2px;
 }
 
+.\!bottom-6 {
+  bottom: 1.5rem !important;
+}
+
 .-z-10 {
   z-index: -10;
 }
@@ -863,6 +867,14 @@ body {
 
 .z-\[99\] {
   z-index: 99;
+}
+
+.z-0 {
+  z-index: 0;
+}
+
+.z-\[3\] {
+  z-index: 3;
 }
 
 .order-1 {
@@ -1864,6 +1876,11 @@ body {
 .object-top {
   -o-object-position: top;
      object-position: top;
+}
+
+.object-right {
+  -o-object-position: right;
+     object-position: right;
 }
 
 .p-3 {

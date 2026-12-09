@@ -42,8 +42,8 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $aboutParagraph = $home?->paragraph ?? "Austin's business market is crowded and search-driven — customers decide who to call largely based on who shows up first in Google Search and Maps. We build that visibility from the ground up: a Google Business Profile that ranks, a website that converts once someone clicks, and a reputation that holds up under scrutiny. Local SEO and paid advertising work together so you're found in the moment someone's ready to hire, and every channel feeds a website built to close the deal, not just collect a visit.";
     $aboutCta = $home?->award_heading ?? 'Learn More About Us';
     $aboutEyebrow = $home?->about_eyebrow ?? 'Local to Austin';
-    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=15';
-    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=15';
+    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-orange-source.jpg') . '?v=16';
+    $mobileImg = $homeImg($home?->mobile_img, '/images/hero-orange-source.jpg') . '?v=16';
     $aboutImg = '/images/about-local-austin.jpg?v=2';
     $stats = $homeJson($home?->stats_json ?? null, [
         ['value' => '40+', 'label' => 'Businesses helped'],
@@ -137,22 +137,67 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 @endif
 
 <div class="home-sections-stack" style="display:flex;flex-direction:column;">
+@php
+    $heroSlides = [
+        [
+            'img' => '/images/hero-slide-1.jpg?v=27',
+            'eyebrow' => 'Local SEO · Austin',
+            'heading' => 'Get found where Austin customers search',
+            'text' => 'Local SEO, Google Business Profile, and Maps rankings that put your business in front of ready-to-buy customers.',
+            'cta1' => $heroCtaPrimary,
+            'cta1_href' => '/contact-us',
+            'cta2' => 'Local SEO',
+            'cta2_href' => '#services',
+        ],
+        [
+            'img' => '/images/hero-slide-2.jpg?v=27',
+            'eyebrow' => 'PPC · Web · Growth',
+            'heading' => 'Ads and websites that turn clicks into clients',
+            'text' => 'Google Ads, conversion-focused web design, and AI automation — built so traffic becomes calls, leads, and revenue.',
+            'cta1' => 'Book Your Free Strategy Call',
+            'cta1_href' => '/contact-us',
+            'cta2' => 'Our Services',
+            'cta2_href' => '#services',
+        ],
+        [
+            'img' => '/images/hero-slide-3.jpg?v=27',
+            'eyebrow' => 'Branding · Social · Reputation',
+            'heading' => 'Stand out in a crowded Austin market',
+            'text' => 'Brand identity, social media, and reputation management that make your business look as strong as it performs.',
+            'cta1' => 'Get a Free Strategy Call',
+            'cta1_href' => '/contact-us',
+            'cta2' => 'Explore Services',
+            'cta2_href' => '#services',
+        ],
+    ];
+@endphp
 <section class="z-[1] min-h-screen flex items-center relative IDMEJHT2SVHL8J813 IDMEJIKW527FZEE0" style="order:{{ $so('hero') }}">
-    <div class="relative w-full">
-        <figure class="overflow-hidden hidden sm:block"><img width="1504" height="579" src="{{ $desktopImg }}" alt="{{ $heroHeading }}" title="{{ $heroHeading }}" class="w-full h-screen object-cover"></figure>
-        <figure class="overflow-hidden block sm:hidden"><img width="480" height="768" src="{{ $mobileImg }}" alt="{{ $heroHeading }}" title="{{ $heroHeading }}" class="w-full h-screen object-cover"></figure>
-        <div class="container mx-auto px-3 sm:px-4">
-            <div class="absolute top-0 bottom-0 right-auto m-auto flex items-center justify-center">
-                <div class="mr-3">
-                    <div class="text-bodybg bg-black/45 border border-white/15 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] rounded-[6px] backdrop-blur-[30px] p-[20px] sm:p-10 w-full md:w-[790px] IDMEJHT2T0ABEI714 IDMEJIKW56QW3HA1">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
-                            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
-                        </svg>
-                        <h1 data-raw-content="true" class="leading-none text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] xl:text-[46px] font-primary font-bold text-white uppercase mb-3 md:mb-5">{!! nl2br(e($heroHeading)) !!}</h1>
-                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg mb-2 md:mb-4 opacity-70">{!! nl2br(e($heroParagraph)) !!}</p>
-                        <div class="flex flex-wrap gap-3">
-                            <a href="/contact-us" title="{{ $heroCtaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300 ease-in-out IDMEJHT2TC8SMUO15 IDMEJIKW5BV7LFG2">{{ $heroCtaPrimary }}</a>
-                            <a href="#services" title="{{ $heroCtaSecondary }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300 ease-in-out">{{ $heroCtaSecondary }}</a>
+    <div class="relative w-full h-screen overflow-hidden bg-[#080501]">
+        <div class="swiper heroSwiper absolute inset-0 h-full w-full z-0">
+            <div class="swiper-wrapper">
+                @foreach($heroSlides as $slide)
+                <div class="swiper-slide hero-panel">
+                    <div class="hero-panel-media">
+                        <img width="1920" height="1080" src="{{ $slide['img'] }}" alt="{{ $slide['heading'] }}" title="{{ $slide['heading'] }}">
+                    </div>
+                    <div class="pointer-events-none absolute inset-0 z-[1] hero-fog"></div>
+                </div>
+                @endforeach
+            </div>
+            <div class="swiper-pagination hero-swiper-pagination !bottom-6 z-[3]"></div>
+        </div>
+        <div class="absolute inset-0 z-[2] flex items-center pointer-events-none">
+            <div class="container mx-auto px-3 sm:px-4">
+                <div id="heroPersistentCard" class="pointer-events-auto text-bodybg bg-black/45 border border-white/15 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] rounded-[6px] backdrop-blur-[30px] p-[20px] sm:p-10 w-full md:w-[790px]">
+                    <div class="hero-copy">
+                        <div class="hero-eyebrow font-primary inline-block bg-bodybg/20 text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> <span id="heroEyebrowText">{{ $heroSlides[0]['eyebrow'] }}</span>
+                        </div>
+                        <h1 id="heroHeadingText" class="hero-heading leading-none text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] xl:text-[46px] font-primary font-bold text-white uppercase mb-3 md:mb-5">{{ $heroSlides[0]['heading'] }}</h1>
+                        <p id="heroBodyText" class="hero-text font-secondary font-normal text-sm sm:text-base text-bodybg mb-2 md:mb-4 opacity-70">{{ $heroSlides[0]['text'] }}</p>
+                        <div class="hero-ctas flex flex-wrap gap-3">
+                            <a id="heroCta1" href="{{ $heroSlides[0]['cta1_href'] }}" title="{{ $heroSlides[0]['cta1'] }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300 ease-in-out">{{ $heroSlides[0]['cta1'] }}</a>
+                            <a id="heroCta2" href="{{ $heroSlides[0]['cta2_href'] }}" title="{{ $heroSlides[0]['cta2'] }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300 ease-in-out">{{ $heroSlides[0]['cta2'] }}</a>
                         </div>
                     </div>
                 </div>
@@ -160,13 +205,212 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         </div>
     </div>
 </section>
+<style>
+.heroSwiper .swiper-pagination-bullet{background:#fff;opacity:.45}
+.heroSwiper .swiper-pagination-bullet-active{background:#FFB237;opacity:1}
+.heroSwiper,
+.heroSwiper .swiper-wrapper,
+.heroSwiper .hero-panel{
+  height:100%;
+  width:100%;
+}
+.hero-panel{position:relative;background:#080501;overflow:hidden}
+.hero-panel-media{
+  position:absolute;inset:0;z-index:0;
+  background:#080501;
+}
+.hero-panel-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:100% center;
+  display:block;
+}
+.hero-fog{
+  background:
+    linear-gradient(180deg,#080501 0%,#080501 10%,rgba(8,5,1,.95) 16%,rgba(8,5,1,.55) 26%,transparent 38%),
+    linear-gradient(0deg,#080501 0%,#080501 10%,rgba(8,5,1,.95) 16%,rgba(8,5,1,.55) 26%,transparent 38%),
+    linear-gradient(90deg,#080501 0%,#080501 36%,rgba(8,5,1,.92) 50%,rgba(8,5,1,.4) 66%,transparent 82%),
+    radial-gradient(80% 65% at 82% 50%,transparent 32%,rgba(8,5,1,.22) 68%,rgba(8,5,1,.55) 100%);
+}
+#heroPersistentCard{opacity:1}
+#heroPersistentCard .hero-eyebrow,
+#heroPersistentCard .hero-text,
+#heroPersistentCard .hero-ctas{
+  opacity:0;
+  transform:translateX(-20px);
+}
+#heroPersistentCard .hero-word{
+  opacity:0;
+  transform:translateX(-28px);
+  filter:blur(6px);
+  display:inline-block;
+}
+#heroPersistentCard.is-ready .hero-eyebrow{
+  opacity:1;transform:translateX(0);
+  transition:opacity .4s ease .08s, transform .5s cubic-bezier(.22,1,.36,1) .08s;
+}
+#heroPersistentCard.is-ready .hero-word{
+  opacity:1;transform:translateX(0);filter:blur(0);
+  transition:opacity .45s ease, transform .55s cubic-bezier(.22,1,.36,1), filter .55s ease;
+  transition-delay:calc(.18s + var(--i) * .06s);
+}
+#heroPersistentCard.is-ready .hero-text{
+  opacity:1;transform:translateX(0);
+  transition:opacity .45s ease .55s, transform .55s cubic-bezier(.22,1,.36,1) .55s;
+}
+#heroPersistentCard.is-ready .hero-ctas{
+  opacity:1;transform:translateX(0);
+  transition:opacity .45s ease .7s, transform .55s cubic-bezier(.22,1,.36,1) .7s;
+}
+.svc-hover-card{
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+  cursor:pointer;
+}
+.svc-hover-card h3,
+.svc-hover-card h4,
+.svc-hover-card p,
+.svc-hover-card img,
+.svc-hover-card .text-secondary,
+.svc-hover-card .plus-icon2,
+.svc-hover-card>div>a,
+.svc-hover-card a.group{
+  transition:color .35s ease,opacity .35s ease,background .35s ease,filter .35s ease,fill .35s ease;
+}
+.svc-hover-card:hover{
+  background:#FFB237!important;
+  border-color:#FFB237!important;
+  box-shadow:none!important;
+  transform:translateY(-4px);
+}
+.svc-hover-card:hover h3,
+.svc-hover-card:hover h4,
+.svc-hover-card:hover p,
+.svc-hover-card:hover .text-secondary{
+  color:#fff!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover .plus-icon2{
+  color:#fff!important;
+  fill:#fff!important;
+}
+.svc-hover-card:hover img{
+  filter:brightness(0) invert(1)!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover a.group{
+  background:#080501!important;
+}
+.svc-hover-card:hover a.group svg{
+  color:#FFB237!important;
+  fill:#FFB237!important;
+}
+.faq .faq-item{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  transition:border-color .35s ease;
+}
+.faq .faq-item::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#FFB237;
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .45s cubic-bezier(.22,1,.36,1);
+  z-index:0;
+  pointer-events:none;
+}
+.faq .faq-item:hover::before,
+.faq .faq-item.active:hover::before{
+  transform:scaleX(1);
+}
+.faq .faq-item:hover{
+  border-color:#FFB237!important;
+}
+.faq .faq-item > *{
+  position:relative;
+  z-index:1;
+}
+.faq .faq-item:hover .faq-question,
+.faq .faq-item:hover .faq-question svg,
+.faq .faq-item:hover .faq-content p{
+  color:#fff!important;
+  transition:color .3s ease;
+}
+.faq .faq-question,
+.faq .faq-content p{
+  transition:color .3s ease;
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    if (typeof Swiper === 'undefined') return;
+    var slides = @json($heroSlides);
+    var card = document.getElementById('heroPersistentCard');
+    var eyebrow = document.getElementById('heroEyebrowText');
+    var heading = document.getElementById('heroHeadingText');
+    var body = document.getElementById('heroBodyText');
+    var cta1 = document.getElementById('heroCta1');
+    var cta2 = document.getElementById('heroCta2');
+    var lastIndex = 0;
+
+    function renderHeading(text) {
+        var words = String(text || '').trim().split(/\s+/);
+        heading.innerHTML = words.map(function (w, i) {
+            return '<span class="hero-word" style="--i:' + i + '">' + w + '</span>' + (i < words.length - 1 ? ' ' : '');
+        }).join('');
+    }
+
+    function applySlide(i, animate) {
+        var s = slides[i];
+        if (!s || !card) return;
+        if (animate) card.classList.remove('is-ready');
+        eyebrow.textContent = s.eyebrow;
+        renderHeading(s.heading);
+        body.textContent = s.text;
+        cta1.textContent = s.cta1;
+        cta1.href = s.cta1_href;
+        cta1.title = s.cta1;
+        cta2.textContent = s.cta2;
+        cta2.href = s.cta2_href;
+        cta2.title = s.cta2;
+        requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+                card.classList.add('is-ready');
+            });
+        });
+    }
+
+    renderHeading(slides[0].heading);
+    card.classList.add('is-ready');
+
+    new Swiper('.heroSwiper', {
+        loop: true,
+        effect: 'fade',
+        fadeEffect: { crossFade: true },
+        autoplay: { delay: 5200, disableOnInteraction: false },
+        speed: 900,
+        pagination: { el: '.hero-swiper-pagination', clickable: true },
+        on: {
+            slideChange: function () {
+                var i = this.realIndex;
+                if (i === lastIndex) return;
+                lastIndex = i;
+                applySlide(i, true);
+            }
+        }
+    });
+});
+</script>
 
 <section class="py-5 md:py-8" style="order:{{ $so('stats') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
             @foreach($stats as $stat)
             <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6 text-center">
-                <div class="font-primary text-2xl md:text-4xl font-bold text-bodybg mb-1">{{ $stat['value'] ?? '' }}</div>
+                <div class="font-primary text-2xl md:text-4xl font-bold text-secondary mb-1">{{ $stat['value'] ?? '' }}</div>
                 <p class="font-secondary text-xs sm:text-sm text-bodybg/70 m-0">{{ $stat['label'] ?? '' }}</p>
             </div>
             @endforeach
@@ -192,7 +436,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         <div class="grid grid-cols-12 gap-4 sm:gap-6">
             @if($svc(0))
             <div class="group col-span-12 xl:col-span-3">
-                <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] text-bodybg flex flex-wrap justify-start content-between text-sm h-full p-[15px] md:p-6 rounded-[6px] space-y-4">
+                <div class="svc-hover-card bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] text-bodybg flex flex-wrap justify-start content-between text-sm h-full p-[15px] md:p-6 rounded-[6px] space-y-4">
                     <div class="w-full">
                         <div class="flex justify-between items-start">
                             <div>
@@ -215,7 +459,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                     @foreach([1,2,3] as $i)
                     @if($svc($i))
                     <div class="group col-span-12 md:col-span-4">
-                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                        <div class="svc-hover-card min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
                             <div class="flex flex-row items-start justify-between">
                                 <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc($i)->service_name }}</h3>
                                 @if(!empty($svc($i)->icon))
@@ -236,7 +480,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                 <div class="grid grid-cols-12 gap-4 sm:gap-6 mb-4 md:mb-6">
                     @if($svc(4))
                     <div class="group col-span-12 sm:col-span-6 md:col-span-8">
-                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                        <div class="svc-hover-card min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
                             <div class="flex flex-row items-start justify-between">
                                 <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc(4)->service_name }}</h3>
                                 @if(!empty($svc(4)->icon))
@@ -254,7 +498,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                     @endif
                     @if($svc(5))
                     <div class="group col-span-12 sm:col-span-6 md:col-span-4">
-                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                        <div class="svc-hover-card min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
                             <div class="flex flex-row items-start justify-between">
                                 <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc(5)->service_name }}</h3>
                                 @if(!empty($svc(5)->icon))
@@ -329,7 +573,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-4 md:mb-7">{{ $processHeading }}</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
             @foreach($processItems as $item)
-            <div class="relative bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6">
+            <div class="svc-hover-card relative bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <div class="text-secondary font-primary text-sm mb-2">{{ $item['n'] ?? '' }}</div>
                 <h3 data-raw-content="true" class="font-primary text-lg font-semibold text-bodybg mb-2">{{ $item['title'] ?? '' }}</h3>
