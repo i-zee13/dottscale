@@ -343,6 +343,21 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 .faq .faq-content p{
   transition:color .3s ease;
 }
+@media (min-width:1024px){
+  .proof-bento{
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows:200px 1fr;
+    height:500px;
+    grid-template-areas:
+      "statL mid imgR"
+      "imgL mid statR";
+  }
+  .proof-stat-left{grid-area:statL;order:unset!important}
+  .proof-img-left{grid-area:imgL;order:unset!important;height:100%}
+  .proof-mid{grid-area:mid;order:unset!important;height:100%}
+  .proof-img-right{grid-area:imgR;order:unset!important;height:100%}
+  .proof-stat-right{grid-area:statR;order:unset!important}
+}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -593,19 +608,25 @@ document.addEventListener('DOMContentLoaded', function () {
             <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-1.5 md:mb-3">{{ $proofHeading }}</h2>
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3 md:mb-5">{{ $proofIntro }}</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 m-auto">
-            <div class="h-auto md:h-[500px] order-1 flex flex-col gap-3">
-                <div class="h-auto md:h-[200px] justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
-                    <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatLeftTitle }}</h2>
-                    <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatLeftText }}</p>
-                </div>
-                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px] bg-[#FFB237]">
-                    <img src="{{ $proofLeftImg }}" alt="Modern yellow architecture" class="w-full h-full object-cover" style="object-position:center 72%" width="800" height="1200">
-                </div>
+        <div class="proof-bento grid grid-cols-1 gap-3 md:gap-6 m-auto">
+            <div class="proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatLeftTitle }}</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatLeftText }}</p>
             </div>
-            <div class="h-auto sm:h-[230px] md:h-[500px] order-3 md:order-2">
-                <div class="relative flex flex-col justify-between h-full rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] transition duration-300">
+            <div class="proof-img-left order-2 relative w-full h-[288px] overflow-hidden rounded-[6px] bg-[#FFB237]">
+                <img src="{{ $proofLeftImg }}" alt="Modern yellow architecture" class="w-full h-full object-cover" style="object-position:center 72%" width="800" height="1200">
+            </div>
+            <div class="proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatRightTitle }}</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatRightText }}</p>
+            </div>
+            <div class="proof-img-right order-4 relative w-full h-[288px] overflow-hidden rounded-[6px]">
+                <img src="{{ $proofRightImg }}" alt="Celebrating digital growth results" class="w-full h-full object-cover" style="object-position:center 38%" width="1200" height="1600">
+            </div>
+            <div class="proof-mid order-5">
+                <div class="relative flex flex-col justify-between h-full min-h-[230px] rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] transition duration-300">
                     <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-white font-semibold">{{ $proofMidTitle }}</h3>
                     <div>
                         <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">{{ $proofMidText }}</p>
@@ -613,16 +634,6 @@ document.addEventListener('DOMContentLoaded', function () {
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
                         </a>
                     </div>
-                </div>
-            </div>
-            <div class="h-auto md:h-[500px] order-2 md:order-3 flex flex-col-reverse md:flex-col gap-3">
-                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px]">
-                    <img src="{{ $proofRightImg }}" alt="Celebrating digital growth results" class="w-full h-full object-cover" style="object-position:center 38%" width="1200" height="1600">
-                </div>
-                <div class="h-auto md:h-[200px] justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
-                    <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatRightTitle }}</h2>
-                    <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatRightText }}</p>
                 </div>
             </div>
         </div>
