@@ -538,8 +538,8 @@
                             $('.all-client-logos').empty();
                             response.data.forEach(item => {
                                 $('.all-client-logos').append(`
-                                <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 sm:me-8">
-                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-90 brightness-0 invert">
+                                <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[140px] md:w-[160px] px-2 sm:px-3 me-2 sm:me-6">
+                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="client-logo-img max-h-[36px] sm:max-h-[52px] md:max-h-[60px] max-w-[92px] sm:max-w-full w-auto h-auto object-contain opacity-90">
                                 </div>
                             `);
                             });

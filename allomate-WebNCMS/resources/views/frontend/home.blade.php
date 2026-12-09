@@ -365,6 +365,34 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 .faq .faq-content p{
   transition:color .3s ease;
 }
+.client-logos-marquee .client-logo-img{
+  display:block;
+  mix-blend-mode:normal;
+  filter:none!important;
+  background:transparent!important;
+  max-width:100%;
+  height:auto;
+}
+.client-logos-marquee .marquee__track > div{
+  min-width:100px;
+  width:100px;
+  flex:0 0 100px;
+  box-sizing:border-box;
+}
+@media (min-width:640px){
+  .client-logos-marquee .marquee__track > div{
+    min-width:140px;
+    width:140px;
+    flex-basis:140px;
+  }
+}
+@media (min-width:768px){
+  .client-logos-marquee .marquee__track > div{
+    min-width:160px;
+    width:160px;
+    flex-basis:160px;
+  }
+}
 @media (min-width:1024px){
   .proof-bento{
     grid-template-columns:1fr 1fr 1fr;
@@ -769,13 +797,13 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
         </div>
         @if($clientLogos->count())
-        <div class="grid place-content-center pb-4 md:pb-8">
+        <div class="grid place-content-center pb-4 md:pb-8 client-logos-marquee">
             <div class="overflow-hidden relative [mask-image:linear-gradient(to_right,hsl(0_0%_0%/0),hsl(0_0%_0%/1)_10%,hsl(0_0%_0%/1)_90%,hsl(0_0%_0%/0))]">
-                <div class="flex w-full marquee__ctn">
-                    <div class="flex marquee__track all-client-logos">
+                <div class="flex w-max marquee__ctn">
+                    <div class="flex items-center marquee__track all-client-logos">
                         @foreach($clientLogos as $logo)
-                        <div class="flex items-center justify-center flex-shrink-0 w-[120px] sm:w-[150px] me-4 sm:me-8">
-                            <img src="/storage/{{ $logo->logo }}" alt="{{ $logo->alt_text ?? $logo->name }}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-90 brightness-0 invert">
+                        <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[140px] md:w-[160px] px-2 sm:px-3 me-2 sm:me-6">
+                            <img src="/storage/{{ $logo->logo }}" alt="{{ $logo->alt_text ?? $logo->name }}" class="client-logo-img max-h-[36px] sm:max-h-[52px] md:max-h-[60px] max-w-[92px] sm:max-w-full w-auto h-auto object-contain opacity-90">
                         </div>
                         @endforeach
                     </div>
