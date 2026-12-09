@@ -437,27 +437,28 @@ class SeedDottscaleDummyContent extends Migration
         }
 
         $logos = [
-            ['sequence' => 1, 'name' => 'Danpak', 'logo' => 'client_logos/danpak.png', 'alt_text' => 'Danpak logo'],
-            ['sequence' => 2, 'name' => 'Shahi', 'logo' => 'client_logos/shahi.jpg', 'alt_text' => 'Shahi logo'],
-            ['sequence' => 3, 'name' => 'Spencer', 'logo' => 'client_logos/spencer.png', 'alt_text' => 'Spencer logo'],
-            ['sequence' => 4, 'name' => 'Orichem', 'logo' => 'client_logos/orichem.png', 'alt_text' => 'Orichem logo'],
-            ['sequence' => 5, 'name' => 'Savoz', 'logo' => 'client_logos/logo-savoz.png', 'alt_text' => 'Savoz logo'],
-            ['sequence' => 6, 'name' => 'Fine Water', 'logo' => 'client_logos/finewater.png', 'alt_text' => 'Fine Water logo'],
+            ['sequence' => 1, 'name' => 'Top Star Air Pros', 'logo' => 'client_logos/topstar-air-pros.png', 'alt_text' => 'Top Star Air Pros logo'],
+            ['sequence' => 2, 'name' => 'Security Locksmith OKC', 'logo' => 'client_logos/security-locksmith-okc.png', 'alt_text' => 'Security Locksmith OKC logo'],
+            ['sequence' => 3, 'name' => 'Moda Kitchen and Bath', 'logo' => 'client_logos/moda-kitchen-bath.png', 'alt_text' => 'Moda Kitchen and Bath logo'],
+            ['sequence' => 4, 'name' => 'BoxStar Movers', 'logo' => 'client_logos/boxstar-movers.png', 'alt_text' => 'BoxStar Movers logo'],
+            ['sequence' => 5, 'name' => 'Miran Motors', 'logo' => 'client_logos/miran-motors.png', 'alt_text' => 'Miran Motors logo'],
+            ['sequence' => 6, 'name' => 'Driveways', 'logo' => 'client_logos/driveways.svg', 'alt_text' => 'Driveways logo'],
+            ['sequence' => 7, 'name' => 'Locksmith', 'logo' => 'client_logos/locksmith.svg', 'alt_text' => 'Locksmith logo'],
+            ['sequence' => 8, 'name' => 'Phone Repair', 'logo' => 'client_logos/phone-repair.svg', 'alt_text' => 'Phone Repair logo'],
+            ['sequence' => 9, 'name' => 'Car Mechanic', 'logo' => 'client_logos/car-mechanic.svg', 'alt_text' => 'Car Mechanic logo'],
+            ['sequence' => 10, 'name' => 'Mover', 'logo' => 'client_logos/mover.svg', 'alt_text' => 'Mover logo'],
+            ['sequence' => 11, 'name' => 'Remodeler', 'logo' => 'client_logos/remodeler.svg', 'alt_text' => 'Remodeler logo'],
+            ['sequence' => 12, 'name' => 'HVAC', 'logo' => 'client_logos/hvac.svg', 'alt_text' => 'HVAC logo'],
         ];
 
+        DB::table('client_logos')->delete();
         foreach ($logos as $logo) {
-            $exists = DB::table('client_logos')->where('name', $logo['name'])->exists();
             $row = $this->onlyExisting('client_logos', $logo + [
                 'created_by' => 1,
                 'updated_at' => now(),
                 'created_at' => now(),
             ]);
-            if ($exists) {
-                unset($row['created_at']);
-                DB::table('client_logos')->where('name', $logo['name'])->update($row);
-            } else {
-                DB::table('client_logos')->insert($row);
-            }
+            DB::table('client_logos')->insert($row);
         }
     }
 

@@ -701,7 +701,7 @@ document.addEventListener('DOMContentLoaded', function () {
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
             <div class="w-full md:w-5/12 order-2 md:order-1">
                 <figure class="overflow-hidden rounded-[6px] h-full min-h-[280px] md:min-h-[360px]">
-                    <img src="/images/visibility-local.webp?v=1" width="560" height="820" alt="{{ $visibilityHeading }}" class="w-full h-full object-cover object-center">
+                    <img src="/images/3 Ways Forgetful People Have An Advantage Over_.jpeg" alt="{{ $visibilityHeading }}" class="w-full h-full object-cover object-center">
                 </figure>
             </div>
             <div class="w-full md:w-7/12 order-1 md:order-2 flex flex-col justify-center">
