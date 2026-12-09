@@ -568,12 +568,14 @@ header img {
 
 .red-arrow-btn {
     position: relative;
-    padding-right: 40px;
+    padding-right: 40px !important;
+    transition: padding 0.3s ease-in-out;
 }
 
 .red-arrow-btn:hover,
 .red-arrow-btn:focus {
-    padding-right: 50px;
+    padding-left: 1.5rem !important;
+    padding-right: 56px !important;
 }
 
 .red-arrow-btn::before {
@@ -581,10 +583,19 @@ header img {
     content: "";
     /* background-image: url(../images/red-arrow.png); */
     background-image: url(/storage/media/red-arrow_1755666140.png);
+    background-size: contain;
+    background-repeat: no-repeat;
     width: 22px;
     height: 22px;
-    top: 8px;
+    top: 50%;
     right: 12px;
+    transform: translateY(-50%);
+    transition: right 0.3s ease-in-out;
+}
+
+.red-arrow-btn:hover::before,
+.red-arrow-btn:focus::before {
+    right: 18px;
 }
 
 .blog-content p {

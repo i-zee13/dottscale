@@ -42,9 +42,9 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $aboutParagraph = $home?->paragraph ?? "Austin's business market is crowded and search-driven — customers decide who to call largely based on who shows up first in Google Search and Maps. We build that visibility from the ground up: a Google Business Profile that ranks, a website that converts once someone clicks, and a reputation that holds up under scrutiny. Local SEO and paid advertising work together so you're found in the moment someone's ready to hire, and every channel feeds a website built to close the deal, not just collect a visit.";
     $aboutCta = $home?->award_heading ?? 'Learn More About Us';
     $aboutEyebrow = $home?->about_eyebrow ?? 'Local to Austin';
-    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp?v=4');
-    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp?v=4');
-    $aboutImg = $homeImg($home?->award_img, '/images/testimonials-img.png');
+    $desktopImg = $homeImg($home?->desktop_img, '/images/hero-img01.webp') . '?v=13';
+    $mobileImg = $homeImg($home?->mobile_img, '/images/main-bg-mobile.webp') . '?v=13';
+    $aboutImg = '/images/about-local-austin.jpg?v=2';
     $stats = $homeJson($home?->stats_json ?? null, [
         ['value' => '40+', 'label' => 'Businesses helped'],
         ['value' => '5+', 'label' => 'Years of experience'],
@@ -75,22 +75,18 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         ['n' => '03', 'title' => 'Optimize', 'text' => 'Use data to improve rankings, traffic, leads, and conversions.'],
         ['n' => '04', 'title' => 'Scale', 'text' => 'Expand the strategies and channels that are proving out.'],
     ]);
-    $proofEyebrow = $home?->proof_eyebrow ?? 'Proof';
-    $proofHeading = $home?->proof_heading ?? 'Results that speak for themselves';
-    $proofItems = $homeJson($home?->proof_json ?? null, [
-        [
-            'client' => 'V-Fix Phone Repair — Berkeley, CA',
-            'title' => 'From invisible on Maps to booked walk-ins',
-            'text' => 'A local SEO and GBP overhaul rebuilt visibility for a phone repair shop competing against national chains.',
-            'stats' => [['value' => '↑', 'label' => 'Local rankings'], ['value' => '↑', 'label' => 'GBP calls']],
-        ],
-        [
-            'client' => 'Client name — Industry, City',
-            'title' => 'Result headline goes here',
-            'text' => 'One or two lines on the problem and the strategy used to solve it.',
-            'stats' => [['value' => '—', 'label' => 'Organic traffic'], ['value' => '—', 'label' => 'Leads']],
-        ],
-    ]);
+    $proofEyebrow = 'Tangible Results';
+    $proofHeading = 'Proof across industries, not pitches';
+    $proofIntro = 'From local SEO growth to paid ads to websites that convert, our work shows up in the numbers. Every result here is earned, measured, and real.';
+    $proofStatLeftTitle = '3× MORE CALLS';
+    $proofStatLeftText = 'The average lift local businesses see after Google Business Profile and map-pack optimization.';
+    $proofMidTitle = 'Local Growth Is in Our DNA';
+    $proofMidText = 'We build visibility where Austin customers actually search — Maps, Google, and high-intent ads — then land them on pages designed to book the job. SEO, paid, and web work as one system.';
+    $proofStatRightTitle = '75% FASTER';
+    $proofStatRightText = 'How quickly leads get answered when tracking, CTAs, and follow-up systems replace guesswork.';
+    $proofLeftImg = '/images/proof-left.jpg?v=3';
+    $proofRightImg = '/images/proof-celebration.jpg?v=2';
+    $proofItems = $homeJson($home?->proof_json ?? null, []);
     $industriesEyebrow = $home?->industries_eyebrow ?? 'Who we work with';
     $industriesHeading = $home?->industries_heading ?? 'Industries we serve';
     $industries = $homeJson($home?->industries_json ?? null, [
@@ -112,7 +108,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $ctaPrimary = $home?->cta_primary_text ?? 'Book Your Free Strategy Call';
     $ctaSecondary = $home?->cta_secondary_text ?? 'Explore Our Services';
     $defaultSectionOrder = [
-        'hero' => 1, 'stats' => 2, 'services' => 3, 'why' => 4, 'about' => 5,
+        'hero' => 1, 'stats' => 2, 'services' => 3, 'about' => 4, 'why' => 5,
         'process' => 6, 'proof' => 7, 'industries' => 8, 'visibility' => 9, 'cta' => 10,
     ];
     $sectionOrder = $homeJson($home?->sections_order_json ?? null, $defaultSectionOrder);
@@ -148,14 +144,14 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         <div class="container mx-auto px-3 sm:px-4">
             <div class="absolute top-0 bottom-0 right-auto m-auto flex items-center justify-center">
                 <div class="mr-3">
-                    <div class="text-bodybg bg-primary/10 border border-white/15 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] rounded-[6px] backdrop-blur-[30px] p-[20px] sm:p-10 w-full md:w-[790px] IDMEJHT2T0ABEI714 IDMEJIKW56QW3HA1">
+                    <div class="text-bodybg bg-black/45 border border-white/15 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] rounded-[6px] backdrop-blur-[30px] p-[20px] sm:p-10 w-full md:w-[790px] IDMEJHT2T0ABEI714 IDMEJIKW56QW3HA1">
                         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
                             <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
                         </svg>
                         <h1 data-raw-content="true" class="leading-none text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] xl:text-[46px] font-primary font-bold text-white uppercase mb-3 md:mb-5">{!! nl2br(e($heroHeading)) !!}</h1>
                         <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg mb-2 md:mb-4 opacity-70">{!! nl2br(e($heroParagraph)) !!}</p>
                         <div class="flex flex-wrap gap-3">
-                            <a href="/contact-us" title="{{ $heroCtaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300 ease-in-out IDMEJHT2TC8SMUO15 IDMEJIKW5BV7LFG2">{{ $heroCtaPrimary }}</a>
+                            <a href="/contact-us" title="{{ $heroCtaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300 ease-in-out IDMEJHT2TC8SMUO15 IDMEJIKW5BV7LFG2">{{ $heroCtaPrimary }}</a>
                             <a href="#services" title="{{ $heroCtaSecondary }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300 ease-in-out">{{ $heroCtaSecondary }}</a>
                         </div>
                     </div>
@@ -179,29 +175,129 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 </section>
 
 <section id="services" class="py-5 md:py-10 home-our-services IDMEH5PS2RJVLE01" style="order:{{ $so('services') }}">
+    @php
+        $svcList = ($services ?? collect())->values();
+        $svc = fn ($i) => $svcList->get($i);
+        $svcHref = fn ($i) => ltrim(optional($svc($i))->route ?? '#', '/');
+        $arrow = '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>';
+    @endphp
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $servicesEyebrow }}</p>
         </div>
         <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-5 lg:mb-7">{{ $servicesHeading }}</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
-            @forelse(($services ?? collect()) as $service)
-            <div class="group bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[15px] md:p-5 flex flex-col justify-between min-h-[180px]">
-                <div>
-                    <div class="flex justify-between items-start mb-3">
-                        <h3 data-raw-content="true" class="font-primary text-lg font-semibold text-bodybg mr-2">{{ $service->service_name }}</h3>
-                        @if(!empty($service->icon))
-                        <img src="{{ $service->icon }}" alt="" width="26" height="26" class="w-[26px] h-[26px] object-contain filter invert brightness-0 opacity-50 shrink-0">
-                        @endif
+        @if($svcList->isEmpty())
+        <p class="font-secondary text-sm text-bodybg/70">Services coming soon.</p>
+        @else
+        <div class="grid grid-cols-12 gap-4 sm:gap-6">
+            @if($svc(0))
+            <div class="group col-span-12 xl:col-span-3">
+                <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] text-bodybg flex flex-wrap justify-start content-between text-sm h-full p-[15px] md:p-6 rounded-[6px] space-y-4">
+                    <div class="w-full">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc(0)->service_name }}</h3>
+                            </div>
+                            @if(!empty($svc(0)->icon))
+                            <div class="pl-0">
+                                <div class="shrink-0"><img src="{{ $svc(0)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
+                            </div>
+                            @endif
+                        </div>
                     </div>
-                    <p data-raw-content="true" class="font-secondary text-sm text-bodybg/70">{{ $service->description }}</p>
+                    <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $svc(0)->description }}</p>
+                    <div><a href="{{ $svcHref(0) }}" title="Learn More" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
                 </div>
-                <a href="{{ ltrim($service->route ?? '#', '/') }}" title="Learn more" class="mt-4 group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] transition-all duration-300"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg></a>
             </div>
-            @empty
-            <p class="font-secondary text-sm text-bodybg/70 col-span-full">Services coming soon.</p>
-            @endforelse
+            @endif
+            <div class="group col-span-12 xl:col-span-9">
+                <div class="grid grid-cols-12 gap-4 sm:gap-6 mb-4 md:mb-6">
+                    @foreach([1,2,3] as $i)
+                    @if($svc($i))
+                    <div class="group col-span-12 md:col-span-4">
+                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                            <div class="flex flex-row items-start justify-between">
+                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc($i)->service_name }}</h3>
+                                @if(!empty($svc($i)->icon))
+                                <div class="shrink-0"><img src="{{ $svc($i)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
+                                @endif
+                            </div>
+                            <div class="flex flex-row items-end justify-between">
+                                <p data-raw-content="true" class="font-secondary font-normal text-xs sm:text-sm text-bodybg/70 mr-3">{{ $svc($i)->description }}</p>
+                                <div>
+                                    <div class="w-[100px]"><a href="{{ $svcHref($i) }}" title="Learn More" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @endif
+                    @endforeach
+                </div>
+                <div class="grid grid-cols-12 gap-4 sm:gap-6 mb-4 md:mb-6">
+                    @if($svc(4))
+                    <div class="group col-span-12 sm:col-span-6 md:col-span-8">
+                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                            <div class="flex flex-row items-start justify-between">
+                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc(4)->service_name }}</h3>
+                                @if(!empty($svc(4)->icon))
+                                <div class="shrink-0"><img src="{{ $svc(4)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
+                                @endif
+                            </div>
+                            <div class="flex flex-row items-end justify-between">
+                                <p data-raw-content="true" class="font-secondary font-normal text-xs sm:text-sm text-bodybg/70 mr-3">{{ $svc(4)->description }}</p>
+                                <div>
+                                    <div class="w-[100px]"><a href="{{ $svcHref(4) }}" title="Learn More" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @endif
+                    @if($svc(5))
+                    <div class="group col-span-12 sm:col-span-6 md:col-span-4">
+                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                            <div class="flex flex-row items-start justify-between">
+                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc(5)->service_name }}</h3>
+                                @if(!empty($svc(5)->icon))
+                                <div class="shrink-0"><img src="{{ $svc(5)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
+                                @endif
+                            </div>
+                            <div class="flex flex-row items-end justify-between">
+                                <p data-raw-content="true" class="font-secondary font-normal text-xs sm:text-sm text-bodybg/70 mr-3">{{ $svc(5)->description }}</p>
+                                <div>
+                                    <div class="w-[100px]"><a href="{{ $svcHref(5) }}" title="Learn More" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @endif
+                </div>
+                @if($svc(6) || $svc(7))
+                <div class="grid grid-cols-12 gap-4 sm:gap-6">
+                    @foreach([6,7] as $i)
+                    @if($svc($i))
+                    <div class="group col-span-12 sm:col-span-6">
+                        <div class="min-h-[150px] md:min-h-[200px] p-[15px] md:p-[20px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] flex flex-col justify-between content-baseline rounded-[6px]">
+                            <div class="flex flex-row items-start justify-between">
+                                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg capitalize mr-3">{{ $svc($i)->service_name }}</h3>
+                                @if(!empty($svc($i)->icon))
+                                <div class="shrink-0"><img src="{{ $svc($i)->icon }}" alt="" width="100" height="100" class="w-[26px] md:w-[30px] h-[26px] md:h-[30px] object-contain filter invert brightness-0 opacity-50"></div>
+                                @endif
+                            </div>
+                            <div class="flex flex-row items-end justify-between">
+                                <p data-raw-content="true" class="font-secondary font-normal text-xs sm:text-sm text-bodybg/70 mr-3">{{ $svc($i)->description }}</p>
+                                <div>
+                                    <div class="w-[100px]"><a href="{{ $svcHref($i) }}" title="Learn More" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @endif
+                    @endforeach
+                </div>
+                @endif
+            </div>
         </div>
+        @endif
     </div>
 </section>
 
@@ -227,8 +323,8 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         <div class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon1 z-[10]">
                 <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
             </svg>
-            <figure> <img width="1000" height="1000" src="{{ $aboutImg }}" alt="{{ $aboutHeading }}" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]"></figure>
-            <div class="absolute bottom-[30px] right-0 sm:right-[10px] md:right-[30px] w-full sm:w-[50%] lg:w-[40%] p-3 md:p-6 bg-bodybg/5 sm:bg-bodybg/10 backdrop-blur-[15px] sm:backdrop-blur-[40px] rounded-[6px] IDMELHLKGT9FEAJ2">
+            <figure> <img width="1200" height="800" src="{{ $aboutImg }}" alt="{{ $aboutHeading }}" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]" style="object-position:22% center"></figure>
+            <div class="absolute bottom-[30px] right-0 sm:right-[10px] md:right-[30px] w-full sm:w-[50%] lg:w-[40%] p-3 md:p-6 bg-black/55 sm:bg-black/60 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.08)] backdrop-blur-[20px] sm:backdrop-blur-[40px] rounded-[6px] IDMELHLKGT9FEAJ2">
                 <div class="min-h-[250px] md:min-h-[300px] flex flex-col justify-between items-start">
                     <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px] IDMELHLKGTZ46X23">
                         <p data-raw-content="true"> <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex">
@@ -242,7 +338,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                         <li>{{ is_array($item) ? ($item['label'] ?? '') : $item }}</li>
                         @endforeach
                     </ul>
-                    <a href="about-us" title="{{ $aboutCta }}" class="red-arrow-btn group mt-2 pr-10 bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300 ease-in-out IDMELHLKH0Z6SKJ4">{{ $aboutCta }}</a>
+                    <a href="about-us" title="{{ $aboutCta }}" class="red-arrow-btn group mt-2 bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300 ease-in-out IDMELHLKH0Z6SKJ4">{{ $aboutCta }}</a>
                 </div>
             </div>
         </div>
@@ -275,20 +371,40 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                 <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $proofEyebrow }}</p>
             </div>
             <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-1.5 md:mb-3">{{ $proofHeading }}</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3 md:mb-5">{{ $proofIntro }}</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6">
-            @foreach($proofItems as $item)
-            <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6">
-                <div class="text-secondary text-xs font-semibold uppercase tracking-wide mb-2">{{ $item['client'] ?? '' }}</div>
-                <h3 data-raw-content="true" class="font-primary text-lg md:text-xl font-semibold text-bodybg mb-2">{{ $item['title'] ?? '' }}</h3>
-                <p data-raw-content="true" class="font-secondary text-sm text-bodybg/70 mb-4">{{ $item['text'] ?? '' }}</p>
-                <div class="flex gap-6">
-                    @foreach(($item['stats'] ?? []) as $ps)
-                    <div><div class="font-primary text-xl text-bodybg">{{ $ps['value'] ?? '' }}</div><div class="text-xs text-bodybg/70">{{ $ps['label'] ?? '' }}</div></div>
-                    @endforeach
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 m-auto">
+            <div class="h-auto md:h-[500px] order-2 md:order-1">
+                <div class="h-auto md:h-[200px] mb-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatLeftTitle }}</h2>
+                    <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatLeftText }}</p>
+                </div>
+                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px] bg-[#FFB237]">
+                    <img src="{{ $proofLeftImg }}" alt="Modern yellow architecture" class="w-full h-full object-cover" style="object-position:center 72%" width="800" height="1200">
                 </div>
             </div>
-            @endforeach
+            <div class="h-auto sm:h-[230px] md:h-[500px] order-1 md:order-2">
+                <div class="relative flex flex-col justify-between h-full rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] transition duration-300">
+                    <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-white font-semibold">{{ $proofMidTitle }}</h3>
+                    <div>
+                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">{{ $proofMidText }}</p>
+                        <a href="/contact-us" title="Get a Free Strategy Call" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="h-auto md:h-[500px] order-3">
+                <div class="relative w-full h-[288px] overflow-hidden rounded-[6px] mb-3">
+                    <img src="{{ $proofRightImg }}" alt="Celebrating digital growth results" class="w-full h-full object-cover" style="object-position:center 38%" width="1200" height="1600">
+                </div>
+                <div class="h-auto md:h-[200px] justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatRightTitle }}</h2>
+                    <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatRightText }}</p>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -321,13 +437,42 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                     <li>{{ is_array($item) ? ($item['label'] ?? '') : $item }}</li>
                     @endforeach
                 </ul>
-                <a href="{{ ltrim($visibilityCtaLink, '/') }}" title="{{ $visibilityCtaText }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 transition-all duration-300">{{ $visibilityCtaText }}</a>
+                <a href="{{ ltrim($visibilityCtaLink, '/') }}" title="{{ $visibilityCtaText }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $visibilityCtaText }}</a>
             </div>
             <div class="w-full md:w-5/12 bg-bodybg/10 border border-white/10 rounded-[6px] p-5 md:p-8 flex flex-col justify-center">
                 <div class="w-10 h-10 rounded-full bg-secondary text-primary flex items-center justify-center font-bold mb-4">◎</div>
                 <div class="font-primary text-xl text-bodybg mb-1">{{ $visibilityCardTitle }}</div>
                 <div class="font-secondary text-sm text-bodybg/70">{{ $visibilityCardSubtitle }}</div>
                 <div class="font-secondary text-sm text-bodybg/70 mt-4">{{ $visibilityCardRating }}</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10" style="order:95" id="next-horizon-preview">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="relative flex flex-col justify-between h-full overflow-hidden rounded-[6px] px-3 md:px-6 pt-3 md:pt-6 bg-bodybg/5 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] backdrop-blur-[20px]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon3"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <div class="w-full md:w-4/12 relative z-10">
+                    <div class="inline-block">
+                        <div class="font-primary inline-block bg-bodybg/15 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-5 md:mb-7 tracking-[2px]">
+                            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> The Next Horizon</p>
+                        </div>
+                        <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-bodybg font-primary mb-3 sm:mb-5 md:mb-7 flex">Nothing Stays the Same</h2>
+                        <p data-raw-content="true" class="font-secondary font-normal text-base md:text-xl text-bodybg/70 mb-3 sm:mb-5 md:mb-7">Markets shift. Search changes. Customers expect more. AI, automation, and smarter local marketing are not optional anymore — they are how Austin businesses stay visible and keep growing.</p>
+                        <a href="/contact-us" title="Get Started" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-8/12 relative">
+                    <figure class="float-right relative overflow-hidden" style="-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect;">
+                        <img id="horizon-preview-img" width="864" height="1152" src="/images/horizon-vr-closeup.jpg?v=5" alt="Nothing Stays the Same" class="w-full h-full sm:h-[400px] md:h-[550px] xl:h-[700px] 2xl:h-[830px] object-cover object-top" style="object-position:68% 12%; transform:scale(1.22); transform-origin:65% 18%;">
+                        <div class="pointer-events-none absolute inset-0" style="background:linear-gradient(90deg,#080501 0%,rgba(8,5,1,0.65) 16%,rgba(8,5,1,0.15) 38%,transparent 55%),linear-gradient(180deg,transparent 58%,rgba(8,5,1,0.5) 84%,#080501 100%);"></div>
+                    </figure>
+                </div>
             </div>
         </div>
     </div>
@@ -364,10 +509,10 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     <div class="container mx-auto px-3 sm:px-4">
         <div class="mb-4 sm:mb-6 lg:mb-8">
             <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Testimonials</p>
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Client Reviews</p>
             </div>
-            <h2 data-raw-content="true" class="uppercase text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">What our clients say</h2>
-            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Clear plans, measurable leads, and reporting that actually makes sense.</p>
+            <h2 data-raw-content="true" class="uppercase text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">What they think</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore what clients say about working with us.</p>
         </div>
         <div class="hasClientReviews all-reviews-section-list"></div>
     </div>
@@ -419,7 +564,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
             <h2 data-raw-content="true" class="capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3">{{ $ctaHeading }}</h2>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-2xl">{{ $ctaParagraph }}</p>
             <div class="flex flex-wrap gap-3">
-                <a href="/contact-us" title="{{ $ctaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 transition-all duration-300">{{ $ctaPrimary }}</a>
+                <a href="/contact-us" title="{{ $ctaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $ctaPrimary }}</a>
                 <a href="#services" title="{{ $ctaSecondary }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300">{{ $ctaSecondary }}</a>
             </div>
         </div>

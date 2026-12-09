@@ -129,7 +129,7 @@ Get more local visibility with Local SEO services in Austin, TX. Dott Scale help
             <h1 data-raw-content="true" class="!leading-[1.2] text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] xl:text-[46px] font-primary font-bold text-bodybg mb-3">Local SEO for Austin Businesses</h1>
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-5 md:mb-7 max-w-3xl">Get found when local customers are searching for the services you provide. Dott Scale helps Austin businesses improve their local search visibility, reach relevant customers, and turn local searches into more opportunities to connect and grow.</p>
             <div class="flex flex-wrap gap-3 justify-center">
-                <a href="/contact-us" title="Get a Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 transition-all duration-300 ease-in-out">Get a Local SEO Assessment →</a>
+                <a href="/contact-us" title="Get a Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center transition-all duration-300 ease-in-out">Get a Local SEO Assessment →</a>
                 <a href="#how-it-works" title="See How It Works" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300">See How It Works →</a>
             </div>
         </div>
@@ -268,7 +268,7 @@ Get more local visibility with Local SEO services in Austin, TX. Dott Scale help
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-3 max-w-3xl">If your business is struggling with local visibility, the right starting point depends on what is actually limiting your performance.</p>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-3 max-w-3xl">You may need to address search targeting, website relevance, Google Maps visibility, business information, local authority, or the path between search visibility and customer conversion.</p>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-3xl">Instead of applying the same checklist to every business, we identify the areas that deserve attention first.</p>
-            <a href="/contact-us" title="Get a Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center hover:px-6 transition-all duration-300">Get a Local SEO Assessment →</a>
+            <a href="/contact-us" title="Get a Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center transition-all duration-300">Get a Local SEO Assessment →</a>
         </div>
     </div>
 </section>
@@ -302,7 +302,7 @@ Get more local visibility with Local SEO services in Austin, TX. Dott Scale help
             <h2 data-raw-content="true" class="capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3 md:mb-4">Local SEO Results & Case Studies</h2>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-3 max-w-3xl">See how we approach local search challenges through research, strategy, implementation, and ongoing improvement.</p>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-3xl">Where relevant, we showcase real projects, the problems addressed, the work completed, and measurable outcomes.</p>
-            <a href="/our-work" title="View Case Studies" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center hover:px-6 transition-all duration-300">View Case Studies →</a>
+            <a href="/our-work" title="View Case Studies" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center transition-all duration-300">View Case Studies →</a>
         </div>
     </div>
 </section>
@@ -315,7 +315,7 @@ Get more local visibility with Local SEO services in Austin, TX. Dott Scale help
             <h2 data-raw-content="true" class="capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3">Get a Local SEO Assessment</h2>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-3 max-w-2xl">Not sure why your business isn't getting enough local visibility?</p>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-2xl">Let's identify where your current local search presence stands, what may be limiting your visibility, and which opportunities deserve attention first.</p>
-            <a href="/contact-us" title="Get Your Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center hover:px-6 transition-all duration-300">Get Your Local SEO Assessment →</a>
+            <a href="/contact-us" title="Get Your Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 inline-flex items-center justify-center transition-all duration-300">Get Your Local SEO Assessment →</a>
         </div>
     </div>
 </section>
