@@ -109,7 +109,7 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     $ctaSecondary = $home?->cta_secondary_text ?? 'Explore Our Services';
     $defaultSectionOrder = [
         'hero' => 1, 'stats' => 2, 'services' => 3, 'about' => 4, 'why' => 5,
-        'process' => 6, 'proof' => 7, 'industries' => 8, 'visibility' => 9, 'horizon' => 10, 'cta' => 110,
+        'industries' => 6, 'visibility' => 7, 'process' => 8, 'proof' => 9, 'horizon' => 10, 'cta' => 110,
     ];
     $sectionOrder = $homeJson($home?->sections_order_json ?? null, $defaultSectionOrder);
     foreach ($defaultSectionOrder as $key => $priority) {
@@ -117,6 +117,10 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
             ? (int) $sectionOrder[$key]
             : $priority;
     }
+    $sectionOrder['industries'] = 6;
+    $sectionOrder['visibility'] = 7;
+    $sectionOrder['process'] = 8;
+    $sectionOrder['proof'] = 9;
     $so = fn ($key) => (int) ($sectionOrder[$key] ?? $defaultSectionOrder[$key] ?? 99);
     $homeSchema = '';
     if (!empty($home?->page_meta_tags)) {
@@ -140,7 +144,9 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
 @php
     $heroSlides = [
         [
-            'img' => '/images/hero-slide-1.jpg?v=27',
+            'img_lg' => '/images/hero-slide-1-lg.jpg?v=1',
+            'img_md' => '/images/hero-slide-1-md.jpg?v=1',
+            'img_sm' => '/images/hero-slide-1-sm.jpg?v=1',
             'eyebrow' => 'Local SEO · Austin',
             'heading' => 'Get found where Austin customers search',
             'text' => 'Local SEO, Google Business Profile, and Maps rankings that put your business in front of ready-to-buy customers.',
@@ -150,7 +156,9 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
             'cta2_href' => '#services',
         ],
         [
-            'img' => '/images/hero-slide-2.jpg?v=27',
+            'img_lg' => '/images/hero-slide-2-lg.jpg?v=1',
+            'img_md' => '/images/hero-slide-2-md.jpg?v=1',
+            'img_sm' => '/images/hero-slide-2-sm.jpg?v=1',
             'eyebrow' => 'PPC · Web · Growth',
             'heading' => 'Ads and websites that turn clicks into clients',
             'text' => 'Google Ads, conversion-focused web design, and AI automation — built so traffic becomes calls, leads, and revenue.',
@@ -160,7 +168,9 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
             'cta2_href' => '#services',
         ],
         [
-            'img' => '/images/hero-slide-3.jpg?v=27',
+            'img_lg' => '/images/hero-slide-3-lg.jpg?v=1',
+            'img_md' => '/images/hero-slide-3-md.jpg?v=1',
+            'img_sm' => '/images/hero-slide-3-sm.jpg?v=1',
             'eyebrow' => 'Branding · Social · Reputation',
             'heading' => 'Stand out in a crowded Austin market',
             'text' => 'Brand identity, social media, and reputation management that make your business look as strong as it performs.',
@@ -178,7 +188,11 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
                 @foreach($heroSlides as $slide)
                 <div class="swiper-slide hero-panel">
                     <div class="hero-panel-media">
-                        <img width="1920" height="1080" src="{{ $slide['img'] }}" alt="{{ $slide['heading'] }}" title="{{ $slide['heading'] }}">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="{{ $slide['img_sm'] }}" width="1080" height="1920">
+                            <source media="(max-width: 1199px)" srcset="{{ $slide['img_md'] }}" width="1440" height="900">
+                            <img width="1920" height="1080" src="{{ $slide['img_lg'] }}" alt="{{ $slide['heading'] }}" title="{{ $slide['heading'] }}">
+                        </picture>
                     </div>
                     <div class="pointer-events-none absolute inset-0 z-[1] hero-fog"></div>
                 </div>
@@ -219,12 +233,15 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
   position:absolute;inset:0;z-index:0;
   background:#080501;
 }
+.hero-panel-media picture,
 .hero-panel-media img{
   width:100%;
   height:100%;
-  object-fit:cover;
-  object-position:100% center;
   display:block;
+}
+.hero-panel-media img{
+  object-fit:cover;
+  object-position:center center;
 }
 .hero-fog{
   background:
@@ -232,6 +249,11 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
     linear-gradient(0deg,#080501 0%,#080501 10%,rgba(8,5,1,.95) 16%,rgba(8,5,1,.55) 26%,transparent 38%),
     linear-gradient(90deg,#080501 0%,#080501 36%,rgba(8,5,1,.92) 50%,rgba(8,5,1,.4) 66%,transparent 82%),
     radial-gradient(80% 65% at 82% 50%,transparent 32%,rgba(8,5,1,.22) 68%,rgba(8,5,1,.55) 100%);
+}
+@media (max-width:767px){
+  .hero-fog{
+    background:none;
+  }
 }
 #heroPersistentCard{opacity:1}
 #heroPersistentCard .hero-eyebrow,
