@@ -192,29 +192,45 @@
             this.value = this.value.replace(/[^a-z\s.]/gi, '');
         })
         
-        $(document).on('click','.faq-question',function(){
+        $(document).on('click', '.faq-question', function (e) {
+            e.preventDefault();
             const $button = $(this);
             const $item = $button.closest('.faq-item');
-            const $content = $item.find('.faq-content');
-            const $icon = $button.find('svg');
+            const $content = $item.children('.faq-content');
+            const $icon = $button.find('svg').first();
+            const willOpen = !$item.hasClass('active');
 
-            // Close all other FAQ items
             $('.faq-item').not($item).each(function () {
                 $(this).removeClass('active');
-                $(this).find('.faq-content').slideUp(300);
-                $(this).find('svg').css('transform', 'rotate(0deg)');
+                $(this).children('.faq-content').stop(true, true).slideUp(300);
+                $(this).find('.faq-question svg').css('transform', 'rotate(0deg)');
             });
 
-            // Toggle the clicked FAQ item
-            const isActive = $item.hasClass('active');
-            $item.toggleClass('active');
-            $content.slideToggle(300);
-            $icon.css('transform', isActive ? 'rotate(0deg)' : 'rotate(180deg)');
+            if (willOpen) {
+                $item.addClass('active');
+                $content.stop(true, true).slideDown(300);
+                $icon.css('transform', 'rotate(180deg)');
+            } else {
+                $item.removeClass('active');
+                $content.stop(true, true).slideUp(300);
+                $icon.css('transform', 'rotate(0deg)');
+            }
         });
 
         $(document).ready(function () {
             marqueeText('.marquee-text', 0.2);
             $('video').removeAttr('controls');
+            $('.faq-item').each(function () {
+                const $item = $(this);
+                const $content = $item.children('.faq-content');
+                if ($item.hasClass('active')) {
+                    $content.show();
+                    $item.find('.faq-question svg').css('transform', 'rotate(180deg)');
+                } else {
+                    $content.hide();
+                    $item.find('.faq-question svg').css('transform', 'rotate(0deg)');
+                }
+            });
         });
 
         // document.querySelectorAll('.faq-question').forEach(button => {
@@ -523,7 +539,7 @@
                             response.data.forEach(item => {
                                 $('.all-client-logos').append(`
                                 <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 sm:me-8">
-                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-80">
+                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-90 brightness-0 invert">
                                 </div>
                             `);
                             });

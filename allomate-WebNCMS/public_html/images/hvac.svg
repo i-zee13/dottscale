@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="80" viewBox="0 0 220 80" role="img" aria-label="HVAC">
-  <rect width="220" height="80" fill="none"/>
-  <text x="110" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E4D8B">HVAC</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="72" viewBox="0 0 180 72" fill="none" role="img" aria-label="HVAC">
+  <circle cx="36" cy="36" r="16" stroke="#fff" stroke-width="3" fill="none"/>
+  <path d="M36 20 V52 M20 36 H52 M25 25 L47 47 M47 25 L25 47" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="36" cy="36" r="4" fill="#fff"/>
+  <text x="64" y="44" fill="#fff" font-family="Arial Black, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="2">HVAC</text>
 </svg>

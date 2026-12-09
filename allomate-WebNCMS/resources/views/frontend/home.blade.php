@@ -774,8 +774,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="flex w-full marquee__ctn">
                     <div class="flex marquee__track all-client-logos">
                         @foreach($clientLogos as $logo)
-                        <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 sm:me-8">
-                            <img src="/storage/{{ $logo->logo }}" alt="{{ $logo->alt_text ?? $logo->name }}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-80">
+                        <div class="flex items-center justify-center flex-shrink-0 w-[120px] sm:w-[150px] me-4 sm:me-8">
+                            <img src="/storage/{{ $logo->logo }}" alt="{{ $logo->alt_text ?? $logo->name }}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-90 brightness-0 invert">
                         </div>
                         @endforeach
                     </div>

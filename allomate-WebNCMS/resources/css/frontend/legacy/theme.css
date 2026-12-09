@@ -519,10 +519,6 @@ header img {
     background-position: bottom center;
 }
 
-.faq-item.active .faq-content {
-    display: block;
-}
-
 .faq-item.active .faq-question svg {
     transform: rotate(180deg);
 }
