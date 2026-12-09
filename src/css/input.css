@@ -40,10 +40,10 @@
 }
 
 .site-bg-img {
-  opacity: 0.32;
-  filter: brightness(0.55) saturate(0.85);
+  opacity: 1;
+  filter: none;
 }
 
 .site-bg-scrim {
-  background: linear-gradient(180deg, rgba(8, 5, 1, 0.55) 0%, rgba(8, 5, 1, 0.72) 45%, rgba(8, 5, 1, 0.82) 100%);
+  display: none;
 }

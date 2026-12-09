@@ -417,10 +417,26 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
     });
+
+    if (document.querySelector('.reviewSwiper .swiper-slide')) {
+        new Swiper('.reviewSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 16,
+            loop: true,
+            speed: 800,
+            autoplay: { delay: 3000, disableOnInteraction: false, pauseOnMouseEnter: true },
+            breakpoints: {
+                640: { slidesPerView: 1, spaceBetween: 16 },
+                768: { slidesPerView: 2, spaceBetween: 20 },
+                1024: { slidesPerView: 3, spaceBetween: 20 },
+                1280: { slidesPerView: 4, spaceBetween: 20 }
+            }
+        });
+    }
 });
 </script>
 
-<section class="py-5 md:py-8" style="order:{{ $so('stats') }}">
+<section class="py-4 md:py-8" style="order:{{ $so('stats') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
             @foreach($stats as $stat)
@@ -433,7 +449,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section id="services" class="py-5 md:py-10 home-our-services IDMEH5PS2RJVLE01" style="order:{{ $so('services') }}">
+<section id="services" class="py-4 md:py-10 home-our-services IDMEH5PS2RJVLE01" style="order:{{ $so('services') }}">
     @php
         $svcList = ($services ?? collect())->values()->take(6)->values();
         $svc = fn ($i) => $svcList->get($i);
@@ -536,7 +552,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:{{ $so('why') }}">
+<section class="py-4 md:py-10" style="order:{{ $so('why') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $whyEyebrow }}</p>
@@ -553,7 +569,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10 IDMELHLKGP4KI8K1" style="order:{{ $so('about') }}">
+<section class="py-4 md:py-10 IDMELHLKGP4KI8K1" style="order:{{ $so('about') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon1 z-[10]">
                 <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
@@ -580,7 +596,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:{{ $so('process') }}">
+<section class="py-4 md:py-10" style="order:{{ $so('process') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $processEyebrow }}</p>
@@ -599,30 +615,30 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10 home-video-3-section" style="order:{{ $so('proof') }}">
+<section class="py-4 md:py-10 home-video-3-section" style="order:{{ $so('proof') }}">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="w-full md:w-[70%] lg:w-[60%] m-auto text-center mb-4 md:mb-8 flex items-center justify-center flex-col">
+        <div class="w-full md:w-[70%] lg:w-[60%] m-auto text-center mb-3 md:mb-8 flex items-center justify-center flex-col">
             <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
                 <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $proofEyebrow }}</p>
             </div>
             <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-1.5 md:mb-3">{{ $proofHeading }}</h2>
-            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3 md:mb-5">{{ $proofIntro }}</p>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-2 md:mb-5">{{ $proofIntro }}</p>
         </div>
         <div class="proof-bento grid grid-cols-1 gap-3 md:gap-6 m-auto">
-            <div class="proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+            <div class="proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatLeftTitle }}</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatLeftText }}</p>
             </div>
-            <div class="proof-img-left order-2 relative w-full h-[288px] overflow-hidden rounded-[6px] bg-[#FFB237]">
+            <div class="proof-img-left order-2 relative w-full h-[240px] sm:h-[288px] overflow-hidden rounded-[6px] bg-[#FFB237]">
                 <img src="{{ $proofLeftImg }}" alt="Modern yellow architecture" class="w-full h-full object-cover" style="object-position:center 72%" width="800" height="1200">
             </div>
-            <div class="proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[12px] md:p-[20px] flex flex-col content-baseline relative">
+            <div class="proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $proofStatRightTitle }}</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $proofStatRightText }}</p>
             </div>
-            <div class="proof-img-right order-4 relative w-full h-[288px] overflow-hidden rounded-[6px]">
+            <div class="proof-img-right order-4 relative w-full h-[240px] sm:h-[288px] overflow-hidden rounded-[6px]">
                 <img src="{{ $proofRightImg }}" alt="Celebrating digital growth results" class="w-full h-full object-cover" style="object-position:center 38%" width="1200" height="1600">
             </div>
             <div class="proof-mid order-5">
@@ -640,7 +656,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:{{ $so('industries') }}">
+<section class="py-4 md:py-10" style="order:{{ $so('industries') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $industriesEyebrow }}</p>
@@ -654,7 +670,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:{{ $so('visibility') }}">
+<section class="py-4 md:py-10" style="order:{{ $so('visibility') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative flex flex-col md:flex-row items-stretch justify-between gap-4 md:gap-8 rounded-[6px] p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
@@ -679,19 +695,19 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:{{ $so('horizon') }}" id="next-horizon-preview">
+<section class="py-4 md:py-10" style="order:{{ $so('horizon') }}" id="next-horizon-preview">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative flex flex-col justify-between h-full overflow-hidden rounded-[6px] px-3 md:px-6 pt-3 md:pt-6 bg-bodybg/5 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] backdrop-blur-[20px]">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon3"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
-            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
-                <div class="w-full md:w-4/12 relative z-10">
-                    <div class="inline-block">
-                        <div class="font-primary inline-block bg-bodybg/15 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-5 md:mb-7 tracking-[2px]">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-center gap-3 md:gap-4">
+                <div class="w-full md:w-4/12 relative z-10 text-left">
+                    <div class="inline-block w-full">
+                        <div class="font-primary inline-block bg-bodybg/15 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-7 tracking-[2px]">
                             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> The Next Horizon</p>
                         </div>
                         <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-bodybg font-primary mb-3 sm:mb-5 md:mb-7 flex">Nothing Stays the Same</h2>
-                        <p data-raw-content="true" class="font-secondary font-normal text-base md:text-xl text-bodybg/70 mb-3 sm:mb-5 md:mb-7">Markets shift. Search changes. Customers expect more. AI, automation, and smarter local marketing are not optional anymore — they are how Austin businesses stay visible and keep growing.</p>
+                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base md:text-xl text-bodybg/70 mb-3 sm:mb-5 md:mb-7">Markets shift. Search changes. Customers expect more. AI, automation, and smarter local marketing are not optional anymore — they are how Austin businesses stay visible and keep growing.</p>
                         <a href="/contact-us" title="Get Started" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
                         </a>
@@ -708,9 +724,15 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10 IDMFDSYSGNP32GC1" style="order:100">
+@php
+    $clientLogos = \Illuminate\Support\Facades\Schema::hasTable('client_logos')
+        ? \Illuminate\Support\Facades\DB::table('client_logos')->orderBy('sequence', 'ASC')->get()
+        : collect();
+    $homeReviews = \App\Models\ClientReviews::where('status', 1)->get();
+@endphp
+<section class="pt-4 pb-0 md:pt-10 md:pb-0 IDMFDSYSGNP32GC1 all-client-logos-main" style="order:100">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="flex items-center justify-center text-center w-full md:w-[70%] xl:w-[50%] m-auto">
+        <div class="flex items-center justify-center text-center w-full md:w-[70%] xl:w-[50%] m-auto mb-3 md:mb-5">
             <div>
                 <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
                     <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Clients</p>
@@ -719,41 +741,84 @@ document.addEventListener('DOMContentLoaded', function () {
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">We are proud to have collaborated with industry leaders and innovative startups worldwide.</p>
             </div>
         </div>
-    </div>
-</section>
-<section class="py-5 md:py-8 all-client-logos-main IDMF2JUVE4BU38N1" style="order:101">
-    <div class="container mx-auto px-3 sm:px-4">
-        <div class="grid place-content-center">
+        @if($clientLogos->count())
+        <div class="grid place-content-center pb-4 md:pb-8">
             <div class="overflow-hidden relative [mask-image:linear-gradient(to_right,hsl(0_0%_0%/0),hsl(0_0%_0%/1)_10%,hsl(0_0%_0%/1)_90%,hsl(0_0%_0%/0))]">
                 <div class="flex w-full marquee__ctn">
                     <div class="flex marquee__track all-client-logos">
-                        <p data-raw-content="true" class="text-white">Logos display here...</p>
+                        @foreach($clientLogos as $logo)
+                        <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 sm:me-8">
+                            <img src="/storage/{{ $logo->logo }}" alt="{{ $logo->alt_text ?? $logo->name }}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-80">
+                        </div>
+                        @endforeach
                     </div>
                 </div>
             </div>
         </div>
+        @endif
     </div>
 </section>
 
-<section class="py-5 md:py-10 mainReviewsClient IDMETKFAGPVDDW31" style="order:102">
+<section class="pt-4 pb-4 md:py-10 mainReviewsClient IDMETKFAGPVDDW31" style="order:102">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="mb-4 sm:mb-6 lg:mb-8">
+        <div class="mb-3 sm:mb-5 lg:mb-8 text-left">
             <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
                 <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Client Reviews</p>
             </div>
             <h2 data-raw-content="true" class="uppercase text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">What they think</h2>
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore what clients say about working with us.</p>
         </div>
-        <div class="hasClientReviews all-reviews-section-list"></div>
+        <div class="hasClientReviews all-reviews-section-list">
+            @if($homeReviews->count())
+            <div class="swiper reviewSwiper">
+                <div class="swiper-wrapper client-reviews">
+                    @foreach($homeReviews as $review)
+                    <div class="swiper-slide">
+                        <div class="linear-gradient relative r-b-card flex flex-col justify-between min-h-[220px] sm:min-h-[350px] md:min-h-[470px] rounded-[6px] p-3 md:p-4 bg-bodybg backdrop-blur-[40px] transition duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="inline-flex plus-icon1" width="22" height="22" fill="#000000" viewBox="0 0 16 16"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="inline-flex plus-icon4" width="22" height="22" fill="#000000" viewBox="0 0 16 16"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                            <div class="flex items-center justify-between">
+                                <div class="mb-3">
+                                    <p class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-primary font-primary flex items-end">{{ (int) $review->rating }}<span class="text-xl"> /5</span></p>
+                                    <div class="flex mt-1 sm:mt-3 gap-1 text-lg">
+                                        @for($s = 0; $s < (int) $review->rating; $s++)
+                                        <div>
+                                            <svg class="w-4 h-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22.311 20.917"><path fill="#212529" d="M5.036,21.337A.74.74,0,0,1,4,20.512l1.157-6.6L.241,9.236A.776.776,0,0,1,.635,7.912l6.83-.971L10.511.907a.716.716,0,0,1,1.293,0l3.045,6.034,6.83.971a.775.775,0,0,1,.393,1.325l-4.911,4.68 1.157 6.6a.74.74,0,0,1-1.04.825l-6.123-3.146-6.12,3.146Z"></path></svg>
+                                        </div>
+                                        @endfor
+                                    </div>
+                                </div>
+                                <div>
+                                    <figure class="relative">
+                                        <img src="{{ $review->user_image ?: '/images/client-img01.webp' }}" onerror="this.onerror=null;this.src='/images/client-img01.webp';" width="100" height="100" alt="{{ $review->author_name }} Image" class="w-[90px] md:w-[110px] h-[90px] md:h-[110px] rounded-[6px] object-cover">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div class="my-3">
+                                <h3 class="text-base sm:text-xl font-bold text-primary font-primary flex items-end">❝ {{ $review->review_content }} ❞</h3>
+                            </div>
+                            <div>
+                                <h3 class="font-primary text-primary text-base sm:text-xl">
+                                    {{ $review->author_name }}
+                                    <span class="font-secondary font-normal text-sm sm:text-base text-primary/70 block">{{ $review->author_description }}</span>
+                                </h3>
+                            </div>
+                        </div>
+                    </div>
+                    @endforeach
+                </div>
+            </div>
+            @endif
+        </div>
     </div>
 </section>
 
-<section class="py-5 md:py-10" style="order:103">
+<section class="pt-4 pb-4 md:py-10" style="order:103">
         <div class="container mx-auto px-3 sm:px-4">
-        <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
+        <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> FAQ</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-4 md:mb-6">Common questions</h2>
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-6">Common questions</h2>
         <div class="faq space-y-2">
             <div class="faq-item active bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
                 <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What does a digital marketing agency in Austin do?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
@@ -787,7 +852,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section id="contact" class="py-5 md:py-10" style="order:{{ $so('cta') }}">
+<section id="contact" class="py-4 md:py-10" style="order:{{ $so('cta') }}">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative rounded-[6px] p-5 md:p-10 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
@@ -801,7 +866,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
-<section class="py-5 md:py-10 IDMEQRUU5ALEO671" style="order:104">
+<section class="pt-4 pb-2 md:pt-10 md:pb-4 IDMEQRUU5ALEO671" style="order:104">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Blogs</p>
@@ -810,7 +875,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore some of our latest insights.</p>
     </div>
 </section>
-<section class="py-5 md:py-10 has-latest-blogs-main IDMEQRTEKNJ4WTN4" style="order:105">
+<section class="pt-2 pb-4 md:py-10 has-latest-blogs-main IDMEQRTEKNJ4WTN4" style="order:105">
     <div class="container mx-auto px-3 sm:px-4 has-latest-blogs">
         <div class="grid grid-cols-12 gap-3 sm:gap-4 latest-blogs-list">
             <p data-raw-content="true" class="text-white">Latest Blogs here...</p>

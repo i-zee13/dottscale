@@ -40,9 +40,9 @@
     @stack('head')
 </head>
 <body class="relative font-secondary bg-primary">
-    <div class="site-bg-layer pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
-        <div class="site-bg-scrim absolute inset-0"></div>
-    </div>
+    <img src="/images/hero-img01.webp?v=30" width="1920" sizes="100vw" alt="bg-image" class="main-bg-img-lg">
+    <img src="/images/hero-img1440.webp?v=30" width="1440" sizes="100vw" alt="bg-image" class="main-bg-img-md">
+    <img src="/images/main-bg-mobile.webp?v=30" width="1080" sizes="100vw" alt="bg-image" class="main-bg-img-sm">
 
     <div id="notifDiv"></div>
     <div class="overlay first all-page"></div>

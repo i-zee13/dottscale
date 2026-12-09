@@ -514,7 +514,7 @@
                 });
             }
 
-            if ($(this).find('.all-client-logos').length > 0) {
+            if ($(this).find('.all-client-logos').length > 0 && $(this).find('.all-client-logos img').length === 0) {
                 $.ajax({
                     url: '/get-client-logos',
                     success: function(response) {
@@ -522,8 +522,8 @@
                             $('.all-client-logos').empty();
                             response.data.forEach(item => {
                                 $('.all-client-logos').append(`
-                                <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 ms:me-8">
-                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="h-[60px] w-full object-contain opacity-70">
+                                <div class="flex items-center justify-center flex-shrink-0 w-[100px] sm:w-[120px] me-4 sm:me-8">
+                                    <img src="/storage/${item.logo}" alt="${item.alt_text}" class="h-[52px] sm:h-[60px] w-full object-contain opacity-80">
                                 </div>
                             `);
                             });
@@ -621,7 +621,7 @@
                 appendServices(limit)
             }
 
-            if ($(this).find('.hasClientReviews').length > 0) {
+            if ($(this).find('.hasClientReviews').length > 0 && $(this).find('.hasClientReviews .swiper-slide').length === 0) {
                 $.ajax({
                     url: '/get-client-reviews',
                     success: function(response) {
@@ -651,7 +651,7 @@
                                 $('.client-reviews').append(`
                                     <div class="swiper-slide">
                                         <div
-                                            class="linear-gradient relative r-b-card flex flex-col justify-between min-h-[260px] sm:min-h-[350px] md:min-h-[470px] rounded-[6px] p-3 md:p-4 bg-bodybg backdrop-blur-[40px] transition duration-300">
+                                            class="linear-gradient relative r-b-card flex flex-col justify-between min-h-[220px] sm:min-h-[350px] md:min-h-[470px] rounded-[6px] p-3 md:p-4 bg-bodybg backdrop-blur-[40px] transition duration-300">
                                             <svg xmlns="http://www.w3.org/2000/svg" class="inline-flex plus-icon1" width="22"
                                                 height="22" fill="#000000" viewBox="0 0 16 16">
                                                 <path
@@ -705,9 +705,8 @@
 
                             setTimeout(() => {var swipper = new Swiper(".reviewSwiper", {
                                     slidesPerView: 1,
-                                    spaceBetween: 20,
+                                    spaceBetween: 16,
                                     direction: 'horizontal',
-                                    rtl: true,
                                     autoplay: {
                                         delay: 3000,
                                         disableOnInteraction: false,
@@ -716,22 +715,18 @@
                                     loop: true,
                                     speed: 800,
                                     breakpoints: {
-                                        // Mobile
                                         640: {
                                             slidesPerView: 1,
-                                            spaceBetween: 20,
+                                            spaceBetween: 16,
                                         },
-                                        // Tablet
                                         768: {
                                             slidesPerView: 2,
                                             spaceBetween: 20,
                                         },
-                                        // Desktop
                                         1024: {
                                             slidesPerView: 3,
                                             spaceBetween: 20,
                                         },
-                                        // Large Desktop
                                         1280: {
                                             slidesPerView: 4,
                                             spaceBetween: 20,

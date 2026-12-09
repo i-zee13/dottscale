@@ -701,6 +701,10 @@ body {
   inset: 0.75rem;
 }
 
+.\!bottom-6 {
+  bottom: 1.5rem !important;
+}
+
 .-top-24 {
   top: -6rem;
 }
@@ -817,16 +821,16 @@ body {
   top: 2px;
 }
 
-.\!bottom-6 {
-  bottom: 1.5rem !important;
-}
-
 .-z-10 {
   z-index: -10;
 }
 
 .-z-\[1\] {
   z-index: -1;
+}
+
+.z-0 {
+  z-index: 0;
 }
 
 .z-10 {
@@ -861,20 +865,16 @@ body {
   z-index: 2;
 }
 
+.z-\[3\] {
+  z-index: 3;
+}
+
 .z-\[999\] {
   z-index: 999;
 }
 
 .z-\[99\] {
   z-index: 99;
-}
-
-.z-0 {
-  z-index: 0;
-}
-
-.z-\[3\] {
-  z-index: 3;
 }
 
 .order-1 {
@@ -887,6 +887,14 @@ body {
 
 .order-3 {
   order: 3;
+}
+
+.order-4 {
+  order: 4;
+}
+
+.order-5 {
+  order: 5;
 }
 
 .col-auto {
@@ -1225,6 +1233,10 @@ body {
   height: 100vh;
 }
 
+.h-\[240px\] {
+  height: 240px;
+}
+
 .max-h-\[250px\] {
   max-height: 250px;
 }
@@ -1237,12 +1249,20 @@ body {
   min-height: 150px;
 }
 
+.min-h-\[230px\] {
+  min-height: 230px;
+}
+
 .min-h-\[250px\] {
   min-height: 250px;
 }
 
 .min-h-\[260px\] {
   min-height: 260px;
+}
+
+.min-h-\[280px\] {
+  min-height: 280px;
 }
 
 .min-h-\[450px\] {
@@ -1261,8 +1281,8 @@ body {
   min-height: 100vh;
 }
 
-.min-h-\[280px\] {
-  min-height: 280px;
+.min-h-\[220px\] {
+  min-height: 220px;
 }
 
 .w-1\.5 {
@@ -1360,6 +1380,10 @@ body {
 
 .w-screen {
   width: 100vw;
+}
+
+.w-\[90px\] {
+  width: 90px;
 }
 
 .max-w-2xl {
@@ -1878,11 +1902,6 @@ body {
      object-position: top;
 }
 
-.object-right {
-  -o-object-position: right;
-     object-position: right;
-}
-
 .p-3 {
   padding: 0.75rem;
 }
@@ -1913,6 +1932,10 @@ body {
 
 .p-\[20px\] {
   padding: 20px;
+}
+
+.p-\[14px\] {
+  padding: 14px;
 }
 
 .px-0 {
@@ -2039,6 +2062,10 @@ body {
   padding-bottom: 1.5rem;
 }
 
+.pb-\[15px\] {
+  padding-bottom: 15px;
+}
+
 .pl-0 {
   padding-left: 0px;
 }
@@ -2075,6 +2102,10 @@ body {
   padding-right: 1rem;
 }
 
+.pt-0 {
+  padding-top: 0px;
+}
+
 .pt-10 {
   padding-top: 2.5rem;
 }
@@ -2103,12 +2134,8 @@ body {
   padding-top: 5px;
 }
 
-.pb-\[15px\] {
-  padding-bottom: 15px;
-}
-
-.pt-0 {
-  padding-top: 0px;
+.pb-2 {
+  padding-bottom: 0.5rem;
 }
 
 .text-left {
@@ -3458,6 +3485,10 @@ header .mil-frame-top .mil-logo svg,
   display: block;
   height: 100vh;
   width: 100vw;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
 }
 
 .main-bg-img-md,
@@ -3478,6 +3509,10 @@ header .mil-frame-top .mil-logo svg,
     display: block;
     height: 100vh;
     width: 100vw;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center;
+       object-position: center;
   }
 }
 
@@ -3495,6 +3530,10 @@ header .mil-frame-top .mil-logo svg,
     display: block;
     height: 100vh;
     width: 100vw;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center;
+       object-position: center;
   }
 }
 
@@ -5201,12 +5240,12 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 }
 
 .site-bg-img {
-  opacity: 0.32;
-  filter: brightness(0.55) saturate(0.85);
+  opacity: 1;
+  filter: none;
 }
 
 .site-bg-scrim {
-  background: linear-gradient(180deg, rgba(8, 5, 1, 0.55) 0%, rgba(8, 5, 1, 0.72) 45%, rgba(8, 5, 1, 0.82) 100%);
+  display: none;
 }
 
 .file\:mr-3::file-selector-button {
@@ -5736,6 +5775,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     margin-top: 0.75rem;
   }
 
+  .sm\:me-8 {
+    margin-inline-end: 2rem;
+  }
+
   .sm\:block {
     display: block;
   }
@@ -5794,6 +5837,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .sm\:h-\[60px\] {
     height: 60px;
+  }
+
+  .sm\:h-\[288px\] {
+    height: 288px;
   }
 
   .sm\:min-h-\[350px\] {
@@ -6200,12 +6247,12 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
     min-height: 300px;
   }
 
-  .md\:min-h-\[470px\] {
-    min-height: 470px;
-  }
-
   .md\:min-h-\[360px\] {
     min-height: 360px;
+  }
+
+  .md\:min-h-\[470px\] {
+    min-height: 470px;
   }
 
   .md\:w-4\/12 {
@@ -6298,6 +6345,10 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .md\:items-start {
     align-items: flex-start;
+  }
+
+  .md\:items-center {
+    align-items: center;
   }
 
   .md\:gap-10 {
@@ -6419,6 +6470,22 @@ img.w-\[16px\].md\:w-\[18px\].h-\[16px\].md\:h-\[18px\].opacity-50.mr-2 {
 
   .md\:pt-6 {
     padding-top: 1.5rem;
+  }
+
+  .md\:pb-0 {
+    padding-bottom: 0px;
+  }
+
+  .md\:pb-8 {
+    padding-bottom: 2rem;
+  }
+
+  .md\:pt-10 {
+    padding-top: 2.5rem;
+  }
+
+  .md\:pb-4 {
+    padding-bottom: 1rem;
   }
 
   .md\:text-2xl {
