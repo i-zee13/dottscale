@@ -555,7 +555,7 @@
 
             if ($(this).find('.list-portfolio-append-div-homepage').length > 0) {
                 $.ajax({
-                    url: `/get-portfolios-latest`,
+                    url: `/get-portfolios/latest`,
                     success: function(response) {
                         if (response.data.length > 0) {
                             $('.list-portfolio-append-div-homepage').empty();
@@ -614,9 +614,11 @@
                 $.ajax({
                     url: `/get-portfolios`,
                     success: function(response) {
-                        allProjectsResponse =   response.data;
-                        if (allProjectsResponse) {
-                            allPorjects     =   allProjectsResponse.data;
+                        allProjectsResponse = response.data;
+                        if (Array.isArray(response.data)) {
+                            allPorjects = response.data;
+                        } else if (allProjectsResponse) {
+                            allPorjects = allProjectsResponse.data || [];
                         }
                         if (allPorjects.length > 0) {
                             appendPortfolios(allPorjects, 'list-portfolio-append-div');

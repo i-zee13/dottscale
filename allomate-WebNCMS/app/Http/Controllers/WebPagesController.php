@@ -480,19 +480,22 @@ class WebPagesController extends Controller
         if (!\Illuminate\Support\Facades\Schema::hasTable('portfolios')) {
             return response()->json(['status' => 'success', 'data' => []]);
         }
-        $query = \App\Models\Portfolio::where('status', 1)->orderBy('id');
-        if ($isLimit !== null && $isLimit !== '' && is_numeric($isLimit)) {
+        $query = \App\Models\Portfolio::where('status', 1)->orderByDesc('id');
+        if ($isLimit === 'latest') {
+            $query->where('is_slider_show', 1)->limit(6);
+        } elseif ($isLimit !== null && $isLimit !== '' && is_numeric($isLimit)) {
             $query->limit((int) $isLimit);
         }
         $rows = $query->get()->map(function ($p) {
             $thumb = $p->thumbnail ?: '';
+            $logo = $p->meta_og_image ?: $thumb;
             return [
                 'id' => $p->id,
                 'portfolio_name' => $p->portfolio_name,
                 'page_route' => $p->page_route,
                 'route' => '/' . ltrim($p->page_route ?: 'our-work', '/'),
                 'thumbnail' => $thumb,
-                'logo' => $thumb,
+                'logo' => $logo,
                 'category_names' => $p->page_title ?: 'Case Study',
                 'status' => $p->status,
             ];

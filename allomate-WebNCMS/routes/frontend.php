@@ -32,6 +32,18 @@ Route::get('/our-work/security-locksmith-okc', [FrontendController::class, 'page
 Route::get('/our-work/moda-kitchen-and-bath', [FrontendController::class, 'page'])->defaults('page', 'our-work.moda-kitchen-and-bath');
 Route::get('/our-work/boxstar-movers', [FrontendController::class, 'page'])->defaults('page', 'our-work.boxstar-movers');
 Route::get('/our-work/miran-motors', [FrontendController::class, 'page'])->defaults('page', 'our-work.miran-motors');
+Route::get('/our-work/v-fix-phone-repair', [FrontendController::class, 'page'])->defaults('page', 'our-work.v-fix-phone-repair');
+Route::get('/our-work/tywi-valley-paving', [FrontendController::class, 'page'])->defaults('page', 'our-work.tywi-valley-paving');
+Route::get('/our-work/affordable-towing', [FrontendController::class, 'page'])->defaults('page', 'our-work.affordable-towing');
+Route::get('/our-work/emdify', [FrontendController::class, 'page'])->defaults('page', 'our-work.emdify');
+Route::get('/our-work/it-firm', [FrontendController::class, 'page'])->defaults('page', 'our-work.it-firm');
+Route::get('/our-work/storeeo-pos', [FrontendController::class, 'page'])->defaults('page', 'our-work.storeeo-pos');
+Route::get('/our-work/safir-tech', [FrontendController::class, 'page'])->defaults('page', 'our-work.safir-tech');
+Route::get('/our-work/miami-rental', [FrontendController::class, 'page'])->defaults('page', 'our-work.miami-rental');
+Route::get('/our-work/pixis', [FrontendController::class, 'page'])->defaults('page', 'our-work.pixis');
+Route::get('/our-work/clickronix', [FrontendController::class, 'page'])->defaults('page', 'our-work.clickronix');
+Route::get('/our-work/sellerfuse', [FrontendController::class, 'page'])->defaults('page', 'our-work.sellerfuse');
+Route::get('/our-work/protego-ai', [FrontendController::class, 'page'])->defaults('page', 'our-work.protego-ai');
 
 Route::get('/services/enterprise-solutions', [FrontendController::class, 'page'])->defaults('page', 'services.enterprise-solutions');
 Route::get('/services/local-seo', [FrontendController::class, 'page'])->defaults('page', 'services.local-seo');

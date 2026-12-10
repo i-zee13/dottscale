@@ -785,6 +785,24 @@ document.addEventListener('DOMContentLoaded', function () {
         ? \App\Models\ClientReviews::where('status', 1)->get()
         : collect();
 @endphp
+<section class="pt-4 pb-4 md:pt-10 md:pb-8 main-portfolio-div-homepage" style="order:99">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="mb-3 sm:mb-5 lg:mb-8 text-left">
+            <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Latest</p>
+            </div>
+            <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Our Latest Project</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-3xl">Recent builds across local services, SaaS, and growth websites — designed for performance, clarity, and conversion.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 list-portfolio-append-div-homepage">
+            <p data-raw-content="true" class="text-white/50">Loading projects…</p>
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/our-work" title="View all projects" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">View All Projects</a>
+        </div>
+    </div>
+</section>
+
 <section class="pt-4 pb-0 md:pt-10 md:pb-0 IDMFDSYSGNP32GC1 all-client-logos-main" style="order:100">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="flex items-center justify-center text-center w-full md:w-[70%] xl:w-[50%] m-auto mb-3 md:mb-5">
