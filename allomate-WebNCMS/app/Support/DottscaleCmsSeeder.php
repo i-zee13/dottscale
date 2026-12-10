@@ -174,73 +174,8 @@ class DottscaleCmsSeeder
 
     private static function seedPortfolios(): void
     {
-        if (!Schema::hasTable('portfolios')) {
-            return;
-        }
-
-        $items = [
-            [
-                'portfolio_name' => 'Khan Law',
-                'page_route' => 'our-work/khan-law',
-                'page_title' => 'Khan Law',
-                'thumbnail' => 'portfolios/khan-law.png',
-            ],
-            [
-                'portfolio_name' => 'Vape Suite',
-                'page_route' => 'our-work/vape-suite',
-                'page_title' => 'Vape Suite',
-                'thumbnail' => 'portfolios/vapesuite.jpg',
-            ],
-            [
-                'portfolio_name' => 'Bni Inks',
-                'page_route' => 'our-work/bni-inks',
-                'page_title' => 'Bni Inks',
-                'thumbnail' => 'portfolios/bni.svg',
-            ],
-            [
-                'portfolio_name' => 'Source Code Academia',
-                'page_route' => 'our-work/source-code-academia',
-                'page_title' => 'Source Code Academia',
-                'thumbnail' => 'portfolios/work-img-002.jpg',
-            ],
-            [
-                'portfolio_name' => 'Green Earth Recycling',
-                'page_route' => 'our-work/green-earth-recyling',
-                'page_title' => 'Green Earth Recycling',
-                'thumbnail' => 'portfolios/work-img-003.jpg',
-            ],
-        ];
-
-        // Prefer anamkhan if khan-law.png missing
-        if (!File::exists(storage_path('app/public/portfolios/khan-law.png'))
-            && File::exists(storage_path('app/public/portfolios/anamkhan.jpg'))) {
-            $items[0]['thumbnail'] = 'portfolios/anamkhan.jpg';
-        }
-        if (!File::exists(storage_path('app/public/portfolios/bni.svg'))
-            && File::exists(storage_path('app/public/portfolios/work-img-001.jpg'))) {
-            $items[2]['thumbnail'] = 'portfolios/work-img-001.jpg';
-        }
-
-        foreach ($items as $item) {
-            $row = self::onlyExisting('portfolios', $item + [
-                'status' => 1,
-                'is_slider_show' => 1,
-                'categories' => null,
-                'created_by' => 1,
-                'updated_by' => 1,
-                'updated_at' => now(),
-            ]);
-            $exists = DB::table('portfolios')->where('page_route', $item['page_route'])->exists();
-            if ($exists) {
-                unset($row['created_by']);
-                DB::table('portfolios')->where('page_route', $item['page_route'])->update($row);
-            } else {
-                if (Schema::hasColumn('portfolios', 'created_at')) {
-                    $row['created_at'] = now();
-                }
-                DB::table('portfolios')->insert($row);
-            }
-        }
+        // Older Allomate demo portfolios are intentionally not seeded.
+        return;
     }
 
     private static function seedAbout(): void

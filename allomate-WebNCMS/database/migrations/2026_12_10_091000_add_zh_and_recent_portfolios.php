@@ -24,6 +24,7 @@ class AddZhAndRecentPortfolios extends Migration
 
         $files = [
             "affordable-towing-logo.png",
+            "affordable-towing-mockup.jpg",
             "affordable-towing-thumb.png",
             "clickronix-logo.png",
             "clickronix-thumb.png",
@@ -33,21 +34,19 @@ class AddZhAndRecentPortfolios extends Migration
             "it-firm-thumb.jpg",
             "miami-rental-logo.png",
             "miami-rental-thumb.png",
-            "pixis-logo.png",
-            "pixis-thumb.png",
             "protego-ai-logo.png",
             "protego-ai-thumb.png",
             "safir-tech-logo.png",
             "safir-tech-thumb.png",
             "sellerfuse-logo.png",
             "sellerfuse-thumb.png",
-            "storeeo-pos-logo.jpg",
-            "storeeo-pos-thumb.jpg",
             "tywi-valley-paving-logo.jpg",
+            "tywi-valley-paving-mockup.jpg",
             "tywi-valley-paving-thumb.jpg",
             "v-fix-phone-repair-logo.webp",
-            "v-fix-phone-repair-thumb.webp"
-];
+            "v-fix-phone-repair-mockup.jpg",
+            "v-fix-phone-repair-thumb.webp",
+        ];
         foreach ($files as $file) {
             $src = public_path('images/portfolios/' . $file);
             if (!File::exists($src)) {
@@ -62,21 +61,21 @@ class AddZhAndRecentPortfolios extends Migration
                 'portfolio_name' => "V-Fix Phone Repair",
                 'page_route' => "our-work/v-fix-phone-repair",
                 'page_title' => "Phone Repair",
-                'thumbnail' => "portfolios/v-fix-phone-repair-thumb.webp",
+                'thumbnail' => "portfolios/v-fix-phone-repair-mockup.jpg",
                 'meta_og_image' => "portfolios/v-fix-phone-repair-logo.webp",
             ],
             [
                 'portfolio_name' => "Tywi Valley Paving",
                 'page_route' => "our-work/tywi-valley-paving",
                 'page_title' => "Driveways & Paving",
-                'thumbnail' => "portfolios/tywi-valley-paving-thumb.jpg",
+                'thumbnail' => "portfolios/tywi-valley-paving-mockup.jpg",
                 'meta_og_image' => "portfolios/tywi-valley-paving-logo.jpg",
             ],
             [
                 'portfolio_name' => "Affordable Towing",
                 'page_route' => "our-work/affordable-towing",
                 'page_title' => "Towing & Roadside",
-                'thumbnail' => "portfolios/affordable-towing-thumb.png",
+                'thumbnail' => "portfolios/affordable-towing-mockup.jpg",
                 'meta_og_image' => "portfolios/affordable-towing-logo.png",
             ],
             [
@@ -94,13 +93,6 @@ class AddZhAndRecentPortfolios extends Migration
                 'meta_og_image' => "portfolios/it-firm-logo.jpg",
             ],
             [
-                'portfolio_name' => "Storeeo POS",
-                'page_route' => "our-work/storeeo-pos",
-                'page_title' => "SaaS / POS",
-                'thumbnail' => "portfolios/storeeo-pos-thumb.jpg",
-                'meta_og_image' => "portfolios/storeeo-pos-logo.jpg",
-            ],
-            [
                 'portfolio_name' => "Safir Tech",
                 'page_route' => "our-work/safir-tech",
                 'page_title' => "IT Services",
@@ -113,13 +105,6 @@ class AddZhAndRecentPortfolios extends Migration
                 'page_title' => "Luxury Rentals",
                 'thumbnail' => "portfolios/miami-rental-thumb.png",
                 'meta_og_image' => "portfolios/miami-rental-logo.png",
-            ],
-            [
-                'portfolio_name' => "Pixis",
-                'page_route' => "our-work/pixis",
-                'page_title' => "AI SaaS",
-                'thumbnail' => "portfolios/pixis-thumb.png",
-                'meta_og_image' => "portfolios/pixis-logo.png",
             ],
             [
                 'portfolio_name' => "Clickronix",
@@ -170,6 +155,6 @@ class AddZhAndRecentPortfolios extends Migration
         if (!Schema::hasTable('portfolios')) {
             return;
         }
-        DB::table('portfolios')->whereIn('page_route', ["our-work/v-fix-phone-repair", "our-work/tywi-valley-paving", "our-work/affordable-towing", "our-work/emdify", "our-work/it-firm", "our-work/storeeo-pos", "our-work/safir-tech", "our-work/miami-rental", "our-work/pixis", "our-work/clickronix", "our-work/sellerfuse", "our-work/protego-ai"])->delete();
+        DB::table('portfolios')->whereIn('page_route', ["our-work/v-fix-phone-repair", "our-work/tywi-valley-paving", "our-work/affordable-towing", "our-work/emdify", "our-work/it-firm", "our-work/safir-tech", "our-work/miami-rental", "our-work/clickronix", "our-work/sellerfuse", "our-work/protego-ai"])->delete();
     }
 }

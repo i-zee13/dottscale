@@ -21,12 +21,6 @@ Route::get('/terms-of-use', [FrontendController::class, 'page'])->defaults('page
 Route::get('/sitemap', [FrontendController::class, 'page'])->defaults('page', 'sitemap')->name('sitemap');
 
 Route::get('/our-work', [FrontendController::class, 'page'])->defaults('page', 'our-work.index')->name('our-work');
-Route::get('/our-work/bni-inks', [FrontendController::class, 'page'])->defaults('page', 'our-work.bni-inks');
-Route::get('/our-work/green-earth-recyling', [FrontendController::class, 'page'])->defaults('page', 'our-work.green-earth-recyling');
-Route::get('/our-work/khan-law', [FrontendController::class, 'page'])->defaults('page', 'our-work.khan-law');
-Route::get('/our-work/psl', [FrontendController::class, 'page'])->defaults('page', 'our-work.psl');
-Route::get('/our-work/source-code-academia', [FrontendController::class, 'page'])->defaults('page', 'our-work.source-code-academia');
-Route::get('/our-work/vape-suite', [FrontendController::class, 'page'])->defaults('page', 'our-work.vape-suite');
 Route::get('/our-work/topstar-air-pros', [FrontendController::class, 'page'])->defaults('page', 'our-work.topstar-air-pros');
 Route::get('/our-work/security-locksmith-okc', [FrontendController::class, 'page'])->defaults('page', 'our-work.security-locksmith-okc');
 Route::get('/our-work/moda-kitchen-and-bath', [FrontendController::class, 'page'])->defaults('page', 'our-work.moda-kitchen-and-bath');
@@ -37,10 +31,8 @@ Route::get('/our-work/tywi-valley-paving', [FrontendController::class, 'page'])-
 Route::get('/our-work/affordable-towing', [FrontendController::class, 'page'])->defaults('page', 'our-work.affordable-towing');
 Route::get('/our-work/emdify', [FrontendController::class, 'page'])->defaults('page', 'our-work.emdify');
 Route::get('/our-work/it-firm', [FrontendController::class, 'page'])->defaults('page', 'our-work.it-firm');
-Route::get('/our-work/storeeo-pos', [FrontendController::class, 'page'])->defaults('page', 'our-work.storeeo-pos');
 Route::get('/our-work/safir-tech', [FrontendController::class, 'page'])->defaults('page', 'our-work.safir-tech');
 Route::get('/our-work/miami-rental', [FrontendController::class, 'page'])->defaults('page', 'our-work.miami-rental');
-Route::get('/our-work/pixis', [FrontendController::class, 'page'])->defaults('page', 'our-work.pixis');
 Route::get('/our-work/clickronix', [FrontendController::class, 'page'])->defaults('page', 'our-work.clickronix');
 Route::get('/our-work/sellerfuse', [FrontendController::class, 'page'])->defaults('page', 'our-work.sellerfuse');
 Route::get('/our-work/protego-ai', [FrontendController::class, 'page'])->defaults('page', 'our-work.protego-ai');

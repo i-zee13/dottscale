@@ -153,160 +153,22 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                                     Our Work
                                 </h2>
                                 <ul>
-                                                                                                                        <li>
-                                                <a href="/our-work/khan-law"
-                                                    title="Khan Law">Khan Law</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/topstar-air-pros"
-                                                    title="Top Star Air Pros">Top Star Air Pros</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/security-locksmith-okc"
-                                                    title="Security Locksmith OKC">Security Locksmith OKC</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/moda-kitchen-and-bath"
-                                                    title="Moda Kitchen and Bath">Moda Kitchen and Bath</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/boxstar-movers"
-                                                    title="BoxStar Movers">BoxStar Movers</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/miran-motors"
-                                                    title="Miran Motors">Miran Motors</a>
-
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/v-fix-phone-repair"
-                                                    title="V-Fix Phone Repair">V-Fix Phone Repair</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/tywi-valley-paving"
-                                                    title="Tywi Valley Paving">Tywi Valley Paving</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/affordable-towing"
-                                                    title="Affordable Towing">Affordable Towing</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/emdify"
-                                                    title="Emdify">Emdify</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/it-firm"
-                                                    title="IT FIRM Solutions">IT FIRM Solutions</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/storeeo-pos"
-                                                    title="Storeeo POS">Storeeo POS</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/safir-tech"
-                                                    title="Safir Tech">Safir Tech</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/miami-rental"
-                                                    title="Miami Rental">Miami Rental</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/pixis"
-                                                    title="Pixis">Pixis</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/clickronix"
-                                                    title="Clickronix">Clickronix</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/sellerfuse"
-                                                    title="Sellerfuse">Sellerfuse</a>
-                                            </li>
-                                                                                                                        <li>
-                                                <a href="/our-work/protego-ai"
-                                                    title="Protego AI">Protego AI</a>
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/smoknic"
-                                                    title="Smoknic">Smoknic</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/bni-inks"
-                                                    title="Bni Inks">Bni Inks</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/disposable-vaping"
-                                                    title="Disposable Vaping">Disposable Vaping</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/psl"
-                                                    title="Pakistan Sign Langugae">Pakistan Sign Langugae</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/vape-suite"
-                                                    title="Vape Suite">Vape Suite</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/source-code-academia"
-                                                    title="Source Code Academia">Source Code Academia</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/danpak"
-                                                    title="Danpak">Danpak</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/iron-horse-residential"
-                                                    title="Iron Horse Residential">Iron Horse Residential</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/al-khair-distribution"
-                                                    title="Al Khair Distribution">Al Khair Distribution</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/green-earth-recyling"
-                                                    title="Green Earth Recyling">Green Earth Recyling</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/astorion"
-                                                    title="Astorion">Astorion</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/masaj"
-                                                    title="Masaj">Masaj</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/picpax"
-                                                    title="PicPax">PicPax</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/h-shippers"
-                                                    title="H Shippers">H Shippers</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/our-work/pocket-help"
-                                                    title="Pocket Help">Pocket Help</a>
-
-                                            </li>
-                                                                                                            </ul>
+                                            <li><a href="/our-work/v-fix-phone-repair" title="V-Fix Phone Repair">V-Fix Phone Repair</a></li>
+                                            <li><a href="/our-work/tywi-valley-paving" title="Tywi Valley Paving">Tywi Valley Paving</a></li>
+                                            <li><a href="/our-work/affordable-towing" title="Affordable Towing">Affordable Towing</a></li>
+                                            <li><a href="/our-work/topstar-air-pros" title="Top Star Air Pros">Top Star Air Pros</a></li>
+                                            <li><a href="/our-work/security-locksmith-okc" title="Security Locksmith OKC">Security Locksmith OKC</a></li>
+                                            <li><a href="/our-work/moda-kitchen-and-bath" title="Moda Kitchen and Bath">Moda Kitchen and Bath</a></li>
+                                            <li><a href="/our-work/boxstar-movers" title="BoxStar Movers">BoxStar Movers</a></li>
+                                            <li><a href="/our-work/miran-motors" title="Miran Motors">Miran Motors</a></li>
+                                            <li><a href="/our-work/emdify" title="Emdify">Emdify</a></li>
+                                            <li><a href="/our-work/it-firm" title="IT FIRM Solutions">IT FIRM Solutions</a></li>
+                                            <li><a href="/our-work/safir-tech" title="Safir Tech">Safir Tech</a></li>
+                                            <li><a href="/our-work/miami-rental" title="Miami Rental">Miami Rental</a></li>
+                                            <li><a href="/our-work/clickronix" title="Clickronix">Clickronix</a></li>
+                                            <li><a href="/our-work/sellerfuse" title="Sellerfuse">Sellerfuse</a></li>
+                                            <li><a href="/our-work/protego-ai" title="Protego AI">Protego AI</a></li>
+                                </ul>
                                                                                 
                                                                         </div>
                     

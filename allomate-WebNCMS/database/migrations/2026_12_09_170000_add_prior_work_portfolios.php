@@ -22,25 +22,25 @@ class AddPriorWorkPortfolios extends Migration
             File::makeDirectory($publicStorage, 0755, true);
         }
 
-        $thumbs = [
+        $files = [
+            'topstar-air-pros-mockup.jpg',
             'topstar-air-pros-thumb.png',
+            'security-locksmith-okc-mockup.jpg',
             'security-locksmith-thumb.png',
+            'moda-kitchen-and-bath-mockup.jpg',
             'moda-kitchen-thumb.png',
+            'boxstar-movers-mockup.jpg',
             'boxstar-movers-thumb.png',
+            'miran-motors-mockup.jpg',
             'miran-motors-thumb.png',
         ];
-        foreach ($thumbs as $thumb) {
-            $src = public_path('images/portfolios/' . $thumb);
+        foreach ($files as $file) {
+            $src = public_path('images/portfolios/' . $file);
             if (!File::exists($src)) {
-                $alt = public_path('images/' . str_replace('-thumb', '', $thumb));
-                if (File::exists($alt)) {
-                    $src = $alt;
-                } else {
-                    continue;
-                }
+                continue;
             }
-            File::copy($src, $destDir . '/' . $thumb);
-            File::copy($src, $publicStorage . '/' . $thumb);
+            File::copy($src, $destDir . '/' . $file);
+            File::copy($src, $publicStorage . '/' . $file);
         }
 
         $rows = [
@@ -48,31 +48,36 @@ class AddPriorWorkPortfolios extends Migration
                 'portfolio_name' => 'Top Star Air Pros',
                 'page_route' => 'our-work/topstar-air-pros',
                 'page_title' => 'Top Star Air Pros',
-                'thumbnail' => 'portfolios/topstar-air-pros-thumb.png',
+                'thumbnail' => 'portfolios/topstar-air-pros-mockup.jpg',
+                'meta_og_image' => 'portfolios/topstar-air-pros-thumb.png',
             ],
             [
                 'portfolio_name' => 'Security Locksmith OKC',
                 'page_route' => 'our-work/security-locksmith-okc',
                 'page_title' => 'Security Locksmith OKC',
-                'thumbnail' => 'portfolios/security-locksmith-thumb.png',
+                'thumbnail' => 'portfolios/security-locksmith-okc-mockup.jpg',
+                'meta_og_image' => 'portfolios/security-locksmith-thumb.png',
             ],
             [
                 'portfolio_name' => 'Moda Kitchen and Bath',
                 'page_route' => 'our-work/moda-kitchen-and-bath',
                 'page_title' => 'Moda Kitchen and Bath',
-                'thumbnail' => 'portfolios/moda-kitchen-thumb.png',
+                'thumbnail' => 'portfolios/moda-kitchen-and-bath-mockup.jpg',
+                'meta_og_image' => 'portfolios/moda-kitchen-thumb.png',
             ],
             [
                 'portfolio_name' => 'BoxStar Movers',
                 'page_route' => 'our-work/boxstar-movers',
                 'page_title' => 'BoxStar Movers',
-                'thumbnail' => 'portfolios/boxstar-movers-thumb.png',
+                'thumbnail' => 'portfolios/boxstar-movers-mockup.jpg',
+                'meta_og_image' => 'portfolios/boxstar-movers-thumb.png',
             ],
             [
                 'portfolio_name' => 'Miran Motors',
                 'page_route' => 'our-work/miran-motors',
                 'page_title' => 'Miran Motors',
-                'thumbnail' => 'portfolios/miran-motors-thumb.png',
+                'thumbnail' => 'portfolios/miran-motors-mockup.jpg',
+                'meta_og_image' => 'portfolios/miran-motors-thumb.png',
             ],
         ];
 
@@ -84,7 +89,6 @@ class AddPriorWorkPortfolios extends Migration
                 'is_slider_show' => 1,
                 'categories' => null,
                 'page_meta_tags' => null,
-                'meta_og_image' => null,
                 'created_by' => 1,
                 'updated_by' => 1,
                 'updated_at' => $now,
