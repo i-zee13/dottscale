@@ -794,7 +794,7 @@ document.addEventListener('DOMContentLoaded', function () {
             <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Our Latest Project</h2>
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-3xl">Recent builds across local services, SaaS, and growth websites — designed for performance, clarity, and conversion.</p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 list-portfolio-append-div-homepage">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch list-portfolio-append-div-homepage">
             <p data-raw-content="true" class="text-white/50">Loading projects…</p>
         </div>
         <div class="mt-5 md:mt-8">

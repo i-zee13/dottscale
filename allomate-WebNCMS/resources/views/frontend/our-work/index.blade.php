@@ -33,7 +33,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
 </section>
                     <section class="py-5 md:py-10 main-portfolio-div IDMF0Z9SULTJPXF17 IDMFCBRD4KEC6FM0">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 list-portfolio-append-div">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch list-portfolio-append-div">
             <p data-raw-content="true" class="text-white">Portfolios list here...</p>
         </div>
     </div>

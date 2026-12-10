@@ -561,39 +561,24 @@
                             $('.list-portfolio-append-div-homepage').empty();
                             response.data.forEach(project => {
                                 $('.list-portfolio-append-div-homepage').append(`
-                                    <div>
-                                        <a href="${project.route ? project.route : 'javascript:void(0);'}" class="flex flex-col justify-center items-stretch mx-auto relative overflow-hidden no-underline group">
-
-                                            <!-- Image Container -->
-                                            <div class="relative flex justify-center items-center overflow-hidden rounded-[6px]">
-                                                <!-- Logo Overlay -->
-                                                <div
-                                                    class="absolute w-full h-full bg-[#212529a1] cursor-pointer z-[1] opacity-100 hover:opacity-0 transition-opacity duration-300">
-                                                    <div class="absolute z-[99] opacity-100 text-white text-center h-full mx-auto left-0 right-0 uppercase font-medium text-base flex justify-center items-center">
-                                                        <figure> <img width="150" height="150" src="/storage/${project.logo}" alt="Project Images"
-                                                            class="w-full max-w-[180px] h-full scale-80 [filter:drop-shadow(2px_2px_3px_rgba(0,0,0,0.8))]">
-                                                        </figure>
-                                                    </div>
+                                    <div class="portfolio-card-item h-full">
+                                        <a href="${project.route ? project.route : 'javascript:void(0);'}" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                                            <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px]">
+                                                <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300 flex justify-center items-center">
+                                                    <img width="150" height="150" src="/storage/${project.logo}" alt="${project.portfolio_name || 'Project'}"
+                                                        class="portfolio-card-logo max-w-[140px] max-h-[72px] w-auto h-auto object-contain [filter:drop-shadow(2px_2px_3px_rgba(0,0,0,0.8))]">
                                                 </div>
-
-                                                <!-- Main Image -->
-                                                <figure> <img width="300" height="300" src="/storage/${project.thumbnail}"
-                                                        class="w-full min-h-[full] object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
-                                                </figure>
+                                                <img width="300" height="300" src="/storage/${project.thumbnail}" alt=""
+                                                    class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
                                             </div>
-
-                                            <!-- Content -->
-                                            <div class="mt-2.5">
-                                                <div class="group backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide">
-
-                                                    <div class="relative flex items-center justify-between z-10">
-                                                        <h3 class="m-0 text-lg font-primary font-medium leading-none text-bodybg group-hover:text-primary">${project.portfolio_name}</h3>
-                                                        <p class="m-0 text-sm font-secondary text-bodybg/70 group-hover:text-primary">
-                                                            ${project.category_names}</p>
+                                            <div class="mt-2.5 mt-auto">
+                                                <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                                                    <div class="relative flex items-center justify-between gap-3 z-10">
+                                                        <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">${project.portfolio_name}</h3>
+                                                        <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">${project.category_names}</p>
                                                     </div>
                                                 </div>
                                             </div>
-
                                         </a>
                                     </div>
                                 `);
@@ -1365,39 +1350,24 @@
             }
             data.forEach(project => {
                 $(`.${appendDiv}`).append(`
-                    <div>
-                        <a href="${project.route ? project.route : 'javascript:void(0);'}" class="flex flex-col justify-center items-stretch mx-auto relative overflow-hidden no-underline group">
-
-                            <!-- Image Container -->
-                            <div class="relative flex justify-center items-center overflow-hidden rounded-[6px]">
-                                <!-- Logo Overlay -->
-                                <div
-                                    class="absolute w-full h-full bg-[#212529a1] cursor-pointer z-[1] opacity-100 hover:opacity-0 transition-opacity duration-300">
-                                    <div class="absolute z-[99] opacity-100 text-white text-center h-full mx-auto left-0 right-0 uppercase font-medium text-base flex justify-center items-center">
-                                        <figure> <img width="150" height="150" src="/storage/${project.logo}" alt="Project Images"
-                                            class="w-full max-w-[180px] h-full scale-80 [filter:drop-shadow(2px_2px_3px_rgba(0,0,0,0.8))]">
-                                        </figure>
-                                    </div>
+                    <div class="portfolio-card-item h-full">
+                        <a href="${project.route ? project.route : 'javascript:void(0);'}" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                            <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px]">
+                                <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300 flex justify-center items-center">
+                                    <img width="150" height="150" src="/storage/${project.logo}" alt="${project.portfolio_name || 'Project'}"
+                                        class="portfolio-card-logo max-w-[140px] max-h-[72px] w-auto h-auto object-contain [filter:drop-shadow(2px_2px_3px_rgba(0,0,0,0.8))]">
                                 </div>
-
-                                <!-- Main Image -->
-                                <figure> <img width="300" height="300" src="/storage/${project.thumbnail}"
-                                        class="w-full min-h-[full] object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
-                                </figure>
+                                <img width="300" height="300" src="/storage/${project.thumbnail}" alt=""
+                                    class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
                             </div>
-
-                            <!-- Content -->
-                            <div class="mt-2.5">
-                                <div class="group backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide">
-
-                                    <div class="relative flex items-center justify-between z-10">
-                                        <h3 class="m-0 text-lg font-primary font-medium leading-none text-bodybg group-hover:text-primary">${project.portfolio_name}</h3>
-                                        <p class="m-0 text-sm font-secondary text-bodybg/70 group-hover:text-primary">
-                                            ${project.category_names}</p>
+                            <div class="mt-2.5 mt-auto">
+                                <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                                    <div class="relative flex items-center justify-between gap-3 z-10">
+                                        <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">${project.portfolio_name}</h3>
+                                        <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">${project.category_names}</p>
                                     </div>
                                 </div>
                             </div>
-
                         </a>
                     </div>
                 `);
