@@ -502,7 +502,9 @@ class WebPagesController extends Controller
     }
     public function getTestimonials()
     {
-        $reviews = ClientReviews::where('status', 1)->get();
+        $reviews = \Illuminate\Support\Facades\Schema::hasTable('testimonials')
+            ? ClientReviews::where('status', 1)->get()
+            : collect();
         return response()->json(['status' => 'success', 'reviews' => $reviews]);
     }
     public function getServices($limit = null)

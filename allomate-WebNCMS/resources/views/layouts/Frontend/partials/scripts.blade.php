@@ -739,10 +739,11 @@
                             }, 50);
 
 
-                        } else {
-                            $('.mainReviewsClient').remove();
                         }
 
+                    },
+                    error: function () {
+                        // keep server-rendered reviews if API fails
                     }
                 });
             }
