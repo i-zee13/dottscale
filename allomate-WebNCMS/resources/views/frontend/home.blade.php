@@ -1,19 +1,19 @@
 @extends('layouts.Frontend.app')
 
 @section('title')
-Dott Scale — Digital Marketing Agency in Austin, TX
+Digital Marketing Agency Austin, TX | Dott Scale
 @endsection
 
 @section('meta_description')
-We help businesses grow through SEO, web development, paid advertising, social media, reputation management, branding, and AI automation.
+Looking for a digital marketing agency in Austin, TX? Dott Scale helps local service businesses attract customers through SEO, Google Ads and conversion-focused websites.
 @endsection
 
 @section('meta_keywords')
-Dott Scale, digital marketing agency Austin, local SEO, Google Ads, web design, Austin TX
+Digital Marketing Agency Austin, Austin Digital Marketing Agency, Digital Marketing Company Austin, Marketing Agency Austin, Digital Marketing Services Austin, Digital Marketing Agency for Small Businesses Austin
 @endsection
 
 @section('og_description')
-Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation built to grow local businesses.
+Looking for a digital marketing agency in Austin, TX? Dott Scale helps local service businesses attract customers through SEO, Google Ads and conversion-focused websites.
 @endsection
 
 @section('content')
@@ -34,79 +34,83 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
         $decoded = is_string($raw) ? json_decode($raw, true) : $raw;
         return is_array($decoded) && count($decoded) ? $decoded : $fallback;
     };
-    $heroHeading = $home?->heading_1 ?? 'Digital Marketing Agency in Austin, TX';
-    $heroParagraph = $home?->heading_2 ?? 'We help businesses grow through SEO, web development, paid advertising, social media, reputation management, branding, and AI automation.';
-    $heroCtaPrimary = $home?->hero_cta_primary ?? 'Get a Free Strategy Call';
-    $heroCtaSecondary = $home?->hero_cta_secondary ?? 'Get Started';
-    $aboutHeading = $home?->large_heading ?? 'Digital marketing for businesses in Austin, TX';
-    $aboutParagraph = $home?->paragraph ?? "Austin's business market is crowded and search-driven — customers decide who to call largely based on who shows up first in Google Search and Maps. We build that visibility from the ground up: a Google Business Profile that ranks, a website that converts once someone clicks, and a reputation that holds up under scrutiny. Local SEO and paid advertising work together so you're found in the moment someone's ready to hire, and every channel feeds a website built to close the deal, not just collect a visit.";
-    $aboutCta = $home?->award_heading ?? 'Learn More About Us';
-    $aboutEyebrow = $home?->about_eyebrow ?? 'Local to Austin';
+    $heroHeading = 'Ads and Websites That Turn Clicks Into Clients.';
+    $heroParagraph = 'Your next customer is already searching. Make sure they find your business, trust what they see, and know exactly how to get in touch.';
+    $heroCtaPrimary = 'Book a Growth Call';
+    $heroCtaSecondary = 'Explore Our Services';
+    $aboutHeading = 'Digital Marketing for Businesses Ready to Grow.';
+    $aboutParagraph = 'Growing a local business online takes more than having a website or running a few ads. It takes a connected approach to getting found, earning trust, and turning interest into action. Dott Scale helps businesses strengthen their digital presence through practical marketing strategies and execution across search, advertising, and website experiences.';
+    $aboutCta = 'More About Dott Scale';
+    $aboutEyebrow = 'Get to Know Dott Scale';
     $desktopImg = $homeImg($home?->desktop_img, '/images/hero-orange-source.jpg') . '?v=16';
     $mobileImg = $homeImg($home?->mobile_img, '/images/hero-orange-source.jpg') . '?v=16';
     $aboutImg = '/images/about-local-austin.jpg?v=2';
-    $stats = $homeJson($home?->stats_json ?? null, [
-        ['value' => '40+', 'label' => 'Businesses helped'],
-        ['value' => '5+', 'label' => 'Years of experience'],
-        ['value' => '120+', 'label' => 'Projects completed'],
-        ['value' => '4.9★', 'label' => 'Average client rating'],
-    ]);
-    $servicesEyebrow = $home?->services_eyebrow ?? 'What we do';
-    $servicesHeading = $home?->services_heading ?? 'Digital marketing services for Austin businesses';
-    $whyEyebrow = $home?->why_eyebrow ?? 'Why Dott Scale';
-    $whyHeading = $home?->why_heading ?? 'A growth partner, not just another marketing agency';
-    $whyItems = $homeJson($home?->why_json ?? null, [
-        ['title' => 'Strategy before execution', 'text' => 'We map the plan before we touch a single ad or page.'],
-        ['title' => 'Data-driven decisions', 'text' => 'Every move is backed by numbers, not guesswork.'],
-        ['title' => 'SEO, paid, and web working together', 'text' => 'Channels are built to reinforce each other, not compete.'],
-        ['title' => 'Transparent reporting', 'text' => "You'll always know what's working and what isn't."],
-        ['title' => 'Conversion-focused approach', 'text' => "Traffic that doesn't turn into calls isn't the goal."],
-        ['title' => 'Scalable systems', 'text' => 'Built to grow with you, from one market to many.'],
-    ]);
-    $aboutList = $homeJson($home?->about_list_json ?? null, [
-        'Austin market positioning', 'Local search visibility', 'Google Business Profile', 'Search engine optimization',
-        'Paid advertising', 'Website conversion', 'Reputation management', 'Local customer acquisition',
-    ]);
-    $processEyebrow = $home?->process_eyebrow ?? 'Process';
-    $processHeading = $home?->process_heading ?? 'How we grow your business';
-    $processItems = $homeJson($home?->process_json ?? null, [
-        ['n' => '01', 'title' => 'Discover', 'text' => 'Understand your business, market, competitors, and goals.'],
-        ['n' => '02', 'title' => 'Build', 'text' => 'Website, SEO foundations, campaigns, branding, and systems.'],
-        ['n' => '03', 'title' => 'Optimize', 'text' => 'Use data to improve rankings, traffic, leads, and conversions.'],
-        ['n' => '04', 'title' => 'Scale', 'text' => 'Expand the strategies and channels that are proving out.'],
-    ]);
-    $proofEyebrow = 'Tangible Results';
-    $proofHeading = 'Proof across industries, not pitches';
-    $proofIntro = 'From local SEO growth to paid ads to websites that convert, our work shows up in the numbers. Every result here is earned, measured, and real.';
-    $proofStatLeftTitle = '3× MORE CALLS';
-    $proofStatLeftText = 'The average lift local businesses see after Google Business Profile and map-pack optimization.';
-    $proofMidTitle = 'Local Growth Is in Our DNA';
-    $proofMidText = 'We build visibility where Austin customers actually search — Maps, Google, and high-intent ads — then land them on pages designed to book the job. SEO, paid, and web work as one system.';
-    $proofStatRightTitle = '75% FASTER';
-    $proofStatRightText = 'How quickly leads get answered when tracking, CTAs, and follow-up systems replace guesswork.';
+    $statsEyebrow = 'Built Around Business Growth';
+    $stats = [
+        ['value' => 'Strategy First', 'label' => 'Understand the business before recommending where to invest.'],
+        ['value' => 'Local Market Focus', 'label' => 'Built for businesses that serve customers nearby.'],
+        ['value' => 'Conversion-Focused', 'label' => 'Visibility that leads to enquiries, not just traffic.'],
+        ['value' => 'Transparent Reporting', 'label' => 'Clear progress on the outcomes that matter.'],
+    ];
+    $servicesEyebrow = 'What We Do';
+    $servicesHeading = 'Digital Marketing Services for Austin Businesses';
+    $servicesIntro = 'Getting noticed online is only the first step. Your marketing needs to bring the right people to your business and make it easy for them to take action. We bring together the key digital channels your business needs to improve visibility, attract potential customers, and generate more opportunities.';
+    $whyEyebrow = 'A Different Kind of Growth Partner';
+    $whyHeading = 'A Growth Partner, Not Just Another Marketing Agency.';
+    $whyIntro = "Your business doesn't need disconnected marketing activities. It needs a clear strategy that connects visibility, advertising, your website, and the customer journey.";
+    $whyItems = [
+        ['title' => 'Strategy Before Activity', 'text' => 'We start by understanding your business, services, audience, and goals before recommending where to invest your marketing effort.'],
+        ['title' => 'Marketing With a Purpose', 'text' => 'Every campaign, page, and marketing activity should have a clear role in helping your business attract and convert potential customers.'],
+        ['title' => 'Connected Digital Channels', 'text' => 'Your website, search presence, paid campaigns, and brand experience should work together—not compete for attention.'],
+        ['title' => 'Focus on Meaningful Progress', 'text' => 'We look beyond surface-level activity and focus on the outcomes that matter: visibility, relevant traffic, enquiries, and opportunities.'],
+    ];
+    $aboutList = [
+        'Getting found in local search', 'Earning trust online', 'Turning interest into action', 'Search visibility',
+        'Paid advertising', 'Website experiences', 'Practical marketing strategy', 'Local service growth',
+    ];
+    $processEyebrow = 'Our Approach';
+    $processHeading = 'A Clearer Process. A Smarter Way to Grow.';
+    $processItems = [
+        ['n' => '01', 'title' => 'Discover', 'text' => 'We learn about your business, services, target customers, market, and current digital presence.'],
+        ['n' => '02', 'title' => 'Strategize', 'text' => 'We identify opportunities and build a focused plan around your goals, audience, and available marketing channels.'],
+        ['n' => '03', 'title' => 'Execute', 'text' => 'We put the strategy into action through the relevant combination of SEO, paid advertising, website improvements, and digital marketing.'],
+        ['n' => '04', 'title' => 'Improve', 'text' => 'We review performance, identify what can be improved, and refine the approach as your business and market evolve.'],
+    ];
+    $proofEyebrow = 'Built Around Real Business Needs';
+    $proofHeading = 'Proven Work. Practical Digital Strategies.';
+    $proofIntro = "Every business has a different market, audience, and growth challenge. That's why we focus on understanding the problem before choosing the solution.";
+    $proofStatLeftTitle = 'STRATEGY FIRST';
+    $proofStatLeftText = 'We start with the business challenge, then choose the digital work that fits — not a one-size package.';
+    $proofMidTitle = 'Digital Strategy + Creative Execution';
+    $proofMidText = 'Explore how our work brings together digital strategy, creative execution, and customer-focused experiences built for real service businesses.';
+    $proofStatRightTitle = 'CUSTOMER-FOCUSED';
+    $proofStatRightText = 'From search to website to enquiry, every touchpoint is shaped around how local customers actually decide.';
     $proofLeftImg = '/images/proof-left.jpg?v=3';
     $proofRightImg = '/images/proof-celebration.jpg?v=2';
-    $proofItems = $homeJson($home?->proof_json ?? null, []);
-    $industriesEyebrow = $home?->industries_eyebrow ?? 'Who we work with';
-    $industriesHeading = $home?->industries_heading ?? 'Industries we serve';
-    $industries = $homeJson($home?->industries_json ?? null, [
-        'Home Services', 'Professional Services', 'Local Businesses', 'E-commerce', 'Healthcare', 'Real Estate', 'B2B',
-    ]);
-    $visibilityEyebrow = $home?->visibility_eyebrow ?? 'Local visibility';
-    $visibilityHeading = $home?->visibility_heading ?? 'Get found where Austin customers are searching';
-    $visibilityList = $homeJson($home?->visibility_list_json ?? null, [
-        'Google Search & Maps rankings', 'Google Business Profile optimization', 'Reviews and reputation signals',
-        'Local citations and listings', 'Local landing pages built to convert',
-    ]);
-    $visibilityCtaText = $home?->visibility_cta_text ?? 'See our Local SEO service';
-    $visibilityCtaLink = $home?->visibility_cta_link ?? 'services/local-seo';
-    $visibilityCardTitle = $home?->visibility_card_title ?? 'Dott Scale';
-    $visibilityCardSubtitle = $home?->visibility_card_subtitle ?? 'Austin, Texas';
-    $visibilityCardRating = $home?->visibility_card_rating ?? '★★★★★ 4.9 on Google · 40+ reviews';
-    $ctaHeading = $home?->cta_heading ?? 'Ready to grow your business?';
-    $ctaParagraph = $home?->cta_paragraph ?? "Tell us about your business and we'll map out where the fastest wins are.";
-    $ctaPrimary = $home?->cta_primary_text ?? 'Book Your Free Strategy Call';
-    $ctaSecondary = $home?->cta_secondary_text ?? 'Explore Our Services';
+    $proofItems = [];
+    $industriesEyebrow = 'Who We Work With';
+    $industriesHeading = 'Digital Growth for Businesses That Serve Local Customers.';
+    $industries = [
+        'Home Services', 'Contractors & Construction', 'Roofing & Exterior Services', 'Plumbing & HVAC', 'Electrical Services', 'Other Local Service Businesses',
+    ];
+    $visibilityEyebrow = 'Be Visible When It Matters';
+    $visibilityHeading = 'Get Found Where Austin Customers Are Searching.';
+    $visibilityList = [
+        'What services your business offers', 'Which areas you serve', 'Why your business is relevant to their search', 'How they can contact you or request a quote',
+    ];
+    $visibilityCtaText = 'Improve Your Local Visibility';
+    $visibilityCtaLink = 'services/local-seo';
+    $visibilityCardTitle = 'Dott Scale';
+    $visibilityCardSubtitle = 'Austin, Texas';
+    $visibilityCardRating = 'Serving Austin, TX and the surrounding market';
+    $ctaHeading = 'Ready to Turn More Searches Into Business Opportunities?';
+    $ctaParagraph = "Your next stage of growth starts with understanding what's working, what's missing, and where the best opportunities are. Let's talk about your business and build a digital marketing approach around your goals.";
+    $ctaPrimary = 'Book a Strategy Call';
+    $ctaSecondary = 'Contact Our Team';
+    $horizonEyebrow = 'Our Thinking';
+    $horizonHeading = "Your Business Doesn't Need More Noise. It Needs the Right Direction.";
+    $horizonText = 'Digital marketing changes. Customer expectations change. Your business needs a strategy that can adapt without losing sight of what matters. We focus on building a strong connection between how customers find you, what they experience, and how they become enquiries.';
+    $horizonCta = 'Build a Smarter Growth Strategy';
     $defaultSectionOrder = [
         'hero' => 1, 'stats' => 2, 'services' => 3, 'about' => 4, 'why' => 5,
         'industries' => 6, 'visibility' => 7, 'process' => 8, 'proof' => 9, 'horizon' => 10, 'cta' => 110,
@@ -147,36 +151,36 @@ Digital marketing agency in Austin, TX — SEO, ads, websites, and reputation bu
             'img_lg' => '/images/hero-slide-1-lg.jpg?v=1',
             'img_md' => '/images/hero-slide-1-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-1-sm.jpg?v=1',
-            'eyebrow' => 'Local SEO · Austin',
-            'heading' => 'Get found where Austin customers search',
-            'text' => 'Local SEO, Google Business Profile, and Maps rankings that put your business in front of ready-to-buy customers.',
+            'eyebrow' => 'Digital Growth for Local Businesses',
+            'heading' => $heroHeading,
+            'text' => $heroParagraph . ' Dott Scale helps Austin service businesses grow through strategic digital marketing, search visibility, paid advertising, and websites built to turn visitors into enquiries.',
             'cta1' => $heroCtaPrimary,
             'cta1_href' => '/contact-us',
-            'cta2' => 'Local SEO',
+            'cta2' => $heroCtaSecondary,
             'cta2_href' => '#services',
         ],
         [
             'img_lg' => '/images/hero-slide-2-lg.jpg?v=1',
             'img_md' => '/images/hero-slide-2-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-2-sm.jpg?v=1',
-            'eyebrow' => 'PPC · Web · Growth',
-            'heading' => 'Ads and websites that turn clicks into clients',
-            'text' => 'Google Ads, conversion-focused web design, and AI automation — built so traffic becomes calls, leads, and revenue.',
-            'cta1' => 'Book Your Free Strategy Call',
+            'eyebrow' => 'Digital Growth for Local Businesses',
+            'heading' => $heroHeading,
+            'text' => 'More visibility. Better enquiries. A stronger online presence.',
+            'cta1' => $heroCtaPrimary,
             'cta1_href' => '/contact-us',
-            'cta2' => 'Our Services',
+            'cta2' => $heroCtaSecondary,
             'cta2_href' => '#services',
         ],
         [
             'img_lg' => '/images/hero-slide-3-lg.jpg?v=1',
             'img_md' => '/images/hero-slide-3-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-3-sm.jpg?v=1',
-            'eyebrow' => 'Branding · Social · Reputation',
-            'heading' => 'Stand out in a crowded Austin market',
-            'text' => 'Brand identity, social media, and reputation management that make your business look as strong as it performs.',
-            'cta1' => 'Get a Free Strategy Call',
+            'eyebrow' => 'Digital Growth for Local Businesses',
+            'heading' => $heroHeading,
+            'text' => 'Your next customer is already searching. Make sure they find your business, trust what they see, and know exactly how to get in touch.',
+            'cta1' => $heroCtaPrimary,
             'cta1_href' => '/contact-us',
-            'cta2' => 'Explore Services',
+            'cta2' => $heroCtaSecondary,
             'cta2_href' => '#services',
         ],
     ];
@@ -488,10 +492,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <section class="py-4 md:py-8" style="order:{{ $so('stats') }}">
     <div class="container mx-auto px-3 sm:px-4">
+        <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
+            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $statsEyebrow }}</p>
+        </div>
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
             @foreach($stats as $stat)
             <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6 text-center">
-                <div class="font-primary text-2xl md:text-4xl font-bold text-secondary mb-1">{{ $stat['value'] ?? '' }}</div>
+                <div class="font-primary text-base sm:text-lg md:text-xl font-bold text-secondary mb-1">{{ $stat['value'] ?? '' }}</div>
                 <p class="font-secondary text-xs sm:text-sm text-bodybg/70 m-0">{{ $stat['label'] ?? '' }}</p>
             </div>
             @endforeach
@@ -510,7 +517,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $servicesEyebrow }}</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-5 lg:mb-7">{{ $servicesHeading }}</h2>
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-4">{{ $servicesHeading }}</h2>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-4xl mb-4 md:mb-7">{{ $servicesIntro }}</p>
         @if($svcList->isEmpty())
         <p class="font-secondary text-sm text-bodybg/70">Services coming soon.</p>
         @else
@@ -598,6 +606,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 </div>
             </div>
         </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/services" title="View All Services" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">View All Services</a>
+        </div>
         @endif
     </div>
 </section>
@@ -607,14 +618,18 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $whyEyebrow }}</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-4 md:mb-7">{{ $whyHeading }}</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-4">{{ $whyHeading }}</h2>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-4xl mb-4 md:mb-7">{{ $whyIntro }}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
             @foreach($whyItems as $item)
             <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6 pl-4 border-l-2 border-l-secondary">
                 <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold text-bodybg mb-2">{{ $item['title'] ?? '' }}</h3>
                 <p data-raw-content="true" class="font-secondary text-sm text-bodybg/70 m-0">{{ $item['text'] ?? '' }}</p>
             </div>
             @endforeach
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/contact-us" title="Let's Talk About Your Growth" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Let's Talk About Your Growth</a>
         </div>
     </div>
 </section>
@@ -654,7 +669,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $processEyebrow }}</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-4 md:mb-7">{{ $processHeading }}</h2>
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-4">{{ $processHeading }}</h2>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-4xl mb-4 md:mb-7">Good marketing starts with understanding where your business is today and identifying what will make the biggest difference next.</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
             @foreach($processItems as $item)
             <div class="svc-hover-card relative bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-6">
@@ -664,6 +680,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 <p data-raw-content="true" class="font-secondary text-sm text-bodybg/70 m-0">{{ $item['text'] ?? '' }}</p>
             </div>
             @endforeach
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/contact-us" title="Start Your Growth Journey" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Start Your Growth Journey</a>
         </div>
     </div>
 </section>
@@ -699,12 +718,15 @@ document.addEventListener('DOMContentLoaded', function () {
                     <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-white font-semibold">{{ $proofMidTitle }}</h3>
                     <div>
                         <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">{{ $proofMidText }}</p>
-                        <a href="/contact-us" title="Get a Free Strategy Call" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
+                        <a href="/our-work" title="Explore Our Projects" class="float-right group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
                         </a>
                     </div>
                 </div>
             </div>
+        </div>
+        <div class="mt-5 md:mt-8 text-center">
+            <a href="/our-work" title="Explore Our Projects" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Explore Our Projects</a>
         </div>
     </div>
 </section>
@@ -714,11 +736,15 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
             <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $industriesEyebrow }}</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-4 md:mb-6">{{ $industriesHeading }}</h2>
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-4">{{ $industriesHeading }}</h2>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-4xl mb-4 md:mb-6">Different industries have different customers, buying decisions, and search behaviours. Your marketing should reflect the way people actually look for and choose services in your market.</p>
         <div class="flex flex-wrap gap-2 md:gap-3">
             @foreach($industries as $label)
             <span class="border border-white/15 bg-bodybg/10 text-bodybg text-sm rounded-[6px] px-4 py-2">{{ is_array($label) ? ($label['label'] ?? '') : $label }}</span>
             @endforeach
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/contact-us" title="Find the Right Strategy for Your Business" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Find the Right Strategy for Your Business</a>
         </div>
     </div>
 </section>
@@ -737,11 +763,13 @@ document.addEventListener('DOMContentLoaded', function () {
                     <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $visibilityEyebrow }}</p>
                 </div>
                 <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3 md:mb-5">{{ $visibilityHeading }}</h2>
+                <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-4">When people need a local service, they often begin with a Google search. Your local search presence should help customers understand:</p>
                 <ul class="font-secondary text-sm md:text-base text-bodybg/70 space-y-2 mb-5 list-disc pl-5">
                     @foreach($visibilityList as $item)
                     <li>{{ is_array($item) ? ($item['label'] ?? '') : $item }}</li>
                     @endforeach
                 </ul>
+                <p data-raw-content="true" class="font-secondary text-sm text-bodybg/70 mb-5">Make it easier for the right customers to find your business.</p>
                 <a href="{{ ltrim($visibilityCtaLink, '/') }}" title="{{ $visibilityCtaText }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $visibilityCtaText }}</a>
             </div>
         </div>
@@ -757,18 +785,16 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="w-full md:w-4/12 relative z-10 text-left">
                     <div class="inline-block w-full">
                         <div class="font-primary inline-block bg-bodybg/15 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-7 tracking-[2px]">
-                            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> The Next Horizon</p>
+                            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $horizonEyebrow }}</p>
                         </div>
-                        <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-bodybg font-primary mb-3 sm:mb-5 md:mb-7 flex">Nothing Stays the Same</h2>
-                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base md:text-xl text-bodybg/70 mb-3 sm:mb-5 md:mb-7">Markets shift. Search changes. Customers expect more. AI, automation, and smarter local marketing are not optional anymore — they are how Austin businesses stay visible and keep growing.</p>
-                        <a href="/contact-us" title="Get Started" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short text-[#212529]"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"></path></svg>
-                        </a>
+                        <h2 data-raw-content="true" class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-bodybg font-primary mb-3 sm:mb-5 md:mb-7 flex">{{ $horizonHeading }}</h2>
+                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base md:text-xl text-bodybg/70 mb-3 sm:mb-5 md:mb-7">{{ $horizonText }}</p>
+                        <a href="/contact-us" title="{{ $horizonCta }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $horizonCta }}</a>
                     </div>
                 </div>
                 <div class="w-full md:w-8/12 relative">
                     <figure class="float-right relative overflow-hidden" style="-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 100%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect;">
-                        <img id="horizon-preview-img" width="864" height="1152" src="/images/horizon-vr-closeup.jpg?v=6" alt="Nothing Stays the Same" class="w-full h-full sm:h-[400px] md:h-[550px] xl:h-[700px] 2xl:h-[830px] object-cover object-top" style="object-position:58% 14%; transform:scale(1.18); transform-origin:55% 20%; filter:brightness(1.12) contrast(1.06) saturate(1.08);">
+                        <img id="horizon-preview-img" width="864" height="1152" src="/images/horizon-vr-closeup.jpg?v=6" alt="{{ $horizonHeading }}" class="w-full h-full sm:h-[400px] md:h-[550px] xl:h-[700px] 2xl:h-[830px] object-cover object-top" style="object-position:58% 14%; transform:scale(1.18); transform-origin:55% 20%; filter:brightness(1.12) contrast(1.06) saturate(1.08);">
                         <div class="pointer-events-none absolute inset-0" style="background:linear-gradient(90deg,#080501 0%,rgba(8,5,1,0.35) 10%,rgba(8,5,1,0.08) 28%,transparent 42%),linear-gradient(180deg,transparent 58%,rgba(8,5,1,0.45) 84%,#080501 100%);"></div>
                     </figure>
                 </div>
@@ -784,26 +810,15 @@ document.addEventListener('DOMContentLoaded', function () {
     $homeReviews = \Illuminate\Support\Facades\Schema::hasTable('testimonials')
         ? \App\Models\ClientReviews::where('status', 1)->get()
         : collect();
-    if ($homeReviews->isEmpty()) {
-        $homeReviews = collect([
-            (object) ['rating' => 5, 'author_name' => 'Jason Rice', 'author_description' => 'Local Guide', 'review_content' => 'Great experience with Dott Scale! Professional team and excellent service. Highly recommended!', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Akhunzada', 'author_description' => 'Owner, V-Fix Phone Repair', 'review_content' => 'Our Berkeley phone repair shop needed a site that makes screen and battery repairs easy to find. DottScale built a clean, mobile-first website that turns searchers into calls and walk-ins.', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Owen Richards', 'author_description' => 'Owner, Tywi Valley Paving', 'review_content' => 'As a family-run paving company in Swansea, we needed a website that shows finished driveways and makes free quotes simple. DottScale delivered exactly that — clear services, trust signals, and leads.', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Marcus Hale', 'author_description' => 'Owner, Affordable Towing', 'review_content' => 'When people need a tow in Sacramento, they search fast on their phone. DottScale gave us a site built for that moment — clear coverage, strong CTAs, and a professional look that matches the work we do.', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Daniel Ortiz', 'author_description' => 'Owner, Top Star Air Pros', 'review_content' => 'Our air duct and HVAC site finally explains every service the way Houston homeowners search. Calls are clearer, the pages look trustworthy, and the team kept everything practical.', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Elena Brooks', 'author_description' => 'Owner, Moda Kitchen and Bath', 'review_content' => 'We wanted a website that feels as refined as our kitchen and bath work. DottScale nailed the design, layout, and lead flow.', 'user_image' => '/images/client-img01.webp'],
-            (object) ['rating' => 5, 'author_name' => 'Ryan Cole', 'author_description' => 'Owner, BoxStar Movers', 'review_content' => 'Moving companies live and die by phone calls. DottScale built a fast site with clear services and booking paths — it helps us convert search traffic into booked moves.', 'user_image' => '/images/client-img01.webp'],
-        ]);
-    }
 @endphp
 <section class="pt-4 pb-4 md:pt-10 md:pb-8 main-portfolio-div-homepage" style="order:99">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="mb-3 sm:mb-5 lg:mb-8 text-left">
             <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Latest</p>
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Selected Work</p>
             </div>
-            <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Our Latest Project</h2>
-            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-3xl">Recent builds across local services, SaaS, and growth websites — designed for performance, clarity, and conversion.</p>
+            <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Digital Experiences Built With Purpose.</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-3xl">Explore a selection of our website, marketing, and creative projects. Each one reflects a different business objective and a different digital challenge.</p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch list-portfolio-append-div-homepage">
             <p data-raw-content="true" class="text-white/50">Loading projects…</p>
@@ -819,10 +834,10 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="flex items-center justify-center text-center w-full md:w-[70%] xl:w-[50%] m-auto mb-3 md:mb-5">
             <div>
                 <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-                    <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Clients</p>
+                    <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Relationships That Matter</p>
                 </div>
-                <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Our Trusted Clients</h2>
-                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">We are proud to have collaborated with industry leaders and innovative startups worldwide.</p>
+                <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Trusted by Businesses We Work With.</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">We value the businesses that trust us with their digital presence and growth goals.</p>
             </div>
         </div>
         @if($clientLogos->count())
@@ -843,17 +858,17 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
 </section>
 
+@if($homeReviews->count())
 <section class="pt-4 pb-4 md:py-10 mainReviewsClient IDMETKFAGPVDDW31" style="order:102">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="mb-3 sm:mb-5 lg:mb-8 text-left">
             <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Client Reviews</p>
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> What They Think</p>
             </div>
-            <h2 data-raw-content="true" class="uppercase text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">What they think</h2>
-            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore what clients say about working with us.</p>
+            <h2 data-raw-content="true" class="uppercase text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">Real Experiences. Real Client Perspectives.</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">The best way to understand our work is through the experience of the people we work with.</p>
         </div>
         <div class="hasClientReviews all-reviews-section-list">
-            @if($homeReviews->count())
             <div class="swiper reviewSwiper">
                 <div class="swiper-wrapper client-reviews">
                     @foreach($homeReviews as $review)
@@ -892,46 +907,53 @@ document.addEventListener('DOMContentLoaded', function () {
                     @endforeach
                 </div>
             </div>
-            @endif
         </div>
     </div>
 </section>
+@endif
 
 <section class="pt-4 pb-4 md:py-10" style="order:103">
         <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 md:mb-5 uppercase tracking-[2px]">
-            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> FAQ</p>
+            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Have Questions?</p>
         </div>
-        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-6">Common questions</h2>
+        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-3 md:mb-6">Common Questions About Digital Marketing.</h2>
         <div class="faq space-y-2">
             <div class="faq-item active bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What does a digital marketing agency in Austin do?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">We handle the channels that bring a business new customers — SEO, paid advertising, your website, social media, your Google Business Profile, and your online reputation — so leads come in consistently.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What does a digital marketing agency do?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">A digital marketing agency helps businesses attract and engage customers through online channels. This can include search engine optimization, paid advertising, website development, social media, and other digital marketing activities. At Dott Scale, we focus on connecting these activities to help local service businesses improve their online visibility and generate business opportunities.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How much does digital marketing cost in Austin?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">It depends on your goals and channels. We'll build a plan and quote after understanding your business on a free strategy call.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Do you work with small and local businesses in Austin?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Yes. Our current geographic focus is Austin and its local business market. We work with service businesses looking to improve their digital presence and reach customers searching for their services.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What services does Dott Scale offer?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Website design, local SEO, PPC advertising, social media marketing, branding, Google Business Profile management, reputation management, and AI automation.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What digital marketing services does Dott Scale offer?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Our services include Local SEO, Google Ads and PPC, website design and development, Google Business Profile optimization, social media marketing, and branding and creative design. The right combination depends on your business, market, and objectives.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Do you work with businesses outside Austin?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Yes — while Austin is our home market, we also work with clients remotely across the country.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How can SEO help my local business?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Local SEO helps your business become more visible when people search online for relevant services in your area. It can improve how your business appears in local search results and help potential customers discover your services. SEO is a long-term activity, and results depend on your market, competition, website, and the work involved.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How long does SEO take?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Most businesses see meaningful movement within 90 days, with stronger compounding results by month six.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Are Google Ads suitable for local service businesses?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Google Ads can help local businesses reach people actively searching for specific services. Campaign performance depends on factors such as search demand, targeting, competition, advertising budget, landing-page experience, and campaign management.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Do you offer ongoing SEO?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Yes — SEO is a monthly engagement, since rankings and visibility need to be maintained and built on over time.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Do I need a new website to improve my digital marketing?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Not necessarily. Some businesses need a new website, while others can improve results through better content, structure, speed, calls to action, and user experience. The first step is understanding whether your current website is helping or limiting your marketing goals.</p></div>
             </div>
             <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
-                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Can you manage Google Ads and SEO together?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
-                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Yes, and we usually recommend it — paid and organic working together shortens the time to your first leads.</p></div>
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How long does digital marketing take to produce results?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">It depends on the channel and your starting position. Paid advertising can generate traffic soon after a campaign launches, while SEO generally requires sustained work over time. We recommend setting realistic expectations based on your business, competition, and marketing objectives.</p></div>
             </div>
+            <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How do we get started with Dott Scale?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Start by booking a strategy call or contacting our team. Tell us about your business, the services you offer, and what you want to improve. We'll discuss your goals and the potential next steps.</p></div>
+            </div>
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/contact-us" title="Let's Discuss Your Business" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Let's Discuss Your Business</a>
         </div>
     </div>
 </section>
@@ -942,9 +964,10 @@ document.addEventListener('DOMContentLoaded', function () {
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
             <h2 data-raw-content="true" class="capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3">{{ $ctaHeading }}</h2>
             <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-2xl">{{ $ctaParagraph }}</p>
+            <p data-raw-content="true" class="font-secondary text-xs sm:text-sm text-bodybg/60 mb-5">Tell us about your business. We'll discuss your goals and the opportunities worth exploring.</p>
             <div class="flex flex-wrap gap-3">
                 <a href="/contact-us" title="{{ $ctaPrimary }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">{{ $ctaPrimary }}</a>
-                <a href="#services" title="{{ $ctaSecondary }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300">{{ $ctaSecondary }}</a>
+                <a href="/contact-us" title="{{ $ctaSecondary }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300">{{ $ctaSecondary }}</a>
             </div>
         </div>
     </div>
@@ -953,10 +976,10 @@ document.addEventListener('DOMContentLoaded', function () {
 <section class="pt-4 pb-2 md:pt-10 md:pb-4 IDMEQRUU5ALEO671" style="order:104">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
-            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Blogs</p>
+            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Ideas That Move Businesses Forward</p>
         </div>
-        <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">Our Blogs</h2>
-        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">From startups to local brands, we’ve delivered impactful solutions. Explore some of our latest insights.</p>
+        <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary">Insights for Smarter Digital Growth.</h2>
+        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Explore practical guidance on local SEO, digital advertising, website performance, and the strategies that help service businesses compete online.</p>
     </div>
 </section>
 <section class="pt-2 pb-4 md:py-10 has-latest-blogs-main IDMEQRTEKNJ4WTN4" style="order:105">
