@@ -2,9 +2,33 @@
     $navServices = $navServices ?? (\Illuminate\Support\Facades\Schema::hasTable('services')
         ? \App\Models\Service::where('status', 1)->orderBy('sort_order')->orderBy('id')->get()
         : collect());
-    $navPortfolios = $navPortfolios ?? (\Illuminate\Support\Facades\Schema::hasTable('portfolios')
-        ? \App\Models\Portfolio::where('status', 1)->orderBy('id')->get()
-        : collect());
+    $blockedPortfolioRoutes = [
+        'our-work/khan-law',
+        'our-work/vape-suite',
+        'our-work/bni-inks',
+        'our-work/source-code-academia',
+        'our-work/green-earth-recyling',
+        'our-work/psl',
+        'our-work/storeeo-pos',
+        'our-work/smoknic',
+        'our-work/disposable-vaping',
+        'our-work/danpak',
+        'our-work/iron-horse-residential',
+        'our-work/al-khair-distribution',
+        'our-work/astorion',
+        'our-work/masaj',
+        'our-work/picpax',
+        'our-work/h-shippers',
+        'our-work/pocket-help',
+    ];
+    $navPortfolios = $navPortfolios ?? collect();
+    $navPortfolios = $navPortfolios->reject(fn ($work) => in_array($work->page_route ?? '', $blockedPortfolioRoutes, true))->values();
+    if ($navPortfolios->isEmpty() && \Illuminate\Support\Facades\Schema::hasTable('portfolios')) {
+        $navPortfolios = \App\Models\Portfolio::where('status', 1)
+            ->whereNotIn('page_route', $blockedPortfolioRoutes)
+            ->orderBy('id')
+            ->get();
+    }
 @endphp
 <div class="mil-menu-frame fixed inset-0 z-[-1] h-screen w-full cursor-default select-none bg-primary/30 opacity-0 pointer-events-none shadow-[inset_0_0_50px_rgba(0,0,0,0.4)] backdrop-blur-[45px] transition duration-300 ease-mil [&.mil-active]:z-[999] [&.mil-active]:opacity-100 [&.mil-active]:pointer-events-auto">
     <a href="/home" title="DottScale" class="mil-logo">

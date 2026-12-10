@@ -59,30 +59,60 @@ class WebPagesController extends Controller
     }
     public function getFrontEndBlogsPage()
     {
-        $services = BlogCategory::where('publish', '1')
-        ->whereIn('id', function($query) {
-            $query->select('blog_category_id')
-                  ->from('blogs')
-                  ->where('published', '1');
-        })
-        ->get();
-        $all_blogs      =   Blogs::where('blogs.published', '1')->orderBy('blogs.id', 'DESC')
-            ->leftjoin('blog_categories', 'blog_categories.id', '=', 'blogs.blog_category_id')
-            ->selectRaw('blogs.title,
-                                blogs.short_description ,
-                                DATE_FORMAT(blogs.blog_date,"%d %b, %Y") as date,
-                                blogs.blog_date,
-                                blogs.slug,
-                                blogs.blog_details,
-                                blogs.blog_category_id,
-                                blogs.after_header_image,
-                                blog_categories.service_name as category_name
-                            ')
-            ->orderBy('blog_date', 'DESC')
-            ->get();
+        $hasCategories = \Illuminate\Support\Facades\Schema::hasTable('blog_categories');
+        $services = $hasCategories
+            ? BlogCategory::where('publish', '1')
+                ->whereIn('id', function ($query) {
+                    $query->select('blog_category_id')
+                        ->from('blogs')
+                        ->where('published', '1')
+                        ->whereNotNull('blog_category_id');
+                })
+                ->get()
+            : collect();
+
+        $query = Blogs::where('blogs.published', '1')->orderBy('blogs.id', 'DESC');
+        if ($hasCategories) {
+            $query->leftJoin('blog_categories', 'blog_categories.id', '=', 'blogs.blog_category_id')
+                ->selectRaw('blogs.title,
+                    blogs.short_description,
+                    DATE_FORMAT(blogs.blog_date,"%d %b, %Y") as date,
+                    blogs.blog_date,
+                    blogs.slug,
+                    blogs.blog_details,
+                    blogs.blog_category_id,
+                    blogs.image,
+                    blogs.after_header_image,
+                    blog_categories.service_name as category_name');
+        } else {
+            $query->selectRaw('blogs.title,
+                blogs.short_description,
+                DATE_FORMAT(blogs.blog_date,"%d %b, %Y") as date,
+                blogs.blog_date,
+                blogs.slug,
+                blogs.blog_details,
+                blogs.blog_category_id,
+                blogs.image,
+                blogs.after_header_image,
+                NULL as category_name');
+        }
+        $all_blogs = $query->orderBy('blog_date', 'DESC')->get()->map(function ($blog) {
+            $img = $blog->after_header_image ?: $blog->image;
+            if ($img && !str_starts_with($img, 'http') && !str_starts_with($img, '/')) {
+                $img = '/storage/' . ltrim($img, '/');
+            }
+            $img = $img ?: '/images/blogs/ds-thumb-seo.webp';
+            $blog->after_header_image = $img;
+            $blog->image = $img;
+            $blog->thumbnail = $img;
+            $blog->featured_image = $img;
+            $blog->category_name = $blog->category_name ?: 'General';
+            return $blog;
+        });
+
         return response()->JSON([
-            'categories'    =>  $services,
-            'all_blogs'     =>  $all_blogs,
+            'categories' => $services,
+            'all_blogs' => $all_blogs,
         ]);
     }
     public function getFrontEndPrivacyPage()
@@ -112,15 +142,31 @@ class WebPagesController extends Controller
     }
     public function blog_details($page_slug)
     {
-        $blog_details           =   Blogs::selectRaw("blogs.*,DATE_FORMAT(blogs.blog_date,'%d %b, %Y') as pdate")->where('slug', $page_slug)->first();
-        $service_name           =   BlogCategory::where('id', $blog_details->blog_category_id)->value('service_name');
-        $all_related_blogs      =   Blogs::where('published', '1')
-                                            ->WHERE('id', '!=', $blog_details->id)
-                                            ->where('blog_category_id', $blog_details->blog_category_id)
-                                            ->selectRaw("blogs.*,DATE_FORMAT(blogs.blog_date,'%d %b, %Y') as pdate")
-                                            ->limit(3)
-                                            ->orderBy('id', 'DESC')->get();
-        return view("insights-details", compact(['blog_details', 'service_name', 'all_related_blogs']));
+        $blog_details = Blogs::selectRaw("blogs.*,DATE_FORMAT(blogs.blog_date,'%d %b, %Y') as pdate")
+            ->where('slug', $page_slug)
+            ->first();
+        if (!$blog_details) {
+            abort(404);
+        }
+
+        $service_name = 'General';
+        if (\Illuminate\Support\Facades\Schema::hasTable('blog_categories') && !empty($blog_details->blog_category_id)) {
+            $service_name = BlogCategory::where('id', $blog_details->blog_category_id)->value('service_name') ?: $service_name;
+        } elseif (!empty($blog_details->tags)) {
+            $service_name = trim(explode(',', $blog_details->tags)[0]) ?: $service_name;
+        }
+
+        $relatedQuery = Blogs::where('published', '1')->where('id', '!=', $blog_details->id);
+        if (!empty($blog_details->blog_category_id)) {
+            $relatedQuery->where('blog_category_id', $blog_details->blog_category_id);
+        }
+        $all_related_blogs = $relatedQuery
+            ->selectRaw("blogs.*,DATE_FORMAT(blogs.blog_date,'%d %b, %Y') as pdate")
+            ->limit(3)
+            ->orderBy('id', 'DESC')
+            ->get();
+
+        return view('insights-details', compact(['blog_details', 'service_name', 'all_related_blogs']));
     }
     public function get_in_touch()
     {
@@ -470,8 +516,19 @@ class WebPagesController extends Controller
     }
     public function blogs_list()
     {
-        $services = BlogCategory::where('publish', '1')->select('id', 'service_name')->get();
-        $blogs      = Blogs::where('published', '1')->leftJoin('blog_categories', 'blog_categories.id', '=', 'blogs.blog_category_id')->select('blogs.*', 'blog_categories.service_name')->orderBy("created_at", "desc")->get();
+        $hasCategories = \Illuminate\Support\Facades\Schema::hasTable('blog_categories');
+        $services = $hasCategories
+            ? BlogCategory::where('publish', '1')->select('id', 'service_name')->get()
+            : collect();
+        if ($hasCategories) {
+            $blogs = Blogs::where('published', '1')
+                ->leftJoin('blog_categories', 'blog_categories.id', '=', 'blogs.blog_category_id')
+                ->select('blogs.*', 'blog_categories.service_name')
+                ->orderBy('blogs.created_at', 'desc')
+                ->get();
+        } else {
+            $blogs = Blogs::where('published', '1')->orderBy('created_at', 'desc')->get();
+        }
 
         return view("blogs-list", compact("services", "blogs"));
     }
@@ -480,7 +537,27 @@ class WebPagesController extends Controller
         if (!\Illuminate\Support\Facades\Schema::hasTable('portfolios')) {
             return response()->json(['status' => 'success', 'data' => []]);
         }
-        $query = \App\Models\Portfolio::where('status', 1);
+        $blockedPortfolioRoutes = [
+            'our-work/khan-law',
+            'our-work/vape-suite',
+            'our-work/bni-inks',
+            'our-work/source-code-academia',
+            'our-work/green-earth-recyling',
+            'our-work/psl',
+            'our-work/storeeo-pos',
+            'our-work/smoknic',
+            'our-work/disposable-vaping',
+            'our-work/danpak',
+            'our-work/iron-horse-residential',
+            'our-work/al-khair-distribution',
+            'our-work/astorion',
+            'our-work/masaj',
+            'our-work/picpax',
+            'our-work/h-shippers',
+            'our-work/pocket-help',
+        ];
+        $query = \App\Models\Portfolio::where('status', 1)
+            ->whereNotIn('page_route', $blockedPortfolioRoutes);
         if ($isLimit === 'latest') {
             $priority = [
                 'our-work/protego-ai',

@@ -20,7 +20,16 @@ class RemoveAllomateStoreeoPixisPortfolios extends Migration
             'our-work/green-earth-recyling',
             'our-work/psl',
             'our-work/storeeo-pos',
-            'our-work/pixis',
+            'our-work/smoknic',
+            'our-work/disposable-vaping',
+            'our-work/danpak',
+            'our-work/iron-horse-residential',
+            'our-work/al-khair-distribution',
+            'our-work/astorion',
+            'our-work/masaj',
+            'our-work/picpax',
+            'our-work/h-shippers',
+            'our-work/pocket-help',
         ])->delete();
     }
 

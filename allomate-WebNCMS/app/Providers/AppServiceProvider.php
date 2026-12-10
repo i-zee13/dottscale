@@ -55,8 +55,30 @@ class AppServiceProvider extends ServiceProvider
         $navServices = Schema::hasTable('services')
             ? \App\Models\Service::where('status', 1)->orderBy('sort_order')->orderBy('id')->get()
             : collect();
+        $blockedPortfolioRoutes = [
+            'our-work/khan-law',
+            'our-work/vape-suite',
+            'our-work/bni-inks',
+            'our-work/source-code-academia',
+            'our-work/green-earth-recyling',
+            'our-work/psl',
+            'our-work/storeeo-pos',
+            'our-work/smoknic',
+            'our-work/disposable-vaping',
+            'our-work/danpak',
+            'our-work/iron-horse-residential',
+            'our-work/al-khair-distribution',
+            'our-work/astorion',
+            'our-work/masaj',
+            'our-work/picpax',
+            'our-work/h-shippers',
+            'our-work/pocket-help',
+        ];
         $navPortfolios = Schema::hasTable('portfolios')
-            ? \App\Models\Portfolio::where('status', 1)->orderBy('id')->get()
+            ? \App\Models\Portfolio::where('status', 1)
+                ->whereNotIn('page_route', $blockedPortfolioRoutes)
+                ->orderBy('id')
+                ->get()
             : collect();
         View::share(compact('navServices', 'navPortfolios'));
 
