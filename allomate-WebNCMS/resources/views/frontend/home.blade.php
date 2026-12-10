@@ -182,39 +182,42 @@ Looking for a digital marketing agency in Austin, TX? Dott Scale helps local ser
             'img_md' => '/images/hero-slide-1-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-1-sm.jpg?v=1',
             'eyebrow' => 'Digital Growth for Local Businesses',
-            'heading' => $heroHeading,
-            'text' => $heroParagraph,
+            'heading' => 'Ads and Websites That Turn Clicks Into Clients.',
+            'text' => 'Your next customer is already searching. Make sure they find your business, trust what they see, and know exactly how to get in touch.',
             'text2' => 'Dott Scale helps Austin service businesses grow through strategic digital marketing, search visibility, paid advertising, and websites built to turn visitors into enquiries.',
-            'cta1' => $heroCtaPrimary,
+            'microcopy' => 'More visibility. Better enquiries. A stronger online presence.',
+            'cta1' => 'Book a Growth Call',
             'cta1_href' => '/contact-us',
-            'cta2' => $heroCtaSecondary,
+            'cta2' => 'Explore Our Services',
             'cta2_href' => '#services',
         ],
         [
             'img_lg' => '/images/hero-slide-2-lg.jpg?v=1',
             'img_md' => '/images/hero-slide-2-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-2-sm.jpg?v=1',
-            'eyebrow' => 'Digital Growth for Local Businesses',
-            'heading' => $heroHeading,
-            'text' => $heroParagraph,
-            'text2' => 'Dott Scale helps Austin service businesses grow through strategic digital marketing, search visibility, paid advertising, and websites built to turn visitors into enquiries.',
-            'cta1' => $heroCtaPrimary,
-            'cta1_href' => '/contact-us',
-            'cta2' => $heroCtaSecondary,
+            'eyebrow' => 'Be Visible When It Matters',
+            'heading' => 'Get Found Where Austin Customers Are Searching.',
+            'text' => "When people need a local service, they often begin with a Google search. If your business isn't visible, potential customers may find another provider instead.",
+            'text2' => 'We strengthen local visibility through SEO, Google Business Profile optimization, and websites that clearly communicate your services.',
+            'microcopy' => 'Make it easier for the right customers to find your business.',
+            'cta1' => 'Improve Your Local Visibility',
+            'cta1_href' => '/services/local-seo',
+            'cta2' => 'Explore Our Services',
             'cta2_href' => '#services',
         ],
         [
             'img_lg' => '/images/hero-slide-3-lg.jpg?v=1',
             'img_md' => '/images/hero-slide-3-md.jpg?v=1',
             'img_sm' => '/images/hero-slide-3-sm.jpg?v=1',
-            'eyebrow' => 'Digital Growth for Local Businesses',
-            'heading' => $heroHeading,
-            'text' => $heroParagraph,
-            'text2' => 'Dott Scale helps Austin service businesses grow through strategic digital marketing, search visibility, paid advertising, and websites built to turn visitors into enquiries.',
-            'cta1' => $heroCtaPrimary,
+            'eyebrow' => 'A Different Kind of Growth Partner',
+            'heading' => 'A Growth Partner, Not Just Another Marketing Agency.',
+            'text' => "Your business doesn't need disconnected marketing activities. It needs a clear strategy that connects visibility, advertising, your website, and the customer journey.",
+            'text2' => 'At Dott Scale, we look at how people discover your business, what they see when they find you, and what encourages them to get in touch.',
+            'microcopy' => 'Strategy first. Connected channels. Meaningful progress.',
+            'cta1' => "Let's Talk About Your Growth",
             'cta1_href' => '/contact-us',
-            'cta2' => $heroCtaSecondary,
-            'cta2_href' => '#services',
+            'cta2' => 'More About Dott Scale',
+            'cta2_href' => '/about-us',
         ],
     ];
 @endphp
@@ -251,7 +254,7 @@ Looking for a digital marketing agency in Austin, TX? Dott Scale helps local ser
                             <a id="heroCta1" href="{{ $heroSlides[0]['cta1_href'] }}" title="{{ $heroSlides[0]['cta1'] }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300 ease-in-out">{{ $heroSlides[0]['cta1'] }}</a>
                             <a id="heroCta2" href="{{ $heroSlides[0]['cta2_href'] }}" title="{{ $heroSlides[0]['cta2'] }}" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300 ease-in-out">{{ $heroSlides[0]['cta2'] }}</a>
                         </div>
-                        <p class="font-secondary text-xs sm:text-sm text-bodybg/60 mt-3 md:mt-4">{{ $heroMicrocopy }}</p>
+                        <p id="heroMicrocopyText" class="font-secondary text-xs sm:text-sm text-bodybg/60 mt-3 md:mt-4">{{ $heroSlides[0]['microcopy'] }}</p>
                     </div>
                 </div>
             </div>
@@ -457,6 +460,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var heading = document.getElementById('heroHeadingText');
     var body = document.getElementById('heroBodyText');
     var body2 = document.getElementById('heroBodyText2');
+    var micro = document.getElementById('heroMicrocopyText');
     var cta1 = document.getElementById('heroCta1');
     var cta2 = document.getElementById('heroCta2');
     var lastIndex = 0;
@@ -476,6 +480,7 @@ document.addEventListener('DOMContentLoaded', function () {
         renderHeading(s.heading);
         body.textContent = s.text;
         if (body2) body2.textContent = s.text2 || '';
+        if (micro) micro.textContent = s.microcopy || '';
         cta1.textContent = s.cta1;
         cta1.href = s.cta1_href;
         cta1.title = s.cta1;
