@@ -2,7 +2,7 @@
 <footer
   class="text-bodybg pt-[0] text-sm relative z-[99] border border-white/10 border-l-0 border-r-0 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
   <div class="marquee-text flex overflow-hidden h-[45px] sm:h-[60px] my-[15px] sm:my-[30px]">
-    <h2 class="text-[3rem] sm:text-[4rem] opacity-30 whitespace-nowrap uppercase self-center font-primary font-bold">Trusted by Startups. Chosen by Enterprises. Driven by Results.</h2>
+    <h2 class="text-[3rem] sm:text-[4rem] opacity-30 whitespace-nowrap uppercase self-center font-primary font-bold">Digital Growth for Local Businesses. Ads and Websites That Turn Clicks Into Clients.</h2>
   </div>
 
   <div class="container mx-auto px-3 sm:px-4">
@@ -13,125 +13,49 @@
 
           <!-- Logo -->
           <div class="w-auto">
-            <img src="/images/dottscale-logo-alt.png" alt="DottScale" class="w-auto h-[34px] sm:h-[40px] mb-4">
-            <h2 class="font-primary text-lg sm:text-xl md:text-2xl font-semibold text-bodybg">Think Forward. Go Digital. </h2>
+            <img src="/images/dottscale-logo-alt.png" alt="Dott Scale" class="w-auto h-[34px] sm:h-[40px] mb-4">
+            <h2 class="font-primary text-lg sm:text-xl md:text-2xl font-semibold text-bodybg mb-2">Dott Scale</h2>
+            <p class="font-secondary text-sm text-bodybg/70 max-w-xs">Digital marketing, search visibility, and conversion-focused websites for local service businesses.</p>
+            <p class="font-secondary text-sm text-bodybg/70 mt-3">Serving Austin, TX and the surrounding market.</p>
           </div>
 
-                      
-                            <div>
-                    
-                    <div
-                        class="font-primary inline-block bg-primary/20 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)]
-                               backdrop-blur-[30px] text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
-                        <p>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237"
-                                viewBox="0 0 16 16" class="inline-flex">
-                                <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
-                            </svg>
-                            Quick Links
-                        </p>
-                    </div>
+          <div>
+            <div class="font-primary inline-block bg-primary/20 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                Quick Links
+              </p>
+            </div>
+            <ul class="space-y-2 sm:space-y-3">
+              <li><a href="/" title="Home" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Home</a></li>
+              <li><a href="/about-us" title="About" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">About</a></li>
+              <li><a href="/services" title="Services" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Services</a></li>
+              <li><a href="/our-work" title="Projects" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Projects</a></li>
+              <li><a href="/blogs" title="Blog" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Blog</a></li>
+              <li><a href="/contact-us" title="Contact" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Contact</a></li>
+            </ul>
+          </div>
 
-                    
-                    <ul class="space-y-2 sm:space-y-3">
-                                                    <li>
-                                <a href="/home"
-                                   title="Home"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Home
-                                </a>
-                            </li>
-                                                    <li>
-                                <a href="/blogs"
-                                   title="Blogs"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Blogs
-                                </a>
-                            </li>
-                                                    <li>
-                                <a href="/about-us"
-                                   title="About Us"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    About Us
-                                </a>
-                            </li>
-                                            </ul>
-                </div>
-                            <div>
-                    
-                    <div
-                        class="font-primary inline-block bg-primary/20 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)]
-                               backdrop-blur-[30px] text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
-                        <p>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237"
-                                viewBox="0 0 16 16" class="inline-flex">
-                                <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
-                            </svg>
-                            Quick Links
-                        </p>
-                    </div>
-
-                    
-                    <ul class="space-y-2 sm:space-y-3">
-                                                    <li>
-                                <a href="/contact-us"
-                                   title="Contact Us"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Contact Us
-                                </a>
-                            </li>
-                                                    <li>
-                                <a href="/terms-of-use"
-                                   title="Terms of Use"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Terms of Use
-                                </a>
-                            </li>
-                                                    <li>
-                                <a href="/privacy-policy"
-                                   title="Privacy Policy"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Privacy Policy
-                                </a>
-                            </li>
-                                                    <li>
-                                <a href="/sitemap"
-                                   title="Sitemap"
-                                   class="relative text-sm sm:text-base text-bodybg transition-all duration-300 ease-[cubic-bezier(0,0,0.3642,1)]
-                                   hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto
-                                   after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')]
-                                   after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left
-                                   after:transition-transform after:duration-400">
-                                    Sitemap
-                                </a>
-                            </li>
-                                            </ul>
-                </div>
-                              
+          <div>
+            <div class="font-primary inline-block bg-primary/20 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-4 uppercase tracking-[2px]">
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                Our Services
+              </p>
+            </div>
+            <ul class="space-y-2 sm:space-y-3">
+              <li><a href="/services/local-seo" title="Local SEO" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Local SEO</a></li>
+              <li><a href="/services/mvp-design-and-development" title="Google Ads & PPC" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Google Ads &amp; PPC</a></li>
+              <li><a href="/services/web-and-mobile-development" title="Website Design & Development" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Website Design &amp; Development</a></li>
+              <li><a href="/services/enterprise-solutions" title="Google Business Profile Optimization" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Google Business Profile Optimization</a></li>
+              <li><a href="/services/dedicated-teams" title="Social Media Marketing" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Social Media Marketing</a></li>
+              <li><a href="/services/quality-assurance" title="Branding & Creative Design" class="relative text-sm sm:text-base text-bodybg transition-all duration-300 hover:pl-[30px] after:absolute after:left-0 after:top-0 after:bottom-0 after:my-auto after:w-[20px] after:h-[20px] after:rounded-[6px] after:bg-secondary after:bg-[url('../images/menu-arrow.svg')] after:bg-no-repeat after:bg-cover after:scale-0 hover:after:scale-100 after:origin-bottom-left after:transition-transform after:duration-400">Branding &amp; Creative Design</a></li>
+            </ul>
+            <div class="mt-5 space-y-2">
+              <a href="/privacy-policy" title="Privacy Policy" class="block text-sm text-bodybg/70 hover:text-bodybg">Privacy Policy</a>
+              <a href="/terms-of-use" title="Terms & Conditions" class="block text-sm text-bodybg/70 hover:text-bodybg">Terms &amp; Conditions</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -246,7 +170,7 @@
             </svg>
           </a>
                   </div>
-        <p class="text-sm text-bodybg/60 mt-1 sm:mt-0">© DottScale 2026. All rights reserved</p>
+        <p class="text-sm text-bodybg/60 mt-1 sm:mt-0">© 2026 Dott Scale. All rights reserved.</p>
 
       </div>
 

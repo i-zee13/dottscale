@@ -1,97 +1,83 @@
-@extends('layouts.cms')
-@section('content')
-<section class="light-inner-header">
-  <div class="light-header-content">
-    <div class="container">
-      <ul class="mil-breadcrumbs">
-        <li><a href="{{ url('/') }}">Home</a></li>
-        <li><a href="/blogs">Blog</a></li>  
-        <li><a class="blog-d-category" href="javascript:void(0);">{{@$service_name != null ? $service_name :
-            'General'}}</a></li> 
-      </ul>
-      <div class="row">
-        <div class="col-12">
-          <h1>{{@$blog_details->title}}</h1>
-          <p>{{@$blog_details->short_description}}</p>
-          @php
-          $date = new DateTime(@$blog_details->blog_date);
-          $formattedDate = $date->format('d F Y');
-          @endphp
-          <div class="blog-d-date">{{$formattedDate}}</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+@extends('layouts.Frontend.app')
 
-
-
-<section class="section-blog-details">
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
-        {!! $blog_details->blog_details ?? '' !!}
-
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-
-<section class="section-home-blogs section-padding-set">
-  <div class="container">
-    <div class="row">
-      <div class="col-12 heading-large-paragraph pt-0 pb-4">
-        <h2>You may also like If you liked the previous article, you will definitely like these</h2>
-      </div>
-    </div>
-    <div class="row g-3">
-      @foreach($all_related_blogs as $key => $blog)
-      <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-        <article class="card-our-blogs" itemscope="" itemtype="http://schema.org/BlogPosting">
-          <figure itemscope="" itemtype="http://schema.org/ImageObject">
-            <img width="100" height="100" src="{{ $blog->after_header_image ?: $blog->image ?: '/images/blogs/ds-thumb-seo.webp' }}"
-              onerror="this.onerror=null;this.src='/images/blogs/ds-thumb-seo.webp';" alt="DottScale Blog Image"
-              title="{{ $blog->title }}" itemprop="image">
-            <figcaption>
-              <div class="row m-0">
-                <div class="col">
-                  @php
-                  $date = new DateTime($blog->blog_date);
-                  $formattedDate = $date->format('d F Y');
-                  @endphp
-                  <time datetime="{{ $blog->blog_date }}" itemprop="datePublished"><small>{{ $formattedDate
-                      }}</small></time>
-                  <strong itemprop="articleSection">{{ @$service_name??'General' }}</strong>
-                </div>
-                <div class="col-auto pl-0 mt-auto mb-auto">
-                  <a href="/blogs/blog-details/{{ $blog->slug }}" class="card-our-blogs-link" itemprop="url"
-                    title="Read Blog">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mil-arrow">
-                      <path
-                        d="M 14 5.3417969 C 13.744125 5.3417969 13.487969 5.4412187 13.292969 5.6367188 L 13.207031 5.7226562 C 12.816031 6.1136563 12.816031 6.7467188 13.207031 7.1367188 L 17.070312 11 L 4 11 C 3.448 11 3 11.448 3 12 C 3 12.552 3.448 13 4 13 L 17.070312 13 L 13.207031 16.863281 C 12.816031 17.254281 12.816031 17.887344 13.207031 18.277344 L 13.292969 18.363281 C 13.683969 18.754281 14.317031 18.754281 14.707031 18.363281 L 20.363281 12.707031 C 20.754281 12.316031 20.754281 11.682969 20.363281 11.292969 L 14.707031 5.6367188 C 14.511531 5.4412187 14.255875 5.3417969 14 5.3417969 z">
-                      </path>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </figcaption>
-          </figure>
-          <h3 itemprop="headline">{{ $blog->title }}</h3>
-          <meta itemprop="author" content="Author Name">
-          <meta itemprop="dateModified" content="{{ $blog->updated_at }}">
-          <meta itemprop="publisher" content="Publisher Name">
-        </article>
-      </div>
-      @endforeach
-    </div>
-  </div>
-</section>
-
-
+@section('title')
+{{ $blog_details->title ?? 'Blog' }} | Dott Scale
 @endsection
-@push('js')
- 
-@endpush
+
+@section('meta_description')
+{{ $blog_details->short_description ?? 'Dott Scale insights on digital marketing, SEO, and growth for local service businesses.' }}
+@endsection
+
+@section('content')
+@php
+    $heroImg = $blog_details->after_header_image ?: ($blog_details->image ?: '/images/blogs/ds-thumb-seo.webp');
+    try {
+        $formattedDate = (new DateTime($blog_details->blog_date))->format('d F Y');
+    } catch (\Throwable $e) {
+        $formattedDate = '';
+    }
+@endphp
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4 mt-20 sm:mt-24">
+        <nav class="font-secondary text-sm text-bodybg/60 mb-4 md:mb-6 flex flex-wrap gap-2 items-center">
+            <a href="/" class="hover:text-bodybg">Home</a>
+            <span>/</span>
+            <a href="/blogs" class="hover:text-bodybg">Blog</a>
+            <span>/</span>
+            <span class="text-bodybg/80">{{ $service_name ?: 'General' }}</span>
+        </nav>
+        <div class="max-w-4xl">
+            <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> {{ $service_name ?: 'Insights' }}</p>
+            </div>
+            <h1 class="leading-tight text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] font-primary font-bold text-bodybg mb-3 md:mb-4">{{ $blog_details->title }}</h1>
+            @if(!empty($blog_details->short_description))
+            <p class="font-secondary text-sm sm:text-base text-bodybg/70 mb-3 md:mb-4">{{ $blog_details->short_description }}</p>
+            @endif
+            @if($formattedDate)
+            <p class="font-secondary text-xs sm:text-sm text-bodybg/50">{{ $formattedDate }}</p>
+            @endif
+        </div>
+    </div>
+</section>
+
+<section class="pb-6 md:pb-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <figure class="mb-6 md:mb-10 overflow-hidden rounded-[6px]">
+            <img src="{{ $heroImg }}" alt="{{ $blog_details->title }}" class="w-full max-h-[480px] object-cover" onerror="this.onerror=null;this.src='/images/blogs/ds-thumb-seo.webp';">
+        </figure>
+        <div class="max-w-3xl font-secondary text-sm sm:text-base text-bodybg/80 leading-relaxed blog-details-content prose prose-invert max-w-none">
+            {!! $blog_details->blog_details ?? '' !!}
+        </div>
+    </div>
+</section>
+
+@if(($all_related_blogs ?? collect())->count())
+<section class="py-6 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <h2 class="capitalize text-xl sm:text-2xl md:text-3xl font-bold text-bodybg font-primary mb-4 md:mb-6">Related Insights</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            @foreach($all_related_blogs as $blog)
+            @php
+                try {
+                    $relDate = (new DateTime($blog->blog_date))->format('d F Y');
+                } catch (\Throwable $e) {
+                    $relDate = '';
+                }
+                $relImg = $blog->after_header_image ?: ($blog->image ?: '/images/blogs/ds-thumb-seo.webp');
+            @endphp
+            <a href="/blogs/blog-details/{{ $blog->slug }}" class="group bg-bodybg/10 border border-white/10 rounded-[6px] overflow-hidden hover:border-white/25 transition-colors">
+                <img src="{{ $relImg }}" alt="{{ $blog->title }}" class="w-full h-44 object-cover" onerror="this.onerror=null;this.src='/images/blogs/ds-thumb-seo.webp';">
+                <div class="p-4">
+                    @if($relDate)
+                    <p class="font-secondary text-xs text-bodybg/50 mb-2">{{ $relDate }}</p>
+                    @endif
+                    <h3 class="font-primary text-base md:text-lg font-semibold text-bodybg group-hover:text-secondary transition-colors">{{ $blog->title }}</h3>
+                </div>
+            </a>
+            @endforeach
+        </div>
+    </div>
+</section>
+@endif
+@endsection

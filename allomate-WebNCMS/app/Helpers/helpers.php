@@ -7,6 +7,7 @@ use App\Models\StaticPages;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Schema;
 use Spatie\Sitemap\Sitemap;
 use Spatie\Sitemap\Tags\Url;
 
@@ -70,6 +71,9 @@ if (!function_exists('footerDetails')) {
     }
 }
 function WebSiteHeaderMenu(){
+    if (!Schema::hasTable('main_web_menu')) {
+        return collect();
+    }
     $websiteMenu            =   DB::select("
                                         SELECT
                                             mwm.id AS main_id,
@@ -81,7 +85,8 @@ function WebSiteHeaderMenu(){
                                         main_web_menu mwm
                                         order by mwm.id ASC
                                     ");
-        $secondayMenu           =   DB::select("
+        $secondayMenu           =   Schema::hasTable('sub_web_menu')
+            ? DB::select("
                                         SELECT
                                             swm.id AS secondary_id,
                                             swm.main_menu_id AS main_menu_id,
@@ -92,7 +97,8 @@ function WebSiteHeaderMenu(){
                                         FROM
                                         sub_web_menu swm
                                         order by swm.id ASC
-                                    ");
+                                    ")
+            : [];
         $websiteMenu            =   collect($websiteMenu)->map(function ($x) use ($secondayMenu) {
                                         $x->secondary   =   collect($secondayMenu)->WHERE('main_menu_id',$x->main_id)->toArray();
                                         return $x;
@@ -100,6 +106,9 @@ function WebSiteHeaderMenu(){
         return $websiteMenu;
 }
 function WebSiteRightMenu(){
+    if (!Schema::hasTable('right_web_menu')) {
+        return [];
+    }
     $websiteMenu            =   DB::select("
                                         SELECT
                                             mwm.id AS main_id,
