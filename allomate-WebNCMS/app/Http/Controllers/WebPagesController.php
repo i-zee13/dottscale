@@ -480,13 +480,26 @@ class WebPagesController extends Controller
         if (!\Illuminate\Support\Facades\Schema::hasTable('portfolios')) {
             return response()->json(['status' => 'success', 'data' => []]);
         }
-        $query = \App\Models\Portfolio::where('status', 1)->orderByDesc('id');
+        $query = \App\Models\Portfolio::where('status', 1);
         if ($isLimit === 'latest') {
-            $query->where('is_slider_show', 1)->limit(6);
-        } elseif ($isLimit !== null && $isLimit !== '' && is_numeric($isLimit)) {
-            $query->limit((int) $isLimit);
+            $priority = [
+                'our-work/v-fix-phone-repair',
+                'our-work/tywi-valley-paving',
+                'our-work/affordable-towing',
+            ];
+            $featured = (clone $query)->where('is_slider_show', 1)
+                ->orderByRaw("CASE page_route WHEN ? THEN 0 WHEN ? THEN 1 WHEN ? THEN 2 ELSE 99 END", $priority)
+                ->orderByDesc('id')
+                ->limit(6)
+                ->get();
+            $rows = $featured;
+        } else {
+            if ($isLimit !== null && $isLimit !== '' && is_numeric($isLimit)) {
+                $query->limit((int) $isLimit);
+            }
+            $rows = $query->orderByDesc('id')->get();
         }
-        $rows = $query->get()->map(function ($p) {
+        $rows = $rows->map(function ($p) {
             $thumb = $p->thumbnail ?: '';
             $logo = $p->meta_og_image ?: $thumb;
             return [
