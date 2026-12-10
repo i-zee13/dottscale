@@ -165,6 +165,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                                             <li><a href="/our-work/it-firm" title="IT FIRM Solutions">IT FIRM Solutions</a></li>
                                             <li><a href="/our-work/safir-tech" title="Safir Tech">Safir Tech</a></li>
                                             <li><a href="/our-work/miami-rental" title="Miami Rental">Miami Rental</a></li>
+                                            <li><a href="/our-work/pixis" title="Pixis">Pixis</a></li>
                                             <li><a href="/our-work/clickronix" title="Clickronix">Clickronix</a></li>
                                             <li><a href="/our-work/sellerfuse" title="Sellerfuse">Sellerfuse</a></li>
                                             <li><a href="/our-work/protego-ai" title="Protego AI">Protego AI</a></li>

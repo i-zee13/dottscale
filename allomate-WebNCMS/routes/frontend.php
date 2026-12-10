@@ -33,6 +33,7 @@ Route::get('/our-work/emdify', [FrontendController::class, 'page'])->defaults('p
 Route::get('/our-work/it-firm', [FrontendController::class, 'page'])->defaults('page', 'our-work.it-firm');
 Route::get('/our-work/safir-tech', [FrontendController::class, 'page'])->defaults('page', 'our-work.safir-tech');
 Route::get('/our-work/miami-rental', [FrontendController::class, 'page'])->defaults('page', 'our-work.miami-rental');
+Route::get('/our-work/pixis', [FrontendController::class, 'page'])->defaults('page', 'our-work.pixis');
 Route::get('/our-work/clickronix', [FrontendController::class, 'page'])->defaults('page', 'our-work.clickronix');
 Route::get('/our-work/sellerfuse', [FrontendController::class, 'page'])->defaults('page', 'our-work.sellerfuse');
 Route::get('/our-work/protego-ai', [FrontendController::class, 'page'])->defaults('page', 'our-work.protego-ai');

@@ -483,13 +483,19 @@ class WebPagesController extends Controller
         $query = \App\Models\Portfolio::where('status', 1);
         if ($isLimit === 'latest') {
             $priority = [
-                'our-work/v-fix-phone-repair',
-                'our-work/tywi-valley-paving',
-                'our-work/affordable-towing',
+                'our-work/protego-ai',
+                'our-work/sellerfuse',
+                'our-work/clickronix',
+                'our-work/pixis',
+                'our-work/miami-rental',
+                'our-work/safir-tech',
             ];
-            $featured = (clone $query)->where('is_slider_show', 1)
-                ->orderByRaw("CASE page_route WHEN ? THEN 0 WHEN ? THEN 1 WHEN ? THEN 2 ELSE 99 END", $priority)
-                ->orderByDesc('id')
+            $featured = (clone $query)
+                ->whereIn('page_route', $priority)
+                ->orderByRaw(
+                    'FIELD(page_route, ?, ?, ?, ?, ?, ?)',
+                    $priority
+                )
                 ->limit(6)
                 ->get();
             $rows = $featured;
