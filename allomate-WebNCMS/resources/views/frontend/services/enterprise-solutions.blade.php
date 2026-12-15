@@ -37,7 +37,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                 <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4">
                 </path>
             </svg>
-            <figure> <img width="1000" height="1000" src="/cms-uploads/e66c97ac9b3835de3d4f25a3d7add988bdc5ebc3/wakaaz_Midnight_Blue_color_with_Vermilion_color_as_a_secondar_e4befa9c-62e3-4ec3-a029-f75df0831525_2.webp" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]"></figure>
+            <figure> <img width="1600" height="900" src="/images/enterprise-astronaut-yellow.jpg?v=1" alt="Enterprise clarity" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px]"></figure>
             <div class="absolute bottom-[30px] left-0 sm:left-[10px] md:left-[30px] w-full sm:w-[50%] lg:w-[35%] p-3 md:p-6 bg-bodybg/5 sm:bg-bodybg/10 backdrop-blur-[15px] sm:backdrop-blur-[40px] rounded-[6px] IDMER1EKLA505IT2">
                 <div class="min-h-[250px] md:min-h-[300px] flex flex-col justify-between items-start">
                     <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px] IDMER1EKLAXH4NF3">
@@ -56,7 +56,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
     <div class="container mx-auto px-3 sm:px-4">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6">
             <div>
-                <figure> <img width="500" height="500" src="/cms-uploads/92afda5172a17ebbeb3c9db48cfd58c8addb8fe6/Our-Promise.webp" alt="Tabs Images" class="w-full h-[350px] sm:h-[500px] md:h-[600px] object-cover rounded-[6px]"></figure>
+                <figure> <img width="740" height="600" src="/images/our-promise-yellow.jpg?v=1" alt="Our promise" class="w-full h-[350px] sm:h-[500px] md:h-[600px] object-cover rounded-[6px]"></figure>
             </div>
             <div class="h-auto md:h-[600px] min-h-[450px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-5 flex flex-col justify-center IDMER1SM3HXC6ZD2">
                 <div class="flex flex-col justify-between h-full relative">
@@ -346,32 +346,382 @@ Your technology success partner for local SEO, paid ads, web design, and digital
     </div>
 </section>
                     <section class="py-5 md:py-10 IDMER4P60Q072OA4">
-    <div class="container mx-auto px-3 sm:px-4 has-faqs">
+    <div class="container mx-auto px-3 sm:px-4">
         <div class="grid grid-cols-12 gap-3 sm:gap-5">
             <div class="group col-span-12 sm:col-span-5">
                 <div>
                     <div class="inline-block">
-                        <div class="font-primary inline-block bg-bodybg/10 backdrop-blur-[40px] text-bodybg/70 text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px] IDMER4P60VOR6UA5">
+                        <div class="font-primary inline-block bg-bodybg/10 backdrop-blur-[40px] text-bodybg/70 text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-3 md:mb-5 uppercase tracking-[2px]">
                             <p data-raw-content="true"> <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex">
                                     <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path>
-                                </svg> FAQ</p>
+                                </svg> FAQs</p>
                         </div>
                         <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2 flex">
-                            Frequently Asked Question
+                            Frequently Asked Questions
                         </h2>
-                        <p data-raw-content="true" class="font-secondary capitalize font-normal text-sm sm:text-base text-bodybg/70 mb-3">
-                            Got questions? We’ve got answers. Here’s everything you need to know about working
-                            with us
-                        </p><a href="/contact-us" title="Get In Touch" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300 ease-in-out IDMER4P611BXYPH6">Get In Touch</a>
+                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">
+                            Common questions about Google Business Profile optimization for local service businesses.
+                        </p><a href="/contact-us" title="Get In Touch" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300 ease-in-out">Get In Touch</a>
                     </div>
                 </div>
             </div>
             <div class="group col-span-12 sm:col-span-7">
-                <div class="space-y-2 faqs-list">
-
-
+                <div class="faq space-y-2">
+                    <div class="faq-item active bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What is Google Business Profile optimization?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">It improves how your business appears in Google Search and Maps—through accurate information, services, categories, photos, and a clearer customer experience that helps people choose and contact you.</p></div>
+                    </div>
+                    <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Does a Google Business Profile help with Local SEO?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Yes. Your profile is a key part of local search visibility. Stronger profile signals can support Maps and local results when customers search for nearby services.</p></div>
+                    </div>
+                    <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">What do you improve on a business profile?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Typical work includes business details, categories, services, descriptions, photos, posts where useful, Q&amp;A hygiene, and clearer paths for calls, directions, and quote requests.</p></div>
+                    </div>
+                    <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">Do I need a storefront for Google Business Profile?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Not always. Service-area businesses can still benefit from a well-managed profile. Eligibility and setup depend on your business type and how Google classifies your presence.</p></div>
+                    </div>
+                    <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How long does optimization take to show results?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Some improvements are visible quickly after updates. Stronger local visibility usually builds over time and depends on competition, reviews, consistency, and overall local SEO signals.</p></div>
+                    </div>
+                    <div class="faq-item bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                        <button type="button" class="faq-question w-full flex justify-between items-center py-4 text-left font-primary text-bodybg text-base md:text-lg">How do we get started?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></button>
+                        <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4">Book a strategy call. Share your services, service areas, and current profile access. We’ll review gaps and outline the highest-impact updates first.</p></div>
+                    </div>
                 </div>
             </div>
+        </div>
+    </div>
+</section>
+
+<style>
+@media (min-width:1024px){
+  .proof-bento{
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows:200px 1fr;
+    height:500px;
+    grid-template-areas:
+      "statL mid imgR"
+      "imgL mid statR";
+  }
+  .proof-stat-left{grid-area:statL;order:unset!important}
+  .proof-img-left{grid-area:imgL;order:unset!important;height:100%}
+  .proof-mid{grid-area:mid;order:unset!important;height:100%}
+  .proof-img-right{grid-area:imgR;order:unset!important;height:100%}
+  .proof-stat-right{grid-area:statR;order:unset!important}
+}
+</style>
+
+<section class="py-5 md:py-10 home-video-3-section">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="w-full md:w-[70%] lg:w-[60%] m-auto text-center mb-3 md:mb-8 flex items-center justify-center flex-col">
+            <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Built Around Real Business Needs</p>
+            </div>
+            <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-1.5 md:mb-3">Proven Work. Practical Digital Strategies.</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-2">Every business has a different market, audience, and growth challenge. That’s why we focus on understanding the problem before choosing the solution.</p>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-2 md:mb-5">Explore how Google Business Profile optimization strengthens local visibility, trust, and customer contact paths.</p>
+        </div>
+        <div class="proof-bento grid grid-cols-1 gap-3 md:gap-6 m-auto">
+            <div class="proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">The Challenge</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Local customers search, but incomplete profiles, outdated details, and weak Maps presence send them to competitors.</p>
+            </div>
+            <div class="proof-img-left order-2 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">What We Fix</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Categories, services, photos, posts, and contact paths—so the profile matches how customers actually search and choose.</p>
+            </div>
+            <div class="proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">The Outcome</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">A clearer local presence—accurate info, relevant services, and a profile built to convert search interest into contact.</p>
+            </div>
+            <div class="proof-img-right order-4 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">Our Approach</h2>
+                <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">We strengthen your Google Business Profile with accurate information, service clarity, visuals, and customer experience signals that help local searchers choose you.</p>
+            </div>
+            <div class="proof-mid order-5 relative w-full min-h-[230px] sm:min-h-[288px] overflow-hidden rounded-[6px]">
+                <img src="/images/proof-boy-yellow-shirt.jpg?v=1" alt="Stand out in local search" class="w-full h-full object-cover" style="object-position:center 20%" width="736" height="1308">
+            </div>
+        </div>
+        <div class="mt-5 md:mt-8 text-center">
+            <a href="/contact-us" title="Optimize Your Google Business Profile" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">Optimize Your Google Business Profile</a>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="grid grid-cols-12 gap-3 sm:gap-5">
+            <div class="group col-span-12 sm:col-span-5">
+                <div class="sticky top-20">
+                    <div class="inline-block">
+                        <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
+                            <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Our Process</p>
+                        </div>
+                        <h2 data-raw-content="true" class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2 flex">From Profile Gaps to Local Enquiries</h2>
+                        <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">A clear path from audit to optimization—and ongoing improvement as your market changes.</p>
+                        <a href="/contact-us" title="Optimize Your Profile" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300 ease-in-out">Optimize Your Profile</a>
+                    </div>
+                </div>
+            </div>
+            <div class="group col-span-12 sm:col-span-7">
+                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <div class="flex items-center mb-3">
+                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">01</div>
+                        <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-bodybg ml-2 md:ml-3">Discovery &amp; Audit</h3>
+                    </div>
+                    <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">We review your current Google Business Profile, service areas, categories, photos, and competitor presence to find what is limiting local visibility.</p>
+                </div>
+                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <div class="flex items-center mb-3">
+                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">02</div>
+                        <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-bodybg ml-2 md:ml-3">Profile Architecture</h3>
+                    </div>
+                    <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">We structure categories, services, descriptions, and business details so your profile matches how local customers actually search and compare providers.</p>
+                </div>
+                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <div class="flex items-center mb-3">
+                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">03</div>
+                        <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-bodybg ml-2 md:ml-3">Content &amp; Trust Signals</h3>
+                    </div>
+                    <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">Photos, posts, Q&amp;A, and service clarity are aligned so visitors understand what you offer and feel confident taking the next step.</p>
+                </div>
+                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+                    <div class="flex items-center mb-3">
+                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">04</div>
+                        <h3 data-raw-content="true" class="text-lg sm:text-xl md:text-2xl text-bodybg ml-2 md:ml-3">Measure &amp; Improve</h3>
+                    </div>
+                    <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">We review profile insights—views, searches, calls, and directions—then refine the profile as performance and competition change.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative z-[1] mx-3 sm:mx-4 md:mx-6 lg:mx-auto lg:max-w-[1200px] xl:max-w-[1280px] my-5 md:my-10" style="background-color:#ffffff;border-radius:16px;padding:48px 20px 56px;">
+    <div class="container mx-auto px-3 sm:px-4 md:px-6">
+        <div class="w-full lg:w-[70%] mb-8 md:mb-12">
+            <div class="inline-flex items-center gap-2 text-white text-[11px] font-primary uppercase tracking-[2px] rounded-full px-3 py-1.5 mb-5 md:mb-6" style="background-color:#0B1B33;">
+                <span class="font-bold text-sm leading-none" style="color:#FFB237;">+</span>
+                <span>Local Strategy</span>
+            </div>
+            <h2 data-raw-content="true" class="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] font-bold font-primary mb-3 md:mb-4 leading-tight" style="color:#0B1B33;">Your Google Business Profile Strategy</h2>
+            <p data-raw-content="true" class="font-secondary text-sm sm:text-base max-w-3xl" style="color:#5A6578;">A strong local presence is built from more than a listing. Effective Google Business Profile work connects the details that help customers discover, trust, and contact your business.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8 md:gap-x-8 md:gap-y-10">
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/local-seo/local-seo-ai-local-intent.jpg" alt="Local search and keyword strategy" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Local Search &amp; Keyword Strategy</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">Identify the services and searches that matter so your profile and categories align with real customer intent.</p>
+            </div>
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/blogs/ds-web.jpg" alt="Website and on-page SEO" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Website &amp; On-Page SEO</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">Keep your website and profile messages consistent so customers get clear service and location information.</p>
+            </div>
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/blogs/ds-gbp.jpg" alt="Google Maps and local search visibility" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Google Maps &amp; Local Search Visibility</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">Strengthen how your business appears in Maps and local results when nearby customers are searching.</p>
+            </div>
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/local-seo/local-seo-ai-contact-paths.jpg" alt="Business information and local listings" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Business Information &amp; Local Listings</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">Keep name, address, phone, hours, and services accurate across the places customers and Google check.</p>
+            </div>
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/local-seo/local-seo-ai-choose-you.jpg" alt="Local authority and trust" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Local Authority &amp; Trust</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">Reviews, photos, and consistent signals help customers feel confident choosing your business.</p>
+            </div>
+            <div class="flex flex-col items-start">
+                <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px]">
+                    <img src="/images/local-seo/local-seo-ai-measure.jpg" alt="Competitive opportunities" width="640" height="360" class="w-full h-[150px] sm:h-[170px] md:h-[190px] object-cover">
+                </figure>
+                <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold mb-2" style="color:#0B1B33;">Competitive Opportunities</h3>
+                <p data-raw-content="true" class="font-secondary text-sm m-0 leading-relaxed" style="color:#5A6578;">See where competitors are stronger in local search and where your profile can realistically compete.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="relative overflow-hidden border border-white/10 bg-[#12151C]/90" backdrop-blur-[30px] shadow-[inset_0_0_60px_rgba(255,255,255,0.04)] sm:!p-10 md:!p-14" style="border-radius:20px;padding:40px 24px 48px;">
+            <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[80%] h-48 bg-gradient-to-b from-[#FFB237]/35 via-[#FFB237]/15 to-transparent blur-3xl"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="absolute top-8 right-6 md:top-10 md:right-10 text-white/80"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+            <div class="relative z-[1]">
+                <div class="inline-flex items-center gap-2 bg-white/10 border border-white/10 text-white text-[11px] font-primary uppercase tracking-[2px] rounded-full px-3 py-1.5 mb-5 md:mb-7">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFB237]"></span>
+                    <span>Growth Engine</span>
+                </div>
+                <h2 data-raw-content="true" class="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] font-bold text-white font-primary mb-4 md:mb-5 leading-tight max-w-3xl">From Local Visibility to Real Business Opportunities</h2>
+                <p data-raw-content="true" class="font-secondary text-sm sm:text-base text-white/70 mb-8 md:mb-12 max-w-3xl">Getting discovered on Google Maps is only the beginning. A strong Google Business Profile should help move the right people from a local search to a call, direction, or enquiry.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 pt-2 md:pt-4 border-t border-white/10">
+                    <div class="flex flex-col items-start">
+                        <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px] border border-white/10">
+                            <img src="/images/local-seo/local-seo-ai-local-intent.jpg" alt="Reach customers with local intent" width="640" height="400" class="w-full h-[160px] sm:h-[180px] md:h-[200px] object-cover">
+                        </figure>
+                        <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold text-white mb-2">Reach Customers With Local Intent</h3>
+                        <p data-raw-content="true" class="font-secondary text-sm text-white/60 m-0 leading-relaxed">Show up when nearby customers search for the services you provide—on Google Search and Maps.</p>
+                    </div>
+                    <div class="flex flex-col items-start">
+                        <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px] border border-white/10">
+                            <img src="/images/local-seo/local-seo-ai-choose-you.jpg" alt="Give visitors a reason to choose you" width="640" height="400" class="w-full h-[160px] sm:h-[180px] md:h-[200px] object-cover">
+                        </figure>
+                        <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold text-white mb-2">Give Visitors a Reason to Choose You</h3>
+                        <p data-raw-content="true" class="font-secondary text-sm text-white/60 m-0 leading-relaxed">Clear services, photos, and trust signals help people decide whether your business is the right fit.</p>
+                    </div>
+                    <div class="flex flex-col items-start">
+                        <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px] border border-white/10">
+                            <img src="/images/local-seo/local-seo-ai-contact-paths.jpg" alt="Create clear paths to contact" width="640" height="400" class="w-full h-[160px] sm:h-[180px] md:h-[200px] object-cover">
+                        </figure>
+                        <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold text-white mb-2">Create Clear Paths to Contact</h3>
+                        <p data-raw-content="true" class="font-secondary text-sm text-white/60 m-0 leading-relaxed">Make calling, getting directions, requesting a quote, or messaging your business straightforward.</p>
+                    </div>
+                    <div class="flex flex-col items-start">
+                        <figure class="mb-3 md:mb-4 w-full overflow-hidden rounded-[10px] border border-white/10">
+                            <img src="/images/local-seo/local-seo-ai-measure.jpg" alt="Measure what matters" width="640" height="400" class="w-full h-[160px] sm:h-[180px] md:h-[200px] object-cover">
+                        </figure>
+                        <h3 data-raw-content="true" class="font-primary text-base md:text-lg font-semibold text-white mb-2">Measure What Matters</h3>
+                        <p data-raw-content="true" class="font-secondary text-sm text-white/60 m-0 leading-relaxed">Track profile views, search queries, calls, and direction requests so improvements stay connected to real outcomes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="mb-3 sm:mb-5 lg:mb-8 text-left">
+            <div class="font-primary inline-block bg-bodybg/20 backdrop-blur-[40px] text-bodybg text-[11px] rounded-[6px] pr-4 pl-2 py-1 mb-2 lg:mb-4 uppercase tracking-[2px]">
+                <p data-raw-content="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#FFB237" viewBox="0 0 16 16" class="inline-flex"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg> Our Services</p>
+            </div>
+            <h2 data-raw-content="true" class="leading-none capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2">Digital Services Built for Local Growth.</h2>
+            <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 max-w-3xl">Explore the channels Dott Scale uses to improve visibility, attract the right customers, and turn interest into enquiries.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch">
+            <div class="portfolio-card-item h-full">
+                <a href="/services/local-seo" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-local-seo.webp" alt="Local SEO" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Local SEO</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Search Visibility</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="portfolio-card-item h-full">
+                <a href="/services/mvp-design-and-development" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-ppc.webp" alt="Google Ads &amp; PPC" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Google Ads &amp; PPC</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Paid Search</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="portfolio-card-item h-full">
+                <a href="/services/web-and-mobile-development" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-web.jpg" alt="Website Design &amp; Development" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Website Design</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Conversion Sites</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="portfolio-card-item h-full">
+                <a href="/services/enterprise-solutions" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-gbp.jpg" alt="Google Business Profile Optimization" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Google Business Profile</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Local Maps</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="portfolio-card-item h-full">
+                <a href="/services/dedicated-teams" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-social.jpg" alt="Social Media Marketing" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Social Media Marketing</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Awareness</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="portfolio-card-item h-full">
+                <a href="/services/quality-assurance" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                    <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
+                        <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
+                        <img width="600" height="400" src="/images/blogs/ds-brand.jpg" alt="Branding &amp; Creative Design" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="mt-2.5 mt-auto">
+                        <div class="backdrop-blur-[40px] rounded-[6px] p-4 bg-gradient-slide portfolio-card-meta">
+                            <div class="relative flex items-center justify-between gap-3 z-10">
+                                <h3 class="m-0 text-base sm:text-lg font-primary font-medium leading-tight text-bodybg group-hover:text-primary truncate">Branding &amp; Design</h3>
+                                <p class="m-0 text-xs sm:text-sm font-secondary text-bodybg/70 group-hover:text-primary whitespace-nowrap shrink-0">Creative</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="mt-5 md:mt-8">
+            <a href="/services" title="View All Services" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 focus:px-8 transition-all duration-300 ease-in-out">View All Services</a>
         </div>
     </div>
 </section>
