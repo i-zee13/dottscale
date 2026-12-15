@@ -307,7 +307,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
             <div class="mt-0 md:mt-20 lg:mt-[100px]">
-                <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] hover:bg-bodybg/15 transition rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLC70WM572"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
+                <div class="svc-hover-card bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLC70WM572"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
                         <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4">
                         </path>
                     </svg>
@@ -319,7 +319,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                 </div>
             </div>
             <div class="mt-0 md:mt-10 lg:mt-[50px]">
-                <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] hover:bg-bodybg/15 transition rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLCA6NP3W3"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
+                <div class="svc-hover-card bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLCA6NP3W3"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
                         <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4">
                         </path>
                     </svg>
@@ -331,7 +331,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                 </div>
             </div>
             <div class="mt-0 md:mt-0">
-                <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] hover:bg-bodybg/15 transition rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLCCSSGK84"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
+                <div class="svc-hover-card bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-8 flex flex-col relative IDMER4XLCCSSGK84"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2">
                         <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4">
                         </path>
                     </svg>
@@ -413,6 +413,50 @@ Your technology success partner for local SEO, paid ads, web design, and digital
   .proof-img-right{grid-area:imgR;order:unset!important;height:100%}
   .proof-stat-right{grid-area:statR;order:unset!important}
 }
+.svc-hover-card{
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+  cursor:pointer;
+}
+.svc-hover-card h2,
+.svc-hover-card h3,
+.svc-hover-card h4,
+.svc-hover-card p,
+.svc-hover-card img,
+.svc-hover-card .text-secondary,
+.svc-hover-card .plus-icon2,
+.svc-hover-card>div>a,
+.svc-hover-card a.group{
+  transition:color .35s ease,opacity .35s ease,background .35s ease,filter .35s ease,fill .35s ease;
+}
+.svc-hover-card:hover{
+  background:#FFB237!important;
+  border-color:#FFB237!important;
+  box-shadow:none!important;
+  transform:translateY(-4px);
+}
+.svc-hover-card:hover h2,
+.svc-hover-card:hover h3,
+.svc-hover-card:hover h4,
+.svc-hover-card:hover p,
+.svc-hover-card:hover .text-secondary{
+  color:#fff!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover .plus-icon2{
+  color:#fff!important;
+  fill:#fff!important;
+}
+.svc-hover-card:hover img{
+  filter:brightness(0) invert(1)!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover a.group{
+  background:#080501!important;
+}
+.svc-hover-card:hover a.group svg{
+  color:#FFB237!important;
+  fill:#FFB237!important;
+}
 </style>
 
 <section class="py-5 md:py-10 home-video-3-section">
@@ -426,22 +470,22 @@ Your technology success partner for local SEO, paid ads, web design, and digital
             <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-2 md:mb-5">Explore how Google Business Profile optimization strengthens local visibility, trust, and customer contact paths.</p>
         </div>
         <div class="proof-bento grid grid-cols-1 gap-3 md:gap-6 m-auto">
-            <div class="proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
+            <div class="svc-hover-card proof-stat-left order-1 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">The Challenge</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Local customers search, but incomplete profiles, outdated details, and weak Maps presence send them to competitors.</p>
             </div>
-            <div class="proof-img-left order-2 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
+            <div class="svc-hover-card proof-img-left order-2 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">What We Fix</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">Categories, services, photos, posts, and contact paths—so the profile matches how customers actually search and choose.</p>
             </div>
-            <div class="proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
+            <div class="svc-hover-card proof-stat-right order-3 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">The Outcome</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">A clearer local presence—accurate info, relevant services, and a profile built to convert search interest into contact.</p>
             </div>
-            <div class="proof-img-right order-4 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
+            <div class="svc-hover-card proof-img-right order-4 justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left min-h-[230px]">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                 <h2 data-raw-content="true" class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">Our Approach</h2>
                 <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">We strengthen your Google Business Profile with accurate information, service clarity, visuals, and customer experience signals that help local searchers choose you.</p>
@@ -472,7 +516,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                 </div>
             </div>
             <div class="group col-span-12 sm:col-span-7">
-                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                <div class="svc-hover-card relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                     <div class="flex items-center mb-3">
                         <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">01</div>
@@ -480,7 +524,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                     </div>
                     <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">We review your current Google Business Profile, service areas, categories, photos, and competitor presence to find what is limiting local visibility.</p>
                 </div>
-                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                <div class="svc-hover-card relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                     <div class="flex items-center mb-3">
                         <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">02</div>
@@ -488,7 +532,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                     </div>
                     <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">We structure categories, services, descriptions, and business details so your profile matches how local customers actually search and compare providers.</p>
                 </div>
-                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                <div class="svc-hover-card relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                     <div class="flex items-center mb-3">
                         <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">03</div>
@@ -496,7 +540,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                     </div>
                     <p data-raw-content="true" class="font-secondary font-normal text-base md:text-lg text-bodybg/70">Photos, posts, Q&amp;A, and service clarity are aligned so visitors understand what you offer and feel confident taking the next step.</p>
                 </div>
-                <div class="relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
+                <div class="svc-hover-card relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2 z-[10]"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
                     <div class="flex items-center mb-3">
                         <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">04</div>
