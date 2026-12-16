@@ -21,7 +21,7 @@
                 </div>
             </div>
             @foreach(($s['cards'] ?? []) as $card)
-            <div class="svc-hover-card flex flex-col justify-between h-full px-5 py-4 sm:py-6 rounded-[6px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[15px] relative">
+            <div class="svc-hover-card svc-hover-black flex flex-col justify-between h-full px-5 py-4 sm:py-6 rounded-[6px] bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[15px] relative">
                 @include('frontend.services._shared.plus')
                 <div class="h-[200px] sm:h-[280px] lg:h-[380px] flex flex-col justify-between">
                     <div class="w-[40px] sm:w-[60px] h-[40px] sm:h-[60px] mb-1 rounded-full flex items-center justify-center" style="background:rgba(255,178,55,0.15);">

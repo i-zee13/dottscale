@@ -74,6 +74,17 @@
   background:#080501!important;
   color:#FFB237!important;
 }
+.svc-hover-card.svc-hover-black:hover{
+  background:#080501!important;
+  border-color:rgba(255,255,255,0.15)!important;
+  box-shadow:inset 0 0 50px rgba(255,255,255,0.06)!important;
+}
+.svc-hover-card.svc-hover-black:hover h2,
+.svc-hover-card.svc-hover-black:hover h3,
+.svc-hover-card.svc-hover-black:hover h4,
+.svc-hover-card.svc-hover-black:hover p{
+  color:#fff!important;
+}
 .mac-window-bar{
   display:flex;
   align-items:center;
