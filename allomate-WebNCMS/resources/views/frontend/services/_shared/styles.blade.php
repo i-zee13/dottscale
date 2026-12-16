@@ -1,0 +1,98 @@
+<style>
+@media (min-width:1024px){
+  .proof-bento{
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows:200px 1fr;
+    height:500px;
+    grid-template-areas:
+      "statL mid imgR"
+      "imgL mid statR";
+  }
+  .proof-stat-left{grid-area:statL;order:unset!important}
+  .proof-img-left{grid-area:imgL;order:unset!important;height:100%}
+  .proof-mid{grid-area:mid;order:unset!important;height:100%}
+  .proof-img-right{grid-area:imgR;order:unset!important;height:100%}
+  .proof-stat-right{grid-area:statR;order:unset!important}
+}
+.svc-hover-card{
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+  cursor:pointer;
+}
+.svc-hover-card h2,
+.svc-hover-card h3,
+.svc-hover-card h4,
+.svc-hover-card p,
+.svc-hover-card img,
+.svc-hover-card .text-secondary,
+.svc-hover-card .plus-icon2,
+.svc-hover-card>div>a,
+.svc-hover-card a.group{
+  transition:color .35s ease,opacity .35s ease,background .35s ease,filter .35s ease,fill .35s ease;
+}
+.svc-hover-card:hover{
+  background:#FFB237!important;
+  border-color:#FFB237!important;
+  box-shadow:none!important;
+  transform:translateY(-4px);
+}
+.svc-hover-card:hover h2,
+.svc-hover-card:hover h3,
+.svc-hover-card:hover h4,
+.svc-hover-card:hover p,
+.svc-hover-card:hover .text-secondary{
+  color:#fff!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover .plus-icon2,
+.svc-hover-card:hover svg{
+  color:#fff!important;
+  fill:#fff!important;
+}
+.svc-hover-card:hover img{
+  filter:brightness(0) invert(1)!important;
+  opacity:1!important;
+}
+.svc-hover-card:hover .partner-icon{
+  background:rgba(255,255,255,0.22)!important;
+}
+.svc-hover-card:hover .partner-icon svg{
+  fill:#fff!important;
+  color:#fff!important;
+}
+.svc-hover-card:hover a.group{
+  background:#080501!important;
+}
+.svc-hover-card:hover a.group svg{
+  color:#FFB237!important;
+  fill:#FFB237!important;
+}
+.industry-card.svc-hover-card:hover img{
+  filter:none!important;
+  opacity:1!important;
+}
+.industry-card.svc-hover-card:hover .industry-cta{
+  background:#080501!important;
+  color:#FFB237!important;
+}
+.mac-window-bar{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:10px 12px;
+  border-bottom:1px solid #E6E8EE;
+  background:#F3F4F6;
+}
+.mac-window-bar .dot{
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+.svc-ph{
+  background:linear-gradient(135deg,#1a1f2a 0%,#2a3140 50%,#1a1f2a 100%);
+  border:1px dashed rgba(255,178,55,0.35);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,0.55);font-size:11px;text-align:center;padding:12px;
+  letter-spacing:0.04em;text-transform:uppercase;
+}
+</style>

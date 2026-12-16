@@ -106,42 +106,15 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                                     Our Services
                                 </h2>
                                 <ul>
-                                                                                                                        <li>
-                                                <a href="/services/local-seo"
-                                                    title="Local SEO">Local SEO</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/web-and-mobile-development"
-                                                    title="Web And Mobile Development">Web And Mobile Development</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/enterprise-solutions"
-                                                    title="Enterprise Solutions">Enterprise Solutions</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/mvp-design-and-development"
-                                                    title="MVP Design &amp; Development">MVP Design &amp; Development</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/quality-assurance"
-                                                    title="Quality Assurance">Quality Assurance</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/ai-and-automation"
-                                                    title="AI and Automation">AI and Automation</a>
-
-                                            </li>
-                                                                                                                                                                <li>
-                                                <a href="/services/dedicated-teams"
-                                                    title="Dedicated Team">Dedicated Team</a>
-
-                                            </li>
-                                                                                                            </ul>
+                                            <li><a href="/services/local-seo" title="Local SEO">Local SEO</a></li>
+                                            <li><a href="/services/mvp-design-and-development" title="Google Ads &amp; PPC">Google Ads &amp; PPC</a></li>
+                                            <li><a href="/services/web-and-mobile-development" title="Website Design &amp; Development">Website Design &amp; Development</a></li>
+                                            <li><a href="/services/enterprise-solutions" title="Google Business Profile Optimization">Google Business Profile Optimization</a></li>
+                                            <li><a href="/services/dedicated-teams" title="Social Media Marketing">Social Media Marketing</a></li>
+                                            <li><a href="/services/quality-assurance" title="Branding &amp; Creative Design">Branding &amp; Creative Design</a></li>
+                                            <li><a href="/services/reputation-management" title="Reputation Management">Reputation Management</a></li>
+                                            <li><a href="/services/ai-and-automation" title="AI Automation">AI Automation</a></li>
+                                </ul>
                                                                                 
                                                                                 
                                                                         </div>

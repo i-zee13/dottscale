@@ -139,7 +139,7 @@ class DottscaleCmsSeeder
                 'slug' => 'reputation-management',
                 'description' => 'More reviews, better ratings, and a cleaner presence across platforms.',
                 'icon' => '/cms-uploads/warranty.svg',
-                'route' => 'services/quality-assurance',
+                'route' => 'services/reputation-management',
                 'sort_order' => 7,
             ],
             [

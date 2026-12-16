@@ -45,3 +45,4 @@ Route::get('/services/mvp-design-and-development', [FrontendController::class, '
 Route::get('/services/web-and-mobile-development', [FrontendController::class, 'page'])->defaults('page', 'services.web-and-mobile-development');
 Route::get('/services/quality-assurance', [FrontendController::class, 'page'])->defaults('page', 'services.quality-assurance');
 Route::get('/services/dedicated-teams', [FrontendController::class, 'page'])->defaults('page', 'services.dedicated-teams');
+Route::get('/services/reputation-management', [FrontendController::class, 'page'])->defaults('page', 'services.reputation-management');
