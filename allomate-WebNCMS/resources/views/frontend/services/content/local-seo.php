@@ -4,8 +4,8 @@ return [
     'meta' => [
         'title' => 'Local SEO Company Austin, TX | Dott Scale',
         'description' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers, generate qualified leads, and grow.',
-        'keywords' => 'local SEO company Austin, Austin SEO agency, Austin SEO services, SEO services Austin, local SEO Austin TX',
-        'og' => 'Grow local visibility with Dott Scale — Austin local SEO that helps nearby customers find and contact your business.',
+        'keywords' => 'Local SEO Company Austin, Austin SEO Agency, Austin SEO Services, SEO Services Austin, Local SEO Austin TX, Local SEO Company Austin TX',
+        'og' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers, generate qualified leads, and grow.',
     ],
     'order' => [
         'hero',
