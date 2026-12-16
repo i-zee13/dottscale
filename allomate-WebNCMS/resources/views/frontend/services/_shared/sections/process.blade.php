@@ -16,9 +16,8 @@
             <div class="group col-span-12 sm:col-span-7">
                 @foreach(($s['steps'] ?? []) as $step)
                 <div class="svc-hover-card relative stick-tab flex flex-col p-3 md:p-6 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] mb-3">
-                    @include('frontend.services._shared.plus', ['z' => true])
                     <div class="flex items-center mb-3">
-                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] bg-bodybg/10 backdrop-blur-[20px] font-semibold text-bodybg text-lg sm:text-xl rounded-full">{{ $step['n'] }}</div>
+                        <div class="flex justify-center items-center w-[50px] md:w-[60px] h-[50px] md:h-[60px] rounded-full font-semibold text-lg sm:text-xl shrink-0" style="background:rgba(8,5,1,0.9);color:#FFB237;border:1px solid rgba(255,178,55,0.35);">{{ $step['n'] }}</div>
                         <h3 class="text-lg sm:text-xl md:text-2xl text-bodybg ml-2 md:ml-3">{{ $step['title'] }}</h3>
                     </div>
                     <p class="font-secondary font-normal text-base md:text-lg text-bodybg/70">{{ $step['text'] }}</p>

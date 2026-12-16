@@ -14,7 +14,7 @@
             <div class="col-span-12 sm:col-span-7">
                 <div class="space-y-3">
                     @foreach(($s['items'] ?? []) as $faq)
-                    <details class="group bg-bodybg/10 border border-white/10 rounded-[6px] p-4 md:p-5 open:pb-4" @if($loop->first) open @endif>
+                    <details class="group bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-4 md:p-5 open:pb-4" @if($loop->first) open @endif>
                         <summary class="flex items-center justify-between cursor-pointer list-none font-primary text-base md:text-lg text-bodybg font-semibold">
                             <span>{{ $faq['q'] }}</span>
                             <span class="ml-3 text-bodybg/70 group-open:rotate-180 transition-transform">▾</span>
