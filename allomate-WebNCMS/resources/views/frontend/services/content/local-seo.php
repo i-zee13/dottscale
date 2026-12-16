@@ -269,8 +269,8 @@ return [
                     'text' => 'Focus on visibility that supports leads and growth.',
                 ],
             ],
-            'image' => '/images/local-seo/google-maps-pin.jpg',
-            'image_alt' => 'Google Maps local pin',
+            'image' => '/images/local-seo/why-choose-smart-home.jpg',
+            'image_alt' => 'Smart home controls — Why Choose Dott Scale',
         ],
         'industry_services' => [
             'h2' => 'Local SEO Services for Every Industry',

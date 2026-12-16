@@ -106,4 +106,43 @@
   color:rgba(255,255,255,0.55);font-size:11px;text-align:center;padding:12px;
   letter-spacing:0.04em;text-transform:uppercase;
 }
+/* homepage FAQ hover fill — services pages */
+.faq .faq-item{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  transition:border-color .35s ease;
+}
+.faq .faq-item::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#FFB237;
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .45s cubic-bezier(.22,1,.36,1);
+  z-index:0;
+  pointer-events:none;
+}
+.faq .faq-item:hover::before,
+.faq .faq-item.active:hover::before{
+  transform:scaleX(1);
+}
+.faq .faq-item:hover{
+  border-color:#FFB237!important;
+}
+.faq .faq-item > *{
+  position:relative;
+  z-index:1;
+}
+.faq .faq-item:hover .faq-question,
+.faq .faq-item:hover .faq-question svg,
+.faq .faq-item:hover .faq-content p{
+  color:#fff!important;
+  transition:color .3s ease;
+}
+.faq .faq-question,
+.faq .faq-content p{
+  transition:color .3s ease;
+}
 </style>
