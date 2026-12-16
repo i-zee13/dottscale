@@ -442,7 +442,8 @@ Your technology success partner for local SEO, paid ads, web design, and digital
   color:#fff!important;
   opacity:1!important;
 }
-.svc-hover-card:hover .plus-icon2{
+.svc-hover-card:hover .plus-icon2,
+.svc-hover-card:hover svg{
   color:#fff!important;
   fill:#fff!important;
 }
@@ -450,12 +451,41 @@ Your technology success partner for local SEO, paid ads, web design, and digital
   filter:brightness(0) invert(1)!important;
   opacity:1!important;
 }
+.svc-hover-card:hover .partner-icon{
+  background:rgba(255,255,255,0.22)!important;
+}
+.svc-hover-card:hover .partner-icon svg{
+  fill:#fff!important;
+  color:#fff!important;
+}
 .svc-hover-card:hover a.group{
   background:#080501!important;
 }
 .svc-hover-card:hover a.group svg{
   color:#FFB237!important;
   fill:#FFB237!important;
+}
+.industry-card.svc-hover-card:hover img{
+  filter:none!important;
+  opacity:1!important;
+}
+.industry-card.svc-hover-card:hover .industry-cta{
+  background:#080501!important;
+  color:#FFB237!important;
+}
+.mac-window-bar{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:10px 12px;
+  border-bottom:1px solid #E6E8EE;
+  background:#F3F4F6;
+}
+.mac-window-bar .dot{
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  flex-shrink:0;
 }
 </style>
 
@@ -703,6 +733,202 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                         <p data-raw-content="true" class="font-secondary text-sm text-white/60 m-0 leading-relaxed">Track profile views, search queries, calls, and direction requests so improvements stay connected to real outcomes.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative z-[1] mx-3 sm:mx-4 md:mx-6 lg:mx-auto lg:max-w-[1200px] xl:max-w-[1280px] my-5 md:my-10" style="background:#fff;border-radius:16px;padding:48px 20px 56px;">
+    <div class="container mx-auto px-3 sm:px-4 md:px-6">
+        <div class="text-center mb-8 md:mb-12 max-w-3xl mx-auto">
+            <p class="font-primary text-[11px] uppercase tracking-[2px] mb-3" style="color:#FFB237;">See it in action</p>
+            <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl mb-3" style="color:#0B1B33;">What it looks like when it’s working.</h2>
+            <p class="font-secondary text-sm sm:text-base" style="color:#5A6578;">A few things our local SEO clients actually see in their dashboard week after week.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
+            <div class="flex flex-col">
+                <div class="rounded-[12px] border border-[#E6E8EE] bg-white overflow-hidden shadow-[0_8px_30px_rgba(11,27,51,0.06)] flex flex-col h-full">
+                    <div class="mac-window-bar">
+                        <span class="dot" style="background:#FF5F57;"></span><span class="dot" style="background:#FFB237;"></span><span class="dot" style="background:#28C840;"></span>
+                        <span class="ml-2 font-secondary text-[11px] text-[#8A93A3]">maps.google.com · local pack</span>
+                    </div>
+                    <div class="p-3 md:p-4 flex-1" style="background:linear-gradient(180deg,#F7F8FA 0%,#fff 40%);">
+                        <div class="rounded-full bg-white border border-[#E6E8EE] px-3 py-2 text-xs font-secondary text-[#0B1B33] mb-3 shadow-sm">HVAC repair near me</div>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 rounded-[8px] border-2 border-[#FFB237] bg-white p-2">
+                                <span class="w-6 h-6 rounded-[4px] bg-[#FFB237] text-white text-xs font-bold flex items-center justify-center">1</span>
+                                <div class="min-w-0"><p class="m-0 text-xs font-semibold text-[#0B1B33] truncate">Apex Climate Pros</p><p class="m-0 text-[10px] text-[#8A93A3]">4.9 · Open · Directions</p></div>
+                            </div>
+                            <div class="flex items-center gap-2 rounded-[8px] border border-[#E6E8EE] bg-white p-2 opacity-70">
+                                <span class="w-6 h-6 rounded-[4px] bg-[#D8DCE5] text-[#0B1B33] text-xs font-bold flex items-center justify-center">2</span>
+                                <div class="min-w-0"><p class="m-0 text-xs font-semibold text-[#0B1B33] truncate">City Cool HVAC</p><p class="m-0 text-[10px] text-[#8A93A3]">4.6 · Open</p></div>
+                            </div>
+                            <div class="flex items-center gap-2 rounded-[8px] border border-[#E6E8EE] bg-white p-2 opacity-55">
+                                <span class="w-6 h-6 rounded-[4px] bg-[#D8DCE5] text-[#0B1B33] text-xs font-bold flex items-center justify-center">3</span>
+                                <div class="min-w-0"><p class="m-0 text-xs font-semibold text-[#0B1B33] truncate">QuickFix Heating</p><p class="m-0 text-[10px] text-[#8A93A3]">4.4 · Closed</p></div>
+                            </div>
+                        </div>
+                        <div class="mt-3"><span class="inline-flex rounded-full px-3 py-1 text-[11px] font-semibold text-white" style="background:#FFB237;">Map-pack rank #7 → #1 in 90 days</span></div>
+                    </div>
+                </div>
+                <h3 class="font-primary font-bold text-base md:text-lg mt-4 mb-1" style="color:#0B1B33;">Climbing the map pack.</h3>
+                <p class="font-secondary text-sm m-0" style="color:#5A6578;">From buried on page two to the first result customers see when they search for your service nearby.</p>
+            </div>
+            <div class="flex flex-col">
+                <div class="rounded-[12px] border border-[#E6E8EE] bg-white overflow-hidden shadow-[0_8px_30px_rgba(11,27,51,0.06)] flex flex-col h-full">
+                    <div class="mac-window-bar">
+                        <span class="dot" style="background:#FF5F57;"></span><span class="dot" style="background:#FFB237;"></span><span class="dot" style="background:#28C840;"></span>
+                        <span class="ml-2 font-secondary text-[11px] text-[#8A93A3]">google.com/business</span>
+                    </div>
+                    <div class="p-3 md:p-4 flex-1">
+                        <p class="m-0 text-[10px] uppercase tracking-[1.5px] text-[#8A93A3] mb-2">Google Business Profile</p>
+                        <div class="flex items-end justify-between gap-3 mb-3">
+                            <p class="m-0 text-2xl md:text-3xl font-bold" style="color:#1FA97A;">100%<span class="block text-xs font-medium text-[#5A6578]">optimized</span></p>
+                            <div class="flex-1 h-2 rounded-full bg-[#F0F2F6] overflow-hidden mb-1"><div class="h-full w-full rounded-full" style="background:#FFB237;"></div></div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <div class="flex items-center gap-2 rounded-[8px] px-2.5 py-2" style="background:#EAF8F1;"><span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[10px]" style="background:#1FA97A;">✓</span><span class="text-xs font-medium text-[#0B1B33]">Categories</span></div>
+                            <div class="flex items-center gap-2 rounded-[8px] px-2.5 py-2" style="background:#EAF8F1;"><span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[10px]" style="background:#1FA97A;">✓</span><span class="text-xs font-medium text-[#0B1B33]">Photos</span></div>
+                            <div class="flex items-center gap-2 rounded-[8px] px-2.5 py-2" style="background:#EAF8F1;"><span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[10px]" style="background:#1FA97A;">✓</span><span class="text-xs font-medium text-[#0B1B33]">Hours</span></div>
+                            <div class="flex items-center gap-2 rounded-[8px] px-2.5 py-2" style="background:#EAF8F1;"><span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[10px]" style="background:#1FA97A;">✓</span><span class="text-xs font-medium text-[#0B1B33]">Weekly post</span></div>
+                            <div class="flex items-center gap-2 rounded-[8px] px-2.5 py-2" style="background:#EAF8F1;"><span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[10px]" style="background:#1FA97A;">✓</span><span class="text-xs font-medium text-[#0B1B33]">Reviews</span></div>
+                        </div>
+                        <div class="mt-3 flex items-center justify-between text-[11px]"><span class="text-[#8A93A3]">Posts · Photos · Q&amp;A · Reviews</span><span class="font-semibold" style="color:#1FA97A;">all active</span></div>
+                    </div>
+                </div>
+                <h3 class="font-primary font-bold text-base md:text-lg mt-4 mb-1" style="color:#0B1B33;">A profile Google rewards.</h3>
+                <p class="font-secondary text-sm m-0" style="color:#5A6578;">Complete categories, photos, hours, posts, and reviews—signals that help your listing earn trust and visibility.</p>
+            </div>
+            <div class="flex flex-col">
+                <div class="rounded-[12px] border border-[#E6E8EE] bg-white overflow-hidden shadow-[0_8px_30px_rgba(11,27,51,0.06)] flex flex-col h-full">
+                    <div class="mac-window-bar">
+                        <span class="dot" style="background:#FF5F57;"></span><span class="dot" style="background:#FFB237;"></span><span class="dot" style="background:#28C840;"></span>
+                        <span class="ml-2 font-secondary text-[11px] text-[#8A93A3]">yourbusiness · 200 directories</span>
+                    </div>
+                    <div class="p-3 md:p-4 flex-1">
+                        <div class="grid grid-cols-2 gap-2 mb-3">
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Google Business</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Yelp</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Apple Maps</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Bing</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Angi</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">BBB</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">Facebook</span></div>
+                            <div class="flex items-center gap-1.5 rounded-[8px] border border-[#E6E8EE] bg-white px-2 py-2"><span class="w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] shrink-0" style="background:#1FA97A;">✓</span><span class="text-[11px] font-medium text-[#0B1B33] truncate">+193 more</span></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="rounded-[8px] border border-[#E6E8EE] p-2 text-center"><p class="m-0 text-[10px] uppercase text-[#8A93A3]">Before</p><p class="m-0 text-sm font-bold" style="color:#FFB237;">58% match</p></div>
+                            <div class="rounded-[8px] border border-[#E6E8EE] p-2 text-center"><p class="m-0 text-[10px] uppercase text-[#8A93A3]">After</p><p class="m-0 text-sm font-bold" style="color:#1FA97A;">100% match</p></div>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="font-primary font-bold text-base md:text-lg mt-4 mb-1" style="color:#0B1B33;">Clean citations across 200+ sites.</h3>
+                <p class="font-secondary text-sm m-0" style="color:#5A6578;">Consistent name, address, and phone everywhere Google and customers check—so trust compounds instead of conflicting.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="relative rounded-[6px] p-5 md:p-10 bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" class="inline-flex plus-icon2"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"></path></svg>
+            <h2 data-raw-content="true" class="capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3">Ready to be found first?</h2>
+            <p data-raw-content="true" class="font-secondary text-sm md:text-base text-bodybg/70 mb-5 max-w-2xl">Get a Local SEO assessment. We’ll show where you stand, what’s limiting your visibility, and what to fix first.</p>
+            <div class="flex flex-wrap gap-3">
+                <a href="/contact-us" title="Get Your Local SEO Assessment" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center transition-all duration-300">Get Your Local SEO Assessment</a>
+                <a href="/contact-us" title="Contact Our Team" class="group border border-white/20 text-bodybg rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:bg-bodybg/10 transition-all duration-300">Contact Our Team</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative z-[1] mx-3 sm:mx-4 md:mx-6 lg:mx-auto lg:max-w-[1200px] xl:max-w-[1280px] my-5 md:my-10" style="background:#F7F8FA;border-radius:16px;padding:48px 20px 56px;">
+    <div class="container mx-auto px-3 sm:px-4 md:px-6">
+        <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl text-center mb-8 md:mb-12"><span style="color:#0B1B33;">Why</span> <span style="color:#FFB237;">Partner With Us</span></h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div class="space-y-0">
+                <div class="svc-hover-card flex gap-4 items-start py-5 border-b border-[#E6E8EE] rounded-[6px] px-2 -mx-2">
+                    <div class="partner-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0" style="background:rgba(255,178,55,0.15);"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#FFB237" viewBox="0 0 16 16"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"/></svg></div>
+                    <div><h3 class="font-primary font-bold text-base md:text-lg mb-1" style="color:#0B1B33;">Data-Driven Strategy</h3><p class="font-secondary text-sm m-0" style="color:#5A6578;">Every decision is backed by analytics, market insights, and measurable performance indicators.</p></div>
+                </div>
+                <div class="svc-hover-card flex gap-4 items-start py-5 border-b border-[#E6E8EE] rounded-[6px] px-2 -mx-2">
+                    <div class="partner-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0" style="background:rgba(255,178,55,0.15);"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#FFB237" viewBox="0 0 16 16"><path d="M4 11H2v3h2zm5-4H7v7h2zm5-5h-2v12h2zm-2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM7 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1zm-5 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></div>
+                    <div><h3 class="font-primary font-bold text-base md:text-lg mb-1" style="color:#0B1B33;">Transparent Reporting</h3><p class="font-secondary text-sm m-0" style="color:#5A6578;">Clear performance reports and regular updates keep you informed at every stage.</p></div>
+                </div>
+                <div class="svc-hover-card flex gap-4 items-start py-5 border-b border-[#E6E8EE] rounded-[6px] px-2 -mx-2">
+                    <div class="partner-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0" style="background:rgba(255,178,55,0.15);"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#FFB237" viewBox="0 0 16 16"><path d="M8 0c-.69 0-1.843.265-2.928.56-1.11.3-2.229.655-2.887.87a1.54 1.54 0 0 0-1.044 1.262c-.596 4.477.787 7.795 2.465 9.99a11.8 11.8 0 0 0 2.517 2.453c.386.273.744.482 1.048.625.28.132.581.24.829.24s.548-.108.829-.24a7 7 0 0 0 1.048-.625 11.8 11.8 0 0 0 2.517-2.453c1.678-2.195 3.061-5.513 2.465-9.99a1.54 1.54 0 0 0-1.044-1.263 62.5 62.5 0 0 0-2.887-.87C9.843.266 8.69 0 8 0m2.146 5.146a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 7.793z"/></svg></div>
+                    <div><h3 class="font-primary font-bold text-base md:text-lg mb-1" style="color:#0B1B33;">Ethical SEO Practices</h3><p class="font-secondary text-sm m-0" style="color:#5A6578;">White-hat optimization techniques ensure sustainable rankings without risking search penalties.</p></div>
+                </div>
+                <div class="svc-hover-card flex gap-4 items-start py-5 rounded-[6px] px-2 -mx-2">
+                    <div class="partner-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0" style="background:rgba(255,178,55,0.15);"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#FFB237" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"/></svg></div>
+                    <div><h3 class="font-primary font-bold text-base md:text-lg mb-1" style="color:#0B1B33;">Dedicated Growth Support</h3><p class="font-secondary text-sm m-0" style="color:#5A6578;">Continuous optimization and expert guidance focused on long-term organic growth.</p></div>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <img src="/images/local-seo/partner-why-us.jpg?v=1" alt="Why partner with Dott Scale" class="w-full max-w-[420px] h-auto object-contain rounded-[12px]" width="420" height="560">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="rounded-[16px] border border-white/10 bg-bodybg/10 backdrop-blur-[30px] shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] p-6 sm:p-8 md:p-12">
+            <div class="text-center mb-6 md:mb-10 max-w-2xl mx-auto">
+                <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl mb-2"><span class="text-bodybg">Tools</span> <span style="color:#FFB237;">Powering Our SEO</span></h2>
+                <p class="font-secondary text-sm sm:text-base text-bodybg/70 m-0">Advanced SEO tools for data-driven performance growth.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4">
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">G</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Google Search Console</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">A</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Google Analytics</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">S</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">SEMrush</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">A</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Ahrefs</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">S</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Screaming Frog</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">T</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Google Tag Manager</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">P</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">PageSpeed Insights</span></div>
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]"><span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">M</span><span class="w-px h-6 bg-white/15"></span><span class="font-primary text-sm text-bodybg whitespace-nowrap">Moz Pro</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative z-[1] mx-3 sm:mx-4 md:mx-6 lg:mx-auto lg:max-w-[1200px] xl:max-w-[1280px] my-5 md:my-10" style="background:#fff;border-radius:16px;padding:48px 20px 56px;">
+    <div class="container mx-auto px-3 sm:px-4 md:px-6">
+        <div class="text-center mb-8 md:mb-12 max-w-3xl mx-auto">
+            <h2 class="font-primary font-bold text-xl sm:text-2xl md:text-3xl uppercase tracking-wide mb-3" style="color:#0B1B33;">Local SEO Services for Every Industry</h2>
+            <p class="font-secondary text-sm sm:text-base" style="color:#5A6578;">Whether you run a roofing company, dental practice, law firm, HVAC business, or another local business, our customized Local SEO strategies help you rank higher on Google, increase Google Maps visibility, and generate more qualified leads.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">HVAC SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-hvac.jpg?v=1" alt="HVAC SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about HVAC SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
+            </div>
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">Roofing SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-roofing.jpg?v=1" alt="Roofing SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about Roofing SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
+            </div>
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">Plumbing SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-plumbing.jpg?v=1" alt="Plumbing SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about Plumbing SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
+            </div>
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">Dentist SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-dentist.jpg?v=1" alt="Dentist SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about Dentist SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
+            </div>
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">Cleaning SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-cleaning.jpg?v=1" alt="Cleaning SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about Cleaning SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
+            </div>
+            <div class="svc-hover-card industry-card group rounded-[12px] border border-[#E6E8EE] bg-white p-4 md:p-5 flex flex-col items-center text-center transition-all duration-300">
+                <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3" style="color:#0B1B33;">Law Firm SEO</h3>
+                <div class="relative w-full mb-2"><img src="/images/local-seo/industry-law.jpg?v=1" alt="Law Firm SEO" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[10px]" width="640" height="360"><a href="/contact-us" title="Learn more about Law Firm SEO" class="industry-cta absolute left-1/2 -translate-x-1/2 -bottom-4 inline-flex items-center justify-center rounded-full bg-[#0B1B33] text-white text-[11px] font-primary font-semibold uppercase tracking-wide px-5 h-[34px] transition-colors duration-300">Learn More</a></div>
+                <div class="h-5"></div>
             </div>
         </div>
     </div>
