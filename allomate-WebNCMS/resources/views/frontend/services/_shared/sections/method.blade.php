@@ -12,8 +12,7 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 lg:gap-5">
             @foreach(($s['cards'] ?? []) as $card)
-            <div class="bg-white rounded-[6px] p-4 md:p-6 flex flex-col h-full relative">
-                @include('frontend.services._shared.plus')
+            <div class="svc-hover-card bg-white rounded-[6px] p-4 md:p-6 flex flex-col h-full relative">
                 <h3 class="text-lg sm:text-xl md:text-[22px] text-primary font-semibold mb-2">{{ $card['title'] }}</h3>
                 <p class="font-secondary font-normal text-sm sm:text-base text-primary/80 m-0">{{ $card['text'] }}</p>
             </div>
