@@ -18,6 +18,7 @@ return [
         'problem',
         'connect',
         'strategy',
+        'presence',
         'trust',
         'method',
         'industry_services',
@@ -138,6 +139,32 @@ return [
                 [
                     'title' => 'Business outcomes',
                     'text' => 'We measure calls, leads and booked jobs, not vanity numbers.',
+                ],
+            ],
+        ],
+        'presence' => [
+            'badge' => 'Search Presence',
+            'h2' => 'How Our SEO Services in Austin Improve Your Search Presence',
+            'steps' => [
+                [
+                    'n' => '01',
+                    'title' => 'Month One: Audit and Foundation',
+                    'text' => 'We review your website, profile, citations, reviews and competitors. You get a clear report and a priority list.',
+                ],
+                [
+                    'n' => '02',
+                    'title' => 'Months Two and Three: Implementation',
+                    'text' => 'We optimize your profile, clean up citations, build new listings and fix key website issues.',
+                ],
+                [
+                    'n' => '03',
+                    'title' => 'Month Four and Beyond: Growth',
+                    'text' => 'We keep building authority, watch competitors and adjust the plan. Monthly reports show rankings, traffic and calls.',
+                ],
+                [
+                    'n' => '04',
+                    'title' => 'Clear Communication Throughout',
+                    'text' => 'You get one point of contact and regular check-ins, in plain English.',
                 ],
             ],
         ],
