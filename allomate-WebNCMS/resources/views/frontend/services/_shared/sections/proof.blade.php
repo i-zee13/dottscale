@@ -10,7 +10,7 @@
             @php $card = $s[$key] ?? null; @endphp
             @if($card)
             <div class="svc-hover-card proof-{{ $key === 'challenge' ? 'stat-left' : ($key === 'fix' ? 'img-left' : ($key === 'outcome' ? 'stat-right' : 'img-right')) }} order-{{ $loop->iteration }} justify-between bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-[14px] md:p-[20px] flex flex-col content-baseline relative text-left {{ in_array($key, ['fix','approach']) ? 'min-h-[230px]' : '' }}">
-                @include('frontend.services._shared.plus')
+                <span class="text-[#FFB237]">@include('frontend.services._shared.plus')</span>
                 <h2 class="uppercase text-[20px] md:text-[24px] font-semibold text-bodybg mb-1">{{ $card['title'] }}</h2>
                 <p class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $card['text'] }}</p>
             </div>

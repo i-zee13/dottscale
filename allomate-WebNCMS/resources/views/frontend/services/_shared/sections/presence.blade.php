@@ -45,7 +45,7 @@
                         <i style="border-top-color:{{ $c }}"></i>
                     </div>
 
-                    <div class="svc-cpc-card" style="border-color:{{ $c }}">
+                    <div class="svc-cpc-card" style="--c:{{ $c }}">
                         <h3 style="color:{{ $c }}">{{ $step['title'] }}</h3>
                         <span class="svc-cpc-rule" style="background:{{ $c }}"></span>
                         <p>{{ $step['text'] }}</p>
@@ -126,10 +126,16 @@
   border-right:7px solid transparent;
   border-top:8px solid;
 }
+@property --svc-cpc-a{
+  syntax:'<angle>';
+  inherits:false;
+  initial-value:0deg;
+}
 .svc-cpc-card{
+  --c:#F0D35A;
   width:100%;
   min-height:0;
-  border:1.5px solid;
+  border:1.5px solid color-mix(in srgb, #FFB237 42%, transparent);
   border-radius:12px;
   padding:20px 16px 26px;
   background:rgba(8,5,1,0.48);
@@ -137,7 +143,26 @@
   -webkit-backdrop-filter:blur(28px);
   box-shadow:inset 0 0 40px rgba(255,255,255,0.04);
   position:relative;
+  isolation:isolate;
 }
+.svc-cpc-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  padding:1.5px;
+  background:conic-gradient(from var(--svc-cpc-a), transparent 0 72%, #FFB237 86%, #ffd27a 92%, transparent 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask-composite:exclude;
+  pointer-events:none;
+  z-index:0;
+  animation:svc-cpc-run 3.6s linear infinite;
+}
+.svc-cpc-item:nth-child(3) .svc-cpc-card::before{animation-delay:.7s}
+.svc-cpc-item:nth-child(4) .svc-cpc-card::before{animation-delay:1.4s}
+.svc-cpc-item:nth-child(5) .svc-cpc-card::before{animation-delay:2.1s}
+.svc-cpc-card > *:not(.svc-cpc-foot){position:relative;z-index:1}
 .svc-cpc-card h3{
   margin:0 0 10px;
   font-size:14px;
@@ -165,6 +190,13 @@
   transform:translateX(-50%);
   width:10px; height:10px;
   border-radius:999px;
+  z-index:2;
+}
+@keyframes svc-cpc-run{
+  to{--svc-cpc-a:360deg}
+}
+@media (prefers-reduced-motion:reduce){
+  .svc-cpc-card::before{animation:none}
 }
 @media (min-width:768px){
   .svc-cpc-row{

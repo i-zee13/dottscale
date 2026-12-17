@@ -1,7 +1,7 @@
 <section class="py-5 md:py-10">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="w-full rounded-[16px]" style="background:#F7F8FA;padding:40px 20px 48px;box-sizing:border-box;">
-        <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl text-center mb-8 md:mb-12"><span style="color:#0B1B33;">{{ $s['h2_a'] ?? 'Why' }}</span> <span style="color:#FFB237;">{{ $s['h2_b'] ?? 'Partner With Us' }}</span></h2>
+        <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl text-center md:mb-12"><span style="color:#0B1B33;">{{ $s['h2_a'] ?? 'Why' }}</span> <span style="color:#FFB237;">{{ $s['h2_b'] ?? 'Partner With Us' }}</span></h2>
         @php
             $partnerIcons = [
                 '<path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"/>',
@@ -26,7 +26,7 @@
             </div>
             <div class="relative flex justify-center items-center">
                 @if(!empty($s['image']))
-                <img src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? 'Why partner with Dott Scale' }}" class="w-full max-w-[380px] h-auto object-contain mx-auto" width="380" height="500">
+                <img src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? 'Why partner with Dott Scale' }}" class="max-w-[380px] h-auto object-contain mx-auto" width="380" height="500">
                 @else
                 <div class="svc-ph w-full max-w-[380px] h-[420px] rounded-[12px] mx-auto" style="color:#5A6578;"><!-- SLOT: {{ $s['image_slot'] ?? 'Partner illustration' }} -->{{ $s['image_slot'] ?? 'Partner illustration' }}</div>
                 @endif
