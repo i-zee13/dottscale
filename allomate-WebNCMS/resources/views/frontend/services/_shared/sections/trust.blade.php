@@ -16,11 +16,11 @@
                     @endforeach
                 </div>
             </div>
-            <div class="min-h-[300px] sm:min-h-[380px] overflow-hidden rounded-[6px]">
+            <div class="overflow-hidden rounded-[6px] h-full min-h-[260px]">
                 @if(!empty($s['image']))
-                <img width="500" height="600" src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? '' }}" class="w-full h-full object-cover rounded-[6px]" style="object-position:center top;">
+                <img width="1024" height="926" src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? '' }}" class="w-full h-full object-cover rounded-[6px]" style="object-position:center;">
                 @else
-                <div class="svc-ph w-full h-full min-h-[300px] rounded-[6px]"><!-- SLOT: {{ $s['image_slot'] ?? 'Trust image' }} -->{{ $s['image_slot'] ?? 'Trust image' }}</div>
+                <div class="svc-ph w-full h-full min-h-[260px] rounded-[6px]"><!-- SLOT: {{ $s['image_slot'] ?? 'Trust image' }} -->{{ $s['image_slot'] ?? 'Trust image' }}</div>
                 @endif
             </div>
         </div>

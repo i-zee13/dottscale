@@ -30,12 +30,14 @@
                 @if(!empty($s['cols']))
                 <div class="flex flex-col gap-6 md:gap-8 h-full">
                     @foreach($s['cols'] as $i => $col)
-                    <div>
-                        <div class="flex items-start gap-4 mb-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#FFB237" viewBox="0 0 16 16" class="shrink-0 mt-0.5">{!! $colIcons[$i % count($colIcons)] !!}</svg>
-                            <h3 class="text-lg md:text-xl text-bodybg font-semibold m-0 leading-snug">{{ $col['title'] }}</h3>
+                    <div class="flex items-stretch gap-4">
+                        <div class="shrink-0 flex items-center justify-center self-stretch">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#FF8A00" viewBox="0 0 16 16" class="shrink-0">{!! $colIcons[$i % count($colIcons)] !!}</svg>
                         </div>
-                        <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 m-0 pl-10">{!! $col['text'] !!}</p>
+                        <div class="min-w-0 flex-1">
+                            <h3 class="text-lg md:text-xl text-bodybg font-semibold m-0 leading-snug mb-2">{{ $col['title'] }}</h3>
+                            <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 m-0">{!! $col['text'] !!}</p>
+                        </div>
                     </div>
                     @endforeach
                 </div>

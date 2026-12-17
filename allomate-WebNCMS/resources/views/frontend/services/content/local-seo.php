@@ -120,8 +120,8 @@ return [
             'h2' => 'Why Choose Dott Scale as Your Austin SEO Company?',
             'text' => 'Reviews also shape how customers choose. Our reputation management service helps you earn and answer them the right way.',
             'image_slot' => 'Why choose — local enquiry / Maps',
-            'image' => '/images/local-seo/phone-maps-nav.jpg',
-            'image_alt' => 'Austin business owner checking local SEO results and customer calls',
+            'image' => '/images/local-seo/why-choose-maps-cropped.jpg',
+            'image_alt' => 'Finding a local business on Google Maps',
             'points' => [
                 [
                     'title' => 'Austin focus',
