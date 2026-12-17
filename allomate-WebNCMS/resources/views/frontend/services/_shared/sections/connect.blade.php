@@ -18,14 +18,14 @@
             @endif
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6 items-stretch">
-            <div class="min-h-[320px] md:min-h-[520px] overflow-hidden rounded-[6px]">
+            <div class="overflow-hidden rounded-[6px] h-full min-h-[240px] md:min-h-0">
                 @if(!empty($s['image']))
-                <img src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? '' }}" width="800" height="600" class="w-full h-full object-cover rounded-[6px]" style="min-height:320px;object-position:{{ $s['image_position'] ?? 'center' }};">
+                <img src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? '' }}" width="735" height="490" class="w-full h-full object-cover rounded-[6px]" style="object-position:{{ $s['image_position'] ?? 'center' }};">
                 @else
-                <div class="svc-ph w-full h-full min-h-[320px] rounded-[6px]"><!-- SLOT: {{ $s['image_slot'] ?? 'Connect image' }} -->{{ $s['image_slot'] ?? 'Connect image' }}</div>
+                <div class="svc-ph w-full h-full min-h-[240px] rounded-[6px]"><!-- SLOT: {{ $s['image_slot'] ?? 'Connect image' }} -->{{ $s['image_slot'] ?? 'Connect image' }}</div>
                 @endif
             </div>
-            <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-5 md:p-7 flex flex-col relative h-full">
+            <div class="border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] backdrop-blur-[30px] rounded-[6px] p-5 md:p-7 flex flex-col relative h-full" style="background:rgba(8,5,1,0.55);">
                 @include('frontend.services._shared.plus')
                 @if(!empty($s['cols']))
                 <div class="flex flex-col gap-6 md:gap-8 h-full">
