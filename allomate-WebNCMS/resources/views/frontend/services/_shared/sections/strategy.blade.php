@@ -25,7 +25,7 @@
                     </figure>
                 </div>
                 <h3 class="text-base sm:text-xl font-semibold text-bodybg font-primary mb-1">{{ $card['title'] }}</h3>
-                <p class="font-secondary font-normal text-sm sm:text-base text-bodybg m-0">{{ $card['text'] }}</p>
+                <p class="font-secondary font-normal text-sm sm:text-base text-bodybg m-0">{!! $card['text'] !!}</p>
             </div>
             @endforeach
         </div>
