@@ -14,7 +14,6 @@
           <!-- Logo -->
           <div class="w-auto">
             <img src="/images/dottscale-logo-alt.png" alt="Dott Scale" class="w-auto h-[34px] sm:h-[40px] mb-4">
-            <h2 class="font-primary text-lg sm:text-xl md:text-2xl font-semibold text-bodybg mb-2">Dott Scale</h2>
             <p class="font-secondary text-sm text-bodybg/70 max-w-xs">Digital marketing, search visibility, and conversion-focused websites for local service businesses.</p>
             <p class="font-secondary text-sm text-bodybg/70 mt-3">Serving Austin, TX and the surrounding market.</p>
           </div>
