@@ -244,7 +244,7 @@ return [
                     'text' => 'You always know what changed.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Ads partner illustration',
         ],
         'cta' => [

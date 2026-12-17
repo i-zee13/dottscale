@@ -212,7 +212,7 @@ return [
                     'text' => 'Feedback cycles that stay efficient.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Branding partner illustration',
         ],
         'growth' => [

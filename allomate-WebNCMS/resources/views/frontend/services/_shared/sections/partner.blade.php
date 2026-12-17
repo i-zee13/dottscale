@@ -1,5 +1,6 @@
-<section class="relative z-[1] mx-3 sm:mx-4 md:mx-6 lg:mx-auto lg:max-w-[1200px] xl:max-w-[1280px] my-5 md:my-10" style="background:#F7F8FA;border-radius:16px;padding:48px 20px 56px;">
-    <div class="container mx-auto px-3 sm:px-4 md:px-6">
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="w-full rounded-[16px]" style="background:#F7F8FA;padding:40px 20px 48px;box-sizing:border-box;">
         <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl text-center mb-8 md:mb-12"><span style="color:#0B1B33;">{{ $s['h2_a'] ?? 'Why' }}</span> <span style="color:#FFB237;">{{ $s['h2_b'] ?? 'Partner With Us' }}</span></h2>
         @php
             $partnerIcons = [
@@ -30,6 +31,7 @@
                 <div class="svc-ph w-full max-w-[380px] h-[420px] rounded-[12px] mx-auto" style="color:#5A6578;"><!-- SLOT: {{ $s['image_slot'] ?? 'Partner illustration' }} -->{{ $s['image_slot'] ?? 'Partner illustration' }}</div>
                 @endif
             </div>
+        </div>
         </div>
     </div>
 </section>

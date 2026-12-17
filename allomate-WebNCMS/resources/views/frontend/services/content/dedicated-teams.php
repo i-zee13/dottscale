@@ -248,7 +248,7 @@ return [
                     'text' => 'Social that supports the full funnel.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Social partner illustration',
         ],
         'see_action' => [

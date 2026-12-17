@@ -3,9 +3,9 @@
 return [
     'meta' => [
         'title' => 'Local SEO Company Austin, TX | Dott Scale',
-        'description' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers, generate qualified leads, and grow.',
+        'description' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers and generate more qualified leads.',
         'keywords' => 'Local SEO Company Austin, Austin SEO Agency, Austin SEO Services, SEO Services Austin, Local SEO Austin TX, Local SEO Company Austin TX',
-        'og' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers, generate qualified leads, and grow.',
+        'og' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers and generate more qualified leads.',
     ],
     'order' => [
         'hero',
@@ -29,6 +29,7 @@ return [
             'h1' => 'Local SEO Company in Austin, TX',
             'intro' => 'Looking for a local SEO company Austin businesses can rely on to bring in more calls and leads? Dott Scale helps you show up when nearby customers search for what you do, then turns that visibility into real enquiries.',
             'cta' => 'Get a Free Local SEO Consultation',
+            'image_alt' => 'Local SEO company in Austin helping a business rank on Google Maps',
         ],
         'problem' => [
             'badge' => 'The Problem',
@@ -37,7 +38,7 @@ return [
             'cta' => 'Fix Local Visibility',
             'image_slot' => 'Local SEO problem visual — empty Maps pin / competitor ahead',
             'image' => '/images/local-seo/austin-skyline.jpg',
-            'image_alt' => 'Austin skyline — local market visibility',
+            'image_alt' => 'Local SEO company in Austin helping a business rank on Google Maps',
             'image_position' => 'right center',
         ],
         'method' => [
@@ -69,7 +70,7 @@ return [
             'text' => 'Reviews also shape how customers choose. Our reputation management service helps you earn and answer them the right way.',
             'image_slot' => 'Why choose — local enquiry / Maps',
             'image' => '/images/local-seo/phone-maps-nav.jpg',
-            'image_alt' => 'Google Maps navigation — local enquiries',
+            'image_alt' => 'Austin business owner checking local SEO results and customer calls',
             'points' => [
                 [
                     'title' => 'Austin focus',
@@ -92,49 +93,49 @@ return [
         'strategy' => [
             'badge' => 'Local Strategy',
             'h2' => 'Our Local SEO Services in Austin',
-            'text' => 'A strong local presence connects the details that help customers discover, trust, and contact your business.',
+            'text' => 'Our Austin SEO services cover the key parts of local search.',
             'cards' => [
                 [
                     'title' => 'Google Business Profile Optimization',
-                    'text' => 'Categories, services, photos, and posts aligned with how local customers search.',
+                    'text' => 'We complete your categories, services, hours, photos and description, and keep them current. Explore our Google Business Profile services.',
                     'image_slot' => 'Strategy GBP optimization',
                     'image' => '/images/local-seo/google-maps-pin.jpg',
                     'image_alt' => 'Google Business Profile Optimization',
                 ],
                 [
                     'title' => 'Local Keyword Research',
-                    'text' => 'Service and location terms that match real intent in your market.',
+                    'text' => 'We find the words your customers actually use, by service and area, and match each one to the right page.',
                     'image_slot' => 'Strategy local keywords',
                     'image' => '/images/local-seo/laptop-map-dashboard.jpg',
                     'image_alt' => 'Local Keyword Research',
                 ],
                 [
                     'title' => 'Local On-Page SEO',
-                    'text' => 'Clear service and area pages structured for people and search.',
+                    'text' => 'We improve your titles, headings, content, internal links and schema so Google and visitors understand what you offer and where.',
                     'image_slot' => 'Strategy on-page local',
                     'image' => '/images/local-seo/laptop-map-dashboard.jpg',
                     'image_alt' => 'Local On-Page SEO',
                 ],
                 [
-                    'title' => 'Listings & Citations',
-                    'text' => 'Consistent name, address, and phone across directories customers check.',
+                    'title' => 'Local Business Listings and Citations',
+                    'text' => 'We keep your name, address and phone number consistent across trusted directories, and fix duplicates and old details.',
                     'image_slot' => 'Strategy citations',
                     'image' => '/images/local-seo/google-maps-pin.jpg',
-                    'image_alt' => 'Listings & Citations',
+                    'image_alt' => 'Local Business Listings and Citations',
                 ],
                 [
-                    'title' => 'Local Content Optimization',
-                    'text' => 'Useful local content that supports service pages and trust.',
+                    'title' => 'Local SEO Content Optimization',
+                    'text' => 'We turn thin or unclear pages into helpful content that answers real customer questions.',
                     'image_slot' => 'Strategy local content',
                     'image' => '/images/local-seo/phone-maps-nav.jpg',
-                    'image_alt' => 'Local Content Optimization',
+                    'image_alt' => 'Local SEO Content Optimization',
                 ],
                 [
-                    'title' => 'Performance Tracking',
-                    'text' => 'Reporting tied to visibility, traffic, and enquiry trends.',
+                    'title' => 'Local Search Performance Tracking',
+                    'text' => 'We track rankings, calls, direction requests, form submissions and website traffic, so you see what’s working.',
                     'image_slot' => 'Strategy reporting',
                     'image' => '/images/local-seo/laptop-map-dashboard.jpg',
-                    'image_alt' => 'Performance Tracking',
+                    'image_alt' => 'Local Search Performance Tracking',
                 ],
             ],
         ],
@@ -161,7 +162,7 @@ return [
             'mid_slot' => 'Local SEO proof mid portrait / standout visual',
             'cta' => 'Improve Your Local SEO',
             'mid_image' => '/images/local-seo/proof-growth-pin.jpg',
-            'mid_alt' => 'Local SEO growth — Maps pin and rising results',
+            'mid_alt' => 'Austin business owner checking local SEO results and customer calls',
         ],
         'capabilities' => [
             'h2' => 'We don\'t just chase rankings. We shape local presence that supports enquiries.',
@@ -187,28 +188,28 @@ return [
         'process' => [
             'badge' => 'Our Process',
             'h2' => 'Our Local SEO Process',
-            'text' => 'A clear path from audit to implementation — and ongoing improvement as your market changes.',
+            'text' => 'Our SEO services in Austin follow four simple steps.',
             'cta' => 'Start With an Audit',
             'steps' => [
                 [
                     'n' => '01',
                     'title' => 'Local SEO Audit',
-                    'text' => 'We review your website, listings, competitors, and current local visibility.',
+                    'text' => 'We review your website, Google Business Profile, listings and reviews to find what holds you back.',
                 ],
                 [
                     'n' => '02',
-                    'title' => 'Keyword & Competitor Analysis',
-                    'text' => 'We identify realistic opportunities based on services, areas, and competition.',
+                    'title' => 'Keyword and Competitor Analysis',
+                    'text' => 'We study who ranks now, why they rank, and where you can win.',
                 ],
                 [
                     'n' => '03',
                     'title' => 'Local SEO Implementation',
-                    'text' => 'We improve pages, listings, profile signals, and supporting content.',
+                    'text' => 'We fix technical issues, optimize your pages and profile, and clean up your listings.',
                 ],
                 [
                     'n' => '04',
-                    'title' => 'Monitoring & Optimization',
-                    'text' => 'We refine priorities as rankings, traffic, and enquiry patterns change.',
+                    'title' => 'Monitoring and Continuous Optimization',
+                    'text' => 'We review results every month and adjust the plan.',
                 ],
             ],
         ],
@@ -253,72 +254,73 @@ return [
             'image_slot' => 'Local SEO partner illustration',
             'items' => [
                 [
-                    'title' => 'Data-Driven Strategy',
-                    'text' => 'Every decision is backed by analytics, market insights, and measurable performance indicators.',
+                    'title' => 'Austin Focus',
+                    'text' => 'We build your strategy around your service area, competitors and customers.',
+                ],
+                [
+                    'title' => 'Clear Strategy',
+                    'text' => 'We fix what affects your leads first.',
                 ],
                 [
                     'title' => 'Transparent Reporting',
-                    'text' => 'Clear performance reports and regular updates keep you informed at every stage.',
+                    'text' => 'You get plain-English updates on our work and your results.',
                 ],
                 [
-                    'title' => 'Ethical SEO Practices',
-                    'text' => 'White-hat optimization techniques ensure sustainable rankings without risking search penalties.',
-                ],
-                [
-                    'title' => 'Dedicated Growth Support',
-                    'text' => 'Continuous optimization and expert guidance focused on long-term organic growth.',
+                    'title' => 'Business Outcomes',
+                    'text' => 'We measure calls, leads and booked jobs, not vanity numbers.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Why Choose Dott Scale',
         ],
         'industry_services' => [
-            'h2' => 'Local SEO Services for Every Industry',
-            'text' => 'Whether you run HVAC, roofing, plumbing, dental, cleaning, or a law firm, we tailor Local SEO to how your customers search.',
+            'h2' => 'Who Can Benefit from Our Local SEO Services?',
+            'text' => 'Our services suit any Austin-area business that depends on nearby customers, including contractors, roofers, plumbers and HVAC companies; movers, junk removal and self storage; dentists, law firms, salons and spas; restaurants and other local service businesses. Need a faster, more conversion-ready site too? See our web design services.',
             'cards' => [
                 [
                     'title' => 'HVAC SEO',
                     'image_slot' => 'Industry HVAC photo',
                     'image' => '/images/local-seo/industry-hvac.jpg',
-                    'image_alt' => 'HVAC SEO',
+                    'image_alt' => 'HVAC SEO for Austin contractors',
                 ],
                 [
                     'title' => 'Roofing SEO',
                     'image_slot' => 'Industry Roofing photo',
                     'image' => '/images/local-seo/industry-roofing.jpg',
-                    'image_alt' => 'Roofing SEO',
+                    'image_alt' => 'Roofing SEO for Austin roofers',
                 ],
                 [
                     'title' => 'Plumbing SEO',
                     'image_slot' => 'Industry Plumbing photo',
                     'image' => '/images/local-seo/industry-plumbing.jpg',
-                    'image_alt' => 'Plumbing SEO',
+                    'image_alt' => 'Plumbing SEO for Austin plumbers',
                 ],
                 [
                     'title' => 'Dental SEO',
                     'image_slot' => 'Industry Dentist photo',
                     'image' => '/images/local-seo/industry-dentist.jpg',
-                    'image_alt' => 'Dental SEO',
+                    'image_alt' => 'Dental SEO for Austin dentists',
                 ],
                 [
                     'title' => 'Cleaning SEO',
                     'image_slot' => 'Industry Cleaning photo',
                     'image' => '/images/local-seo/industry-cleaning.jpg',
-                    'image_alt' => 'Cleaning SEO',
+                    'image_alt' => 'Cleaning SEO for Austin local services',
                 ],
                 [
                     'title' => 'Law Firm SEO',
                     'image_slot' => 'Industry Law firm photo',
                     'image' => '/images/local-seo/industry-law.jpg',
-                    'image_alt' => 'Law Firm SEO',
+                    'image_alt' => 'Law Firm SEO for Austin attorneys',
                 ],
             ],
         ],
         'cta' => [
             'h2' => 'Get Started with a Local SEO Company in Austin',
-            'text' => 'Request a free Local SEO consultation. We will show where you stand, what is limiting visibility, and what to fix first.',
+            'text' => 'Stop losing nearby customers to competitors. Let Dott Scale review your local presence and show you the next best steps. Call or WhatsApp: +1 (512) 564-8959 · Email: mansoor@dottscale.com',
             'cta' => 'Request Your Free Local SEO Consultation',
             'cta2' => 'Contact Our Team',
+            'cta2_href' => 'tel:+15125648959',
         ],
         'see_action' => [
             'badge' => 'See it in action',
@@ -368,23 +370,101 @@ return [
             'items' => [
                 [
                     'q' => 'What is local SEO and how does it work?',
-                    'a' => 'Local SEO improves how your business appears when people search for services in a specific area — including Google Search and Maps.',
+                    'a' => 'Local SEO improves how your business appears in location-based searches. Google mainly looks at relevance, distance and prominence, so we strengthen the signals you can control.',
                 ],
                 [
                     'q' => 'Why does my Austin business need local SEO?',
-                    'a' => 'Nearby customers often start with Google. If competitors appear first, you can lose calls and quotes before anyone reaches your site.',
+                    'a' => 'Nearby customers often compare businesses on Google before they call. Local SEO helps them find you and trust what they see.',
                 ],
                 [
                     'q' => 'How long does local SEO take to show results?',
-                    'a' => 'Timelines vary by competition, current presence, and scope. Local SEO is ongoing — not a one-time switch.',
+                    'a' => 'Most businesses should plan on three to six months for meaningful progress. Competition, location and your starting point affect the timeline.',
                 ],
                 [
                     'q' => 'What is included in local SEO services?',
-                    'a' => 'Typically GBP support, local keywords, on-page improvements, listings, content, and performance tracking — scoped to your market.',
+                    'a' => 'Our service includes Google Business Profile optimization, keyword research, on-page SEO, citations, content improvements and performance tracking.',
                 ],
                 [
-                    'q' => 'How can Google Business Profile optimization help?',
-                    'a' => 'A stronger profile helps you show clearer services, photos, and contact paths in local results and Maps.',
+                    'q' => 'How can Google Business Profile optimization help my business?',
+                    'a' => 'A complete, accurate profile helps customers find your hours, services, photos and phone number, and can improve your local visibility.',
+                ],
+                [
+                    'q' => 'How do I choose an Austin SEO agency?',
+                    'a' => 'Ask what work they will do, how they report results and which outcomes they measure. Avoid anyone who guarantees a number one ranking. A good partner in SEO Austin businesses trust explains the plan clearly.',
+                ],
+            ],
+        ],
+    ],
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'Service',
+                '@id' => 'https://dottscale.com/local-seo-austin/#service',
+                'name' => 'Local SEO Services in Austin, TX',
+                'serviceType' => 'Local SEO',
+                'url' => 'https://dottscale.com/local-seo-austin/',
+                'areaServed' => ['@type' => 'City', 'name' => 'Austin'],
+                'provider' => [
+                    '@type' => 'Organization',
+                    'name' => 'Dott Scale',
+                    'url' => 'https://dottscale.com/',
+                    'telephone' => '+1-512-564-8959',
+                    'email' => 'mansoor@dottscale.com',
+                ],
+            ],
+            [
+                '@type' => 'FAQPage',
+                '@id' => 'https://dottscale.com/local-seo-austin/#faq',
+                'mainEntity' => [
+                    [
+                        '@type' => 'Question',
+                        'name' => 'What is local SEO and how does it work?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Local SEO improves how your business appears in location-based searches. Google mainly looks at relevance, distance and prominence, so we strengthen the signals you can control.',
+                        ],
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'Why does my Austin business need local SEO?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Nearby customers often compare businesses on Google before they call. Local SEO helps them find you and trust what they see.',
+                        ],
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'How long does local SEO take to show results?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Most businesses should plan on three to six months for meaningful progress. Competition, location and your starting point affect the timeline.',
+                        ],
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'What is included in local SEO services?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Our service includes Google Business Profile optimization, keyword research, on-page SEO, citations, content improvements and performance tracking.',
+                        ],
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'How can Google Business Profile optimization help my business?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'A complete, accurate profile helps customers find your hours, services, photos and phone number, and can improve your local visibility.',
+                        ],
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'How do I choose an Austin SEO agency?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Ask what work they will do, how they report results and which outcomes they measure. Avoid anyone who guarantees a number one ranking. A good partner in SEO Austin businesses trust explains the plan clearly.',
+                        ],
+                    ],
                 ],
             ],
         ],

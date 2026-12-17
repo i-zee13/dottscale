@@ -235,7 +235,7 @@ return [
                     'text' => 'You always know what the system does.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'AI partner illustration',
         ],
         'see_action' => [

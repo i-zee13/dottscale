@@ -136,7 +136,7 @@ return [
                     'title' => 'Sentiment Insights',
                     'text' => 'Themes that improve service messaging.',
                     'image_slot' => 'Rep strategy insights',
-                    'image' => '/images/local-seo/partner-why-us.jpg',
+                    'image' => '/images/local-seo/partner-why-us.png',
                     'image_alt' => 'Sentiment Insights',
                 ],
                 [
@@ -254,7 +254,7 @@ return [
                     'text' => 'Trends you can act on.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Reputation partner illustration',
         ],
         'industry_services' => [

@@ -21,5 +21,8 @@ $cfg = require resource_path('views/frontend/services/content/local-seo.php');
 @endsection
 
 @section('content')
+@if(!empty($cfg['schema']))
+<script type="application/ld+json">{!! json_encode($cfg['schema'], JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) !!}</script>
+@endif
 @include('frontend.services._shared.page', ['cfg' => $cfg])
 @endsection

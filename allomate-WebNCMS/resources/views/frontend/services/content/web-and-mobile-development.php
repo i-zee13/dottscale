@@ -305,7 +305,7 @@ return [
                     'text' => 'Communication and timelines you can plan around.',
                 ],
             ],
-            'image' => '/images/local-seo/partner-why-us.jpg',
+            'image' => '/images/local-seo/partner-why-us.png',
             'image_alt' => 'Web partner illustration',
         ],
         'cta' => [

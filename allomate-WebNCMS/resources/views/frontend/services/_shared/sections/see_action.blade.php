@@ -9,14 +9,14 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
                 @foreach(($s['cards'] ?? []) as $card)
                 <div class="flex flex-col">
-                    <div class="rounded-[12px] border border-[#E6E8EE] bg-white overflow-hidden shadow-[0_8px_30px_rgba(11,27,51,0.06)] flex flex-col h-full" style="box-sizing:border-box;">
+                    <div class="border border-[#E6E8EE] bg-white overflow-hidden shadow-[0_8px_30px_rgba(11,27,51,0.06)] flex flex-col h-full" style="box-sizing:border-box;border-radius:16px;">
                         <div class="mac-window-bar">
                             <span class="dot" style="background:#FF5F57;"></span><span class="dot" style="background:#FFB237;"></span><span class="dot" style="background:#28C840;"></span>
                             <span class="ml-2 font-secondary text-[11px] text-[#8A93A3]">{{ $card['bar'] ?? 'dashboard' }}</span>
                         </div>
                         <div class="flex-1" style="padding:16px;box-sizing:border-box;">
                             @foreach(($card['lines'] ?? []) as $line)
-                            <div class="flex items-center" style="gap:10px;border-radius:8px;border:1px solid #E6E8EE;padding:10px 12px;margin-bottom:8px;box-sizing:border-box;width:100%;">
+                            <div class="flex items-center" style="gap:10px;border-radius:12px;border:1px solid #E6E8EE;padding:10px 12px;margin-bottom:8px;box-sizing:border-box;width:100%;">
                                 <span class="shrink-0 flex items-center justify-center text-white text-[10px]" style="width:20px;height:20px;border-radius:50%;background:#1FA97A;">✓</span>
                                 <span class="text-xs font-medium text-[#0B1B33]">{{ $line }}</span>
                             </div>

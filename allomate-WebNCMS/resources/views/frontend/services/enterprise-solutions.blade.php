@@ -638,7 +638,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                 </div>
             </div>
             <div class="relative flex justify-center">
-                <img src="/images/local-seo/partner-why-us.jpg?v=1" alt="Why partner with Dott Scale" class="w-full max-w-[420px] h-auto object-contain rounded-[12px]" width="420" height="560">
+                <img src="/images/local-seo/partner-why-us.png?v=1" alt="Why partner with Dott Scale" class="w-full max-w-[420px] h-auto object-contain rounded-[12px]" width="420" height="560">
             </div>
         </div>
     </div>
