@@ -304,7 +304,7 @@ return [
             'links' => [
                 [
                     'title' => 'Local SEO',
-                    'href' => '/services/local-seo',
+                    'href' => '/local-seo-austin',
                     'text' => 'Improve local search and Maps visibility.',
                     'image_slot' => 'Cross-link Local SEO thumb',
                     'image' => '/images/blogs/ds-local-seo.webp',

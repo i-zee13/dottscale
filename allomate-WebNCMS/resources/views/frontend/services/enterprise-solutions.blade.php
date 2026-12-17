@@ -905,7 +905,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch">
             <div class="portfolio-card-item h-full">
-                <a href="/services/local-seo" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
+                <a href="/local-seo-austin" class="portfolio-card-link flex flex-col h-full items-stretch mx-auto relative overflow-hidden no-underline group">
                     <div class="portfolio-card-media relative flex justify-center items-center overflow-hidden rounded-[6px] h-[220px] sm:h-[260px]">
                         <div class="absolute inset-0 bg-[#212529a1] cursor-pointer z-[1] opacity-100 group-hover:opacity-0 transition-opacity duration-300"></div>
                         <img width="600" height="400" src="/images/blogs/ds-local-seo.webp" alt="Local SEO" class="portfolio-card-thumb w-full h-full object-cover scale-105 filter blur-sm group-hover:blur-0 transition-transform duration-500 group-hover:scale-110">

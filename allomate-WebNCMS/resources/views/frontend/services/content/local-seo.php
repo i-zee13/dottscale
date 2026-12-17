@@ -5,21 +5,27 @@ return [
         'title' => 'Local SEO Company Austin, TX | Dott Scale',
         'description' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers and generate more qualified leads.',
         'keywords' => 'Local SEO Company Austin, Austin SEO Agency, Austin SEO Services, SEO Services Austin, Local SEO Austin TX, Local SEO Company Austin TX',
-        'og' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers and generate more qualified leads.',
+        'og_title' => 'Local SEO Company Austin, TX | Dott Scale',
+        'og_description' => 'Grow your local visibility with Dott Scale. Our Austin local SEO services help businesses attract nearby customers and generate more qualified leads.',
+        'og_image' => '/images/local-seo/austin-skyline.jpg',
+        'og_image_alt' => 'Local SEO company in Austin helping a business rank on Google Maps',
+        'og_image_type' => 'image/jpeg',
+        'og_image_width' => '1200',
+        'og_image_height' => '630',
     ],
     'order' => [
         'hero',
         'problem',
-        'method',
-        'trust',
         'strategy',
+        'trust',
+        'method',
+        'industry_services',
+        'cta',
         'proof',
         'capabilities',
         'process',
         'growth',
         'partner',
-        'industry_services',
-        'cta',
         'see_action',
         'faqs',
     ],
@@ -47,12 +53,12 @@ return [
             'text' => 'Our SEO services in Austin follow four simple steps.',
             'cards' => [
                 [
-                    'title' => 'Local SEO Audit',
-                    'text' => 'We review your website, Google Business Profile, listings and reviews to find what holds you back.',
-                ],
-                [
                     'title' => 'Keyword and Competitor Analysis',
                     'text' => 'We study who ranks now, why they rank, and where you can win.',
+                ],
+                [
+                    'title' => 'Local SEO Audit',
+                    'text' => 'We review your website, Google Business Profile, listings and reviews to find what holds you back.',
                 ],
                 [
                     'title' => 'Local SEO Implementation',
@@ -96,18 +102,18 @@ return [
             'text' => 'Our Austin SEO services cover the key parts of local search.',
             'cards' => [
                 [
-                    'title' => 'Google Business Profile Optimization',
-                    'text' => 'We complete your categories, services, hours, photos and description, and keep them current. Explore our Google Business Profile services.',
-                    'image_slot' => 'Strategy GBP optimization',
-                    'image' => '/images/local-seo/google-maps-pin.jpg',
-                    'image_alt' => 'Google Business Profile Optimization',
-                ],
-                [
                     'title' => 'Local Keyword Research',
                     'text' => 'We find the words your customers actually use, by service and area, and match each one to the right page.',
                     'image_slot' => 'Strategy local keywords',
                     'image' => '/images/local-seo/laptop-map-dashboard.jpg',
                     'image_alt' => 'Local Keyword Research',
+                ],
+                [
+                    'title' => 'Google Business Profile Optimization',
+                    'text' => 'We complete your categories, services, hours, photos and description, and keep them current. Explore our Google Business Profile services.',
+                    'image_slot' => 'Strategy GBP optimization',
+                    'image' => '/images/local-seo/google-maps-pin.jpg',
+                    'image_alt' => 'Google Business Profile Optimization',
                 ],
                 [
                     'title' => 'Local On-Page SEO',
@@ -193,13 +199,13 @@ return [
             'steps' => [
                 [
                     'n' => '01',
-                    'title' => 'Local SEO Audit',
-                    'text' => 'We review your website, Google Business Profile, listings and reviews to find what holds you back.',
+                    'title' => 'Keyword and Competitor Analysis',
+                    'text' => 'We study who ranks now, why they rank, and where you can win.',
                 ],
                 [
                     'n' => '02',
-                    'title' => 'Keyword and Competitor Analysis',
-                    'text' => 'We study who ranks now, why they rank, and where you can win.',
+                    'title' => 'Local SEO Audit',
+                    'text' => 'We review your website, Google Business Profile, listings and reviews to find what holds you back.',
                 ],
                 [
                     'n' => '03',

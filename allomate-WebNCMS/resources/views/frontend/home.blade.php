@@ -118,7 +118,7 @@ Looking for a digital marketing agency in Austin, TX? Dott Scale helps local ser
     $visibilityClose = 'We help strengthen the foundations of your local visibility through relevant SEO, Google Business Profile optimization, and a website that clearly communicates your services.';
     $visibilitySupport = 'Make it easier for the right customers to find your business.';
     $visibilityCtaText = 'Improve Your Local Visibility';
-    $visibilityCtaLink = 'services/local-seo';
+    $visibilityCtaLink = 'local-seo-austin';
     $visibilityCardTitle = 'Dott Scale';
     $visibilityCardSubtitle = 'Austin, Texas';
     $visibilityCardRating = 'Serving Austin, TX and the surrounding market';
@@ -201,7 +201,7 @@ Looking for a digital marketing agency in Austin, TX? Dott Scale helps local ser
             'text2' => 'We strengthen local visibility through SEO, Google Business Profile optimization, and websites that clearly communicate your services.',
             'microcopy' => 'Make it easier for the right customers to find your business.',
             'cta1' => 'Improve Your Local Visibility',
-            'cta1_href' => '/services/local-seo',
+            'cta1_href' => '/local-seo-austin',
             'cta2' => 'Explore Our Services',
             'cta2_href' => '#services',
         ],

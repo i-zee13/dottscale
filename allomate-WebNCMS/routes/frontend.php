@@ -39,7 +39,8 @@ Route::get('/our-work/sellerfuse', [FrontendController::class, 'page'])->default
 Route::get('/our-work/protego-ai', [FrontendController::class, 'page'])->defaults('page', 'our-work.protego-ai');
 
 Route::get('/services/enterprise-solutions', [FrontendController::class, 'page'])->defaults('page', 'services.enterprise-solutions');
-Route::get('/services/local-seo', [FrontendController::class, 'page'])->defaults('page', 'services.local-seo');
+Route::get('/local-seo-austin', [FrontendController::class, 'page'])->defaults('page', 'services.local-seo');
+Route::redirect('/services/local-seo', '/local-seo-austin', 301);
 Route::get('/services/ai-and-automation', [FrontendController::class, 'page'])->defaults('page', 'services.ai-and-automation');
 Route::get('/services/mvp-design-and-development', [FrontendController::class, 'page'])->defaults('page', 'services.mvp-design-and-development');
 Route::get('/services/web-and-mobile-development', [FrontendController::class, 'page'])->defaults('page', 'services.web-and-mobile-development');

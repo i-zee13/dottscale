@@ -81,7 +81,13 @@
                                     <div class="title-menu mb-2.5 font-primary text-base font-normal tracking-[2.5px]">Our Services</div>
                                     <ul class="mil-menu-list">
                                         @forelse($navServices as $svc)
-                                            <li><a href="/{{ ltrim($svc->route ?? '#', '/') }}">{{ $svc->service_name }}</a></li>
+                                            @php
+                                                $svcRoute = ltrim($svc->route ?? '#', '/');
+                                                if ($svcRoute === 'services/local-seo') {
+                                                    $svcRoute = 'local-seo-austin';
+                                                }
+                                            @endphp
+                                            <li><a href="/{{ $svcRoute }}">{{ $svc->service_name }}</a></li>
                                         @empty
                                             <li><a href="#services">Services</a></li>
                                         @endforelse

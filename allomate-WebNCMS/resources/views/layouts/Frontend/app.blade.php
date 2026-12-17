@@ -12,20 +12,20 @@
     <meta name="article:publisher" content="www.facebook.com/dottscalee/">
     <link rel="canonical" href="{{ url()->current() }}">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="@yield('title', 'DottScale | Boost Your Digital Impact')">
+    <meta property="og:title" content="@hasSection('og_title')@yield('og_title')@else@yield('title', 'DottScale | Boost Your Digital Impact')@endif">
     <meta property="og:description" content="@yield('og_description', 'Your technology success partner for local SEO, paid ads, web design, and digital marketing that drives real leads.')">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Dott Scale">
-    <meta property="og:image:alt" content="DottScale">
-    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="@yield('og_image_alt', 'DottScale')">
+    <meta property="og:image:type" content="@yield('og_image_type', 'image/png')">
     <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:image" content="{{ asset('images/dottscale-logo-alt.png') }}">
-    <meta property="og:image:height" content="1000">
-    <meta property="og:image:width" content="1000">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="@yield('title', 'DottScale')">
+    <meta property="og:image" content="@yield('og_image', asset('images/dottscale-logo-alt.png'))">
+    <meta property="og:image:height" content="@yield('og_image_height', '1000')">
+    <meta property="og:image:width" content="@yield('og_image_width', '1000')">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="@hasSection('og_title')@yield('og_title')@else@yield('title', 'DottScale')@endif">
     <meta name="twitter:description" content="@yield('og_description', 'Your technology success partner for local SEO, paid ads, web design, and digital marketing that drives real leads.')">
-    <meta name="twitter:image" content="{{ asset('images/dottscale-logo-alt.png') }}">
+    <meta name="twitter:image" content="@yield('og_image', asset('images/dottscale-logo-alt.png'))">
 
     <script type="application/ld+json">{"@@context":"https://schema.org","@@type":"WebPage","url":"{{ url()->current() }}"}</script>
 

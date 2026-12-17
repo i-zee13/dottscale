@@ -106,7 +106,7 @@ Your technology success partner for local SEO, paid ads, web design, and digital
                                     Our Services
                                 </h2>
                                 <ul>
-                                            <li><a href="/services/local-seo" title="Local SEO">Local SEO</a></li>
+                                            <li><a href="/local-seo-austin" title="Local SEO">Local SEO</a></li>
                                             <li><a href="/services/mvp-design-and-development" title="Google Ads &amp; PPC">Google Ads &amp; PPC</a></li>
                                             <li><a href="/services/web-and-mobile-development" title="Website Design &amp; Development">Website Design &amp; Development</a></li>
                                             <li><a href="/services/enterprise-solutions" title="Google Business Profile Optimization">Google Business Profile Optimization</a></li>
