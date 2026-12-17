@@ -29,6 +29,8 @@
             ->orderBy('id')
             ->get();
     }
+    $navWorkLimit = max(1, $navServices->count());
+    $navPortfoliosShow = $navPortfolios->take($navWorkLimit);
 @endphp
 <div class="mil-menu-frame fixed inset-0 z-[-1] h-screen w-full cursor-default select-none bg-primary/30 opacity-0 pointer-events-none shadow-[inset_0_0_50px_rgba(0,0,0,0.4)] backdrop-blur-[45px] transition duration-300 ease-mil [&.mil-active]:z-[999] [&.mil-active]:opacity-100 [&.mil-active]:pointer-events-auto">
     <a href="/home" title="DottScale" class="mil-logo">
@@ -96,12 +98,12 @@
                                                             <div>
                                     <div class="title-menu mb-2.5 font-primary text-base font-normal tracking-[2.5px]">Our Work</div>
                                     <ul class="mil-menu-list">
-                                        @forelse($navPortfolios as $work)
+                                        @forelse($navPortfoliosShow as $work)
                                             <li><a href="/{{ ltrim($work->page_route ?? '#', '/') }}">{{ $work->portfolio_name }}</a></li>
                                         @empty
                                             <li><a href="/our-work">Our Work</a></li>
                                         @endforelse
-                                                                                    <li><a href="/our-work">View All -&gt;</a></li>
+                                        <li><a href="/our-work">View All -&gt;</a></li>
                                                                             </ul>
                                 </div>
                             
