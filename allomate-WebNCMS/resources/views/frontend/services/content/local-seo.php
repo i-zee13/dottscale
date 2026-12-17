@@ -73,10 +73,10 @@ return [
         'connect' => [
             'badge' => 'Local Connection',
             'h2' => 'How Local SEO Services in Austin Connect You with Nearby Customers',
-            'image' => '/images/proof-left.jpg',
-            'image_alt' => 'Modern yellow architecture',
-            'image_slot' => 'Connect — yellow architecture',
-            'image_position' => 'center 72%',
+            'image' => '/images/local-seo/connect-map-team.jpg',
+            'image_alt' => 'Team planning local SEO locations on a map',
+            'image_slot' => 'Connect — map team visual',
+            'image_position' => 'center',
             'cols' => [
                 [
                     'title' => 'Buyers Are Ready to Act',
