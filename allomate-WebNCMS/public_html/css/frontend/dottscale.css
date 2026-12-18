@@ -3417,17 +3417,18 @@ header .mil-frame-top .mil-logo svg,
 
   header {
     top: 0 !important;
-    padding: 0 10px 15px;
+    padding: 14px 10px;
   }
 
   header .mil-frame-top .mil-logo svg,
+  header .mil-frame-top .mil-logo img,
 .mil-menu-frame .mil-logo svg {
-    height: 30px;
+    height: 40px;
   }
 
   .mil-menu-btn {
-    top: 0;
-    right: 9px;
+    top: 14px;
+    right: 8px;
   }
 
   .mil-menu-frame {
