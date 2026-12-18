@@ -421,7 +421,7 @@ return [
                     'type' => 'citations',
                     'bar' => 'yourbusiness · 200 directories',
                     'title' => 'Clean citations across 200+ sites.',
-                    'text' => 'We fix every Yelp, Apple Maps, BBB and directory listing so your name, address and phone match everywhere — the foundational signal Google uses to trust you.',
+                    'text' => 'We fix every directory listing so your name, address and phone match everywhere — the foundational signal Google uses to trust you.',
                 ],
             ],
         ],
