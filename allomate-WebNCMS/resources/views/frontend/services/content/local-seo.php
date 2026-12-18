@@ -25,7 +25,6 @@ return [
         'cta',
         'proof',
         'capabilities',
-        'process',
         'growth',
         'partner',
         'see_action',

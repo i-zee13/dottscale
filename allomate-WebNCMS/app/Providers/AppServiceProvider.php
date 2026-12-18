@@ -184,22 +184,8 @@ class AppServiceProvider extends ServiceProvider
 
         SEOMeta::addMeta('article:publisher', $organization->fb_link);
 
-        $robotsContent = '';
-        if (env('APP_ENV') === 'production') {
-            if (isset($page_meta->is_indexable) && isset($page_meta->is_followable)) {
-                $robotsContent = $page_meta->is_indexable == 0 ? 'noindex, ' : 'index, ';
-                $robotsContent .= $page_meta->is_followable == 0 ? 'nofollow' : 'follow';
-            } else {
-                if (isset($default_tags->is_indexable) && isset($default_tags->is_followable)) {
-                    $robotsContent = $page_meta->is_indexable == 0 ? 'noindex, ' : 'index, ';
-                    $robotsContent .= $page_meta->is_followable == 0 ? 'nofollow' : 'follow';
-                } else {
-                    $robotsContent = 'noindex, nofollow';
-                }
-            }
-        } else {
-            $robotsContent = 'noindex, nofollow';
-        }
+        // Site-wide: keep Google from indexing until explicitly re-enabled
+        $robotsContent = 'noindex, nofollow';
         SEOMeta::setRobots($robotsContent);
         SEOTools::opengraph()->addProperty('type', 'website');
         if ($current_route != '' && $blog_title == '') {

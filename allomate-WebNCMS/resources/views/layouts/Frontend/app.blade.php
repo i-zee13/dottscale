@@ -11,7 +11,7 @@
     <meta name="keywords" content="@yield('meta_keywords', '')">
     <meta name="article:publisher" content="www.facebook.com/dottscalee/">
     <link rel="canonical" href="{{ url()->current() }}">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="noindex, nofollow">
     <meta property="og:title" content="@hasSection('og_title')@yield('og_title')@else@yield('title', 'DottScale | Boost Your Digital Impact')@endif">
     <meta property="og:description" content="@yield('og_description', 'Your technology success partner for local SEO, paid ads, web design, and digital marketing that drives real leads.')">
     <meta property="og:type" content="website">
