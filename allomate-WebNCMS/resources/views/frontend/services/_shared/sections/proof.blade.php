@@ -26,7 +26,7 @@
         </div>
         @if(!empty($s['cta']))
         <div class="mt-5 md:mt-8 text-center">
-            <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] px-6 inline-flex items-center justify-center hover:px-8 transition-all duration-300">{{ $s['cta'] }}</a>
+            <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="svc-white-btn red-arrow-btn group bg-bodybg text-primary rounded-[6px] inline-flex items-center justify-center transition-all duration-300">{{ $s['cta'] }}</a>
         </div>
         @endif
     </div>

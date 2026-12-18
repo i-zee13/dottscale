@@ -407,21 +407,21 @@ return [
             'cards' => [
                 [
                     'type' => 'map_pack',
-                    'bar' => 'maps.google.com',
+                    'bar' => 'google.com/maps',
                     'title' => 'Climbing the map pack.',
-                    'text' => 'From buried results to the top three listings nearby customers see first — tracked daily as ranks move in 60–90 days.',
+                    'text' => 'From buried on page two to the top three in 60–90 days. Real ranking lift, tracked daily and reported monthly.',
                 ],
                 [
                     'type' => 'gbp_profile',
                     'bar' => 'business.google.com',
                     'title' => 'A profile Google rewards.',
-                    'text' => 'Filled fields, weekly posts, and answered reviews — the signals that help a Google Business Profile win local searches.',
+                    'text' => 'Every field filled, weekly posts published, photos refreshed, reviews answered. The profile of a real, busy business — because that\'s what wins.',
                 ],
                 [
                     'type' => 'citations',
-                    'bar' => 'citations',
+                    'bar' => 'yourbusiness · 200 directories',
                     'title' => 'Clean citations across 200+ sites.',
-                    'text' => 'Name, address, and phone aligned across directories so Google and customers see one consistent business.',
+                    'text' => 'We fix every Yelp, Apple Maps, BBB and directory listing so your name, address and phone match everywhere — the foundational signal Google uses to trust you.',
                 ],
             ],
         ],

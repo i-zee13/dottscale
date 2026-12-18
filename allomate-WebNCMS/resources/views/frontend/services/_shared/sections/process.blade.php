@@ -8,7 +8,7 @@
                         <h2 class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-2 flex">{{ $s['h2'] }}</h2>
                         <p class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-3">{{ $s['text'] ?? '' }}</p>
                         @if(!empty($s['cta']))
-                        <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="red-arrow-btn group bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 transition-all duration-300">{{ $s['cta'] }}</a>
+                        <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="svc-white-btn red-arrow-btn group bg-bodybg text-primary rounded-[6px] w-max flex items-center justify-center transition-all duration-300">{{ $s['cta'] }}</a>
                         @endif
                     </div>
                 </div>

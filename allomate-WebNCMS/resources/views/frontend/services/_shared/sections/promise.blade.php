@@ -1,7 +1,7 @@
 <section class="py-5 md:py-10">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="relative">
-            @include('frontend.services._shared.plus', ['z' => true])
+            <span class="hidden md:contents">@include('frontend.services._shared.plus', ['z' => true])</span>
             @if(!empty($s['image']))
             <figure class="m-0">
                 <img width="1600" height="900" src="{{ $s['image'] }}" alt="{{ $s['image_alt'] ?? '' }}" class="w-full h-[380px] sm:h-[450px] md:h-[600px] lg:h-[800px] object-cover rounded-[6px] block" style="object-position:{{ $s['image_position'] ?? 'center' }};">
@@ -14,13 +14,13 @@
             <div class="pointer-events-none absolute top-0 right-0 bottom-0 w-[42%] rounded-r-[6px]" style="background:linear-gradient(to left,rgba(255,178,55,0.35) 0%,rgba(255,140,40,0.14) 40%,transparent 100%);"></div>
             <div class="pointer-events-none absolute bottom-0 left-0 right-0 h-[45%] rounded-b-[6px]" style="background:linear-gradient(to top,rgba(255,178,55,0.12) 0%,transparent 70%);"></div>
 
-            <div class="absolute z-[2] bottom-[30px] left-0 sm:left-[10px] md:left-[30px] w-full sm:w-[50%] lg:w-[35%] p-3 md:p-6 bg-bodybg/5 sm:bg-bodybg/10 backdrop-blur-[15px] sm:backdrop-blur-[40px] rounded-[6px] border border-[#FFB237]/35" style="box-shadow:0 0 40px rgba(255,178,55,0.12),inset 0 0 0 1px rgba(255,178,55,0.15);">
-                <div class="min-h-[250px] md:min-h-[300px] flex flex-col justify-between items-start">
+            <div class="svc-overlay-card z-[2] p-4 md:p-6 bg-bodybg/10 backdrop-blur-[30px] rounded-[6px] border border-[#FFB237]/35" style="box-shadow:0 0 40px rgba(255,178,55,0.12),inset 0 0 0 1px rgba(255,178,55,0.15);">
+                <div class="svc-overlay-card-inner flex flex-col justify-between items-start gap-3">
                     @include('frontend.services._shared.badge', ['label' => $s['badge'] ?? 'Our Promise', 'tone' => 'light'])
-                    <h2 class="leading-none capitalize text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-bodybg font-primary mb-3 sm:mb-5">{{ $s['h2'] }}</h2>
-                    <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 mb-3 md:mb-6">{!! $s['text'] !!}</p>
+                    <h2 class="svc-overlay-title leading-tight capitalize font-bold text-bodybg font-primary mb-0">{{ $s['h2'] }}</h2>
+                    <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 mb-0">{!! $s['text'] !!}</p>
                     @if(!empty($s['cta']))
-                    <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="red-arrow-btn group mt-4 pr-10 bg-bodybg text-primary rounded-[6px] h-[40px] w-max px-4 flex items-center justify-center hover:px-6 focus:px-7 transition-all duration-300">{{ $s['cta'] }}</a>
+                    <a href="{{ $s['cta_href'] ?? '/contact-us' }}" title="{{ $s['cta'] }}" class="svc-white-btn red-arrow-btn group mt-1 bg-bodybg text-primary rounded-[6px] flex items-center justify-center transition-all duration-300">{{ $s['cta'] }}</a>
                     @endif
                 </div>
             </div>

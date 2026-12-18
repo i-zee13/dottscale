@@ -145,4 +145,104 @@
 .faq .faq-content p{
   transition:color .3s ease;
 }
+/* overlay card: stack on mobile, sit on image from tablet/laptop up */
+.svc-overlay-img{height:280px}
+.svc-overlay-shade{display:none}
+.svc-overlay-card{position:relative;margin-top:12px;width:100%}
+.svc-overlay-card .svc-white-btn{width:100%}
+.svc-overlay-title{font-size:22px}
+.svc-overlay-card-inner{min-height:0}
+@media (min-width:768px){
+  .svc-overlay-img{height:600px}
+  .svc-overlay-shade{display:block}
+  .svc-overlay-card{
+    position:absolute;
+    margin-top:0;
+    bottom:30px;
+    left:30px;
+    width:50%;
+    max-width:420px;
+  }
+  .svc-overlay-card .svc-white-btn{width:max-content}
+  .svc-overlay-title{font-size:36px}
+  .svc-overlay-card-inner{min-height:300px}
+}
+@media (min-width:1024px){
+  .svc-overlay-img{height:800px}
+  .svc-overlay-card{width:35%;max-width:none}
+}
+@media (min-width:640px) and (max-width:767px){
+  .svc-overlay-img{height:450px}
+  .svc-overlay-shade{display:block}
+  .svc-overlay-card{
+    position:absolute;
+    margin-top:0;
+    bottom:30px;
+    left:10px;
+    width:50%;
+  }
+  .svc-overlay-card .svc-white-btn{width:max-content}
+  .svc-overlay-title{font-size:28px}
+}
+.svc-cta-actions{
+  display:flex;
+  flex-direction:column;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.svc-cta-actions .svc-white-btn,
+.svc-cta-actions .svc-ghost-btn{
+  width:100%;
+}
+@media (min-width:768px){
+  .svc-cta-actions{
+    flex-direction:row;
+    align-items:center;
+  }
+  .svc-cta-actions .svc-white-btn,
+  .svc-cta-actions .svc-ghost-btn{
+    width:max-content;
+  }
+}
+a.svc-white-btn.red-arrow-btn,
+.svc-white-btn{
+  min-height:52px;
+  height:auto!important;
+  padding:16px 22px!important;
+  padding-right:52px!important;
+  line-height:1.35;
+  box-sizing:border-box;
+}
+a.svc-white-btn.red-arrow-btn:hover,
+a.svc-white-btn.red-arrow-btn:focus,
+.svc-white-btn:hover,
+.svc-white-btn:focus{
+  padding-left:26px!important;
+  padding-right:60px!important;
+}
+.svc-ghost-btn{
+  min-height:52px;
+  height:auto!important;
+  padding:16px 22px!important;
+  line-height:1.35;
+  box-sizing:border-box;
+}
+@media (max-width:767px){
+  .plus-icon1,
+  .plus-icon2{
+    display:none!important;
+  }
+  a.svc-white-btn.red-arrow-btn,
+  .svc-white-btn,
+  .svc-ghost-btn{
+    min-height:56px;
+    padding-top:18px!important;
+    padding-bottom:18px!important;
+    padding-left:22px!important;
+  }
+  a.svc-white-btn.red-arrow-btn,
+  .svc-white-btn{
+    padding-right:54px!important;
+  }
+}
 </style>
