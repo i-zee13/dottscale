@@ -24,7 +24,6 @@ return [
         'industry_services',
         'cta',
         'proof',
-        'growth',
         'faqs',
     ],
     'sections' => [
