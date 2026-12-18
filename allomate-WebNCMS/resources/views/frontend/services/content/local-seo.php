@@ -19,12 +19,12 @@ return [
         'connect',
         'strategy',
         'presence',
+        'see_action',
         'trust',
         'industry_services',
         'cta',
         'proof',
         'growth',
-        'see_action',
         'faqs',
     ],
     'sections' => [
