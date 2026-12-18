@@ -4,8 +4,10 @@
             <div class="bg-bodybg/10 border border-white/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.1)] backdrop-blur-[30px] rounded-[6px] p-5 md:p-8 flex flex-col gap-5 md:gap-6 relative h-full">
                 <div>
                     @include('frontend.services._shared.badge', ['label' => $s['badge'] ?? 'Trust First', 'tone' => 'light'])
-                    <h2 class="leading-tight capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary mb-3">{{ $s['h2'] }}</h2>
-                    <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 m-0">{{ $s['text'] ?? '' }}</p>
+                    <h2 class="leading-tight capitalize text-2xl md:text-3xl lg:text-4xl font-bold text-bodybg font-primary {{ !empty($s['text']) ? 'mb-3' : 'mb-0' }}">{{ $s['h2'] }}</h2>
+                    @if(!empty($s['text']))
+                    <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 m-0">{{ $s['text'] }}</p>
+                    @endif
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mt-auto">
                     @foreach(($s['points'] ?? []) as $pt)
