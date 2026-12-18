@@ -593,7 +593,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         </div>
                     </div>
                     <p data-raw-content="true" class="font-secondary font-normal text-sm sm:text-base text-bodybg/70">{{ $svc(0)->description }}</p>
-                    <div><a href="{{ $svcHref(0) }}" title="{{ $svcTitle(0) }}" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
+                    <div class="w-full flex justify-end xl:justify-start"><a href="{{ $svcHref(0) }}" title="{{ $svcTitle(0) }}" class="group bg-bodybg rounded-[6px] w-[40px] h-[40px] flex items-center justify-center hover:w-[70px] focus:w-[70px] transition-all duration-300 ease-in-out">{!! $arrow !!}</a></div>
                 </div>
             </div>
             @endif
