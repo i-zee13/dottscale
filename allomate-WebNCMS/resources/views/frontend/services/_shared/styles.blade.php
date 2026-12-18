@@ -184,6 +184,11 @@
   .svc-overlay-card .svc-white-btn{width:max-content}
   .svc-overlay-title{font-size:28px}
 }
+.svc-trust-points{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:640px){
+  .svc-trust-points{grid-template-columns:1fr 1fr;gap:16px}
+  .svc-trust-point-full{grid-column:1 / -1}
+}
 .svc-cta-actions{
   display:flex;
   flex-direction:column;

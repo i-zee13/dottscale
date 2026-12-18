@@ -1,6 +1,48 @@
-{{-- small-card: 6 industry SEO-style --}}
+{{-- small-card: industry SEO — text cards or image cards --}}
+@php $textMode = !empty($s['mode']) && $s['mode'] === 'text'; @endphp
 <section class="py-5 md:py-10">
     <div class="container mx-auto px-3 sm:px-4">
+        @if($textMode)
+        <div class="w-full">
+            <div class="text-center mb-8 md:mb-10 max-w-3xl mx-auto">
+                <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl mb-3 text-bodybg">{{ $s['h2'] }}</h2>
+                @if(!empty($s['text']))
+                <p class="font-secondary text-sm sm:text-base text-bodybg/70 m-0">{{ $s['text'] }}</p>
+                @endif
+            </div>
+            <div class="svc-ind-text-grid">
+                @foreach(($s['cards'] ?? []) as $card)
+                <div class="svc-ind-text-card relative">
+                    @include('frontend.services._shared.plus')
+                    <h3 class="font-primary font-bold text-base md:text-lg m-0 mb-2" style="color:#0B1B33;">{{ $card['title'] }}</h3>
+                    <p class="font-secondary text-sm m-0" style="color:#5A6578;">{{ $card['text'] ?? '' }}</p>
+                </div>
+                @endforeach
+            </div>
+            @if(!empty($s['footer']))
+            <p class="font-secondary text-sm sm:text-base text-bodybg/70 text-center mt-8 md:mt-10 m-0">{!! $s['footer'] !!}</p>
+            @endif
+        </div>
+        <style>
+        .svc-ind-text-grid{display:grid;grid-template-columns:1fr;gap:16px}
+        @media (min-width:640px){
+          .svc-ind-text-grid{grid-template-columns:1fr 1fr;gap:18px}
+        }
+        @media (min-width:1024px){
+          .svc-ind-text-grid{grid-template-columns:1fr 1fr 1fr;gap:20px}
+        }
+        .svc-ind-text-card{
+          background:#fff;
+          border-radius:10px;
+          padding:22px 36px 22px 26px;
+          box-sizing:border-box;
+          height:100%;
+          border-left:4px solid #FFB237;
+          box-shadow:0 8px 28px rgba(0,0,0,.18);
+        }
+        .svc-ind-text-card .plus-icon2{fill:#FFB237;color:#FFB237;opacity:1}
+        </style>
+        @else
         <div class="w-full rounded-[16px] border border-white/10 bg-bodybg/10 shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] backdrop-blur-[30px] p-6 sm:p-8 md:p-12 box-border">
             <div class="text-center mb-8 md:mb-12 max-w-3xl mx-auto">
                 <h2 class="font-primary font-bold text-xl sm:text-2xl md:text-3xl uppercase tracking-wide mb-3 text-bodybg">{{ $s['h2'] }}</h2>
@@ -12,7 +54,7 @@
                     <h3 class="font-primary font-bold text-sm md:text-base uppercase tracking-wide mb-3 text-bodybg">{{ $card['title'] }}</h3>
                     <div class="relative w-full mb-2 overflow-hidden rounded-[14px]">
                         @if(!empty($card['image']))
-                        <img src="{{ $card['image'] }}" alt="{{ $card['title'] }}" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[14px]" width="640" height="360" style="border-radius:14px;">
+                        <img src="{{ $card['image'] }}" alt="{{ $card['image_alt'] ?? $card['title'] }}" class="w-full h-[160px] sm:h-[180px] object-cover rounded-[14px]" width="640" height="360" style="border-radius:14px;">
                         @else
                         <div class="svc-ph w-full h-[160px] sm:h-[180px] rounded-[14px]"><!-- SLOT: {{ $card['image_slot'] ?? ('Industry '.($i+1)) }} -->{{ $card['image_slot'] ?? $card['title'] }}</div>
                         @endif
@@ -23,5 +65,6 @@
                 @endforeach
             </div>
         </div>
+        @endif
     </div>
 </section>

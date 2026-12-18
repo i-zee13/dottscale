@@ -9,9 +9,9 @@
                     <p class="font-secondary font-normal text-sm md:text-base text-bodybg/70 m-0">{{ $s['text'] }}</p>
                     @endif
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mt-auto">
+                <div class="svc-trust-points mt-auto">
                     @foreach(($s['points'] ?? []) as $pt)
-                    <div class="svc-hover-card rounded-[6px] bg-bodybg/10 p-3 md:p-4" style="border:0.5px solid #FFB237">
+                    <div class="svc-hover-card svc-trust-point rounded-[6px] bg-bodybg/10 p-3 md:p-4{{ $loop->last ? ' svc-trust-point-full' : '' }}" style="border:0.5px solid #FFB237">
                         <h3 class="text-base md:text-lg text-bodybg font-semibold mb-1.5 md:mb-2">{{ $pt['title'] }}</h3>
                         <p class="font-secondary font-normal text-sm text-bodybg/70 m-0">{{ $pt['text'] }}</p>
                     </div>
