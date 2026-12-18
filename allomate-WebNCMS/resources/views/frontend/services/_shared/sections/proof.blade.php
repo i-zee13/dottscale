@@ -1,5 +1,5 @@
 <section class="py-5 md:py-10 home-video-3-section">
-    <div class="container mx-auto px-4 sm:px-5 md:px-6">
+    <div class="container mx-auto px-3 sm:px-4">
         <div class="w-full md:w-[70%] lg:w-[60%] m-auto text-center mb-3 md:mb-8 flex items-center justify-center flex-col">
             @include('frontend.services._shared.badge', ['label' => $s['badge'] ?? 'Built Around Real Business Needs'])
             <h2 class="capitalize text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-1.5 md:mb-3">{{ $s['h2'] }}</h2>

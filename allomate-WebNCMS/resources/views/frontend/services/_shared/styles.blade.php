@@ -1,20 +1,23 @@
 <style>
-.home-video-3-section .container{max-width:100%;box-sizing:border-box}
-.proof-bento{width:100%;max-width:100%;box-sizing:border-box;min-width:0}
+.proof-bento{box-sizing:border-box;min-width:0}
 @media (min-width:1024px){
   .proof-bento{
-    grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1fr);
-    grid-template-rows:200px 1fr;
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr;
     height:500px;
+    gap:24px;
     grid-template-areas:
       "statL mid imgR"
       "imgL mid statR";
   }
-  .proof-stat-left{grid-area:statL;order:unset!important;min-width:0}
-  .proof-img-left{grid-area:imgL;order:unset!important;height:100%;min-width:0}
+  .proof-stat-left,.proof-img-left,.proof-img-right,.proof-stat-right{
+    order:unset!important;min-width:0;height:100%;overflow:hidden;
+  }
+  .proof-stat-left{grid-area:statL}
+  .proof-img-left{grid-area:imgL}
   .proof-mid{grid-area:mid;order:unset!important;height:100%;min-width:0}
-  .proof-img-right{grid-area:imgR;order:unset!important;height:100%;min-width:0}
-  .proof-stat-right{grid-area:statR;order:unset!important;min-width:0}
+  .proof-img-right{grid-area:imgR}
+  .proof-stat-right{grid-area:statR}
 }
 .svc-hover-card{
   transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease;
