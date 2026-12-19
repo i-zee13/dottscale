@@ -1,3 +1,42 @@
+@if(($s['layout'] ?? '') === 'split')
+<section class="py-5 md:py-10">
+    <div class="container mx-auto px-3 sm:px-4">
+        <div class="svc-faq-split">
+            <div class="svc-faq-split-copy">
+                @include('frontend.services._shared.badge', ['label' => $s['badge'] ?? 'FAQ'])
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white font-primary mb-2">{{ $s['h2'] ?? 'Frequently Asked Question' }}</h2>
+                @if(!empty($s['text']))
+                <p class="font-secondary font-normal text-sm sm:text-base text-bodybg/70 mb-4 md:mb-5">{{ $s['text'] }}</p>
+                @endif
+                @if(!empty($s['cta']))
+                <a href="{{ $s['cta_href'] ?? '#svc-contact' }}" title="{{ $s['cta'] }}" class="svc-white-btn red-arrow-btn group bg-bodybg text-primary rounded-[6px] inline-flex items-center justify-center transition-all duration-300">{{ $s['cta'] }}</a>
+                @endif
+            </div>
+            <div class="svc-faq-split-list faq">
+                @foreach(($s['items'] ?? []) as $faq)
+                <div class="faq-item {{ $loop->first ? 'active' : '' }} bg-bodybg/10 border border-white/10 rounded-[6px] px-4">
+                    <button type="button" class="faq-question w-full flex justify-between items-center gap-3 py-4 text-left font-primary text-bodybg text-sm sm:text-base md:text-lg">
+                        <span>{{ $faq['q'] }}</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" class="shrink-0"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                    </button>
+                    <div class="faq-content"><p class="font-secondary text-sm text-bodybg/70 pb-4 m-0">{{ $faq['a'] }}</p></div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+.svc-faq-split{display:flex;flex-direction:column;gap:24px}
+.svc-faq-split-copy,.svc-faq-split-list{width:100%;min-width:0}
+.svc-faq-split-list{display:flex;flex-direction:column;gap:10px}
+@media (min-width:900px){
+  .svc-faq-split{flex-direction:row;align-items:flex-start;gap:40px}
+  .svc-faq-split-copy{width:38%;flex:0 0 38%;padding-top:8px}
+  .svc-faq-split-list{width:62%;flex:1}
+}
+</style>
+@else
 <section class="py-5 md:py-10">
     <div class="container mx-auto px-3 sm:px-4">
         <div class="mb-6 md:mb-8 max-w-3xl">
@@ -96,3 +135,4 @@
   .svc-faq-list-card .faq{overflow:auto}
 }
 </style>
+@endif

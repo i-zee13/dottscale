@@ -1,15 +1,26 @@
 <section class="py-5 md:py-10">
     <div class="container mx-auto px-3 sm:px-4">
-        <div class="text-center mb-6 md:mb-10">
-            <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl mb-2"><span class="text-bodybg">{{ $s['h2_a'] ?? 'Tools' }}</span> <span style="color:#FFB237;">{{ $s['h2_b'] ?? 'Powering Our Work' }}</span></h2>
-            <p class="font-secondary text-sm sm:text-base text-bodybg/70 m-0">{{ $s['text'] ?? '' }}</p>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 md:gap-4">
-            @foreach(($s['items'] ?? []) as $item)
-            <div class="svc-hover-card bg-bodybg/10 border border-white/10 rounded-[6px] p-4 flex flex-col items-center justify-center text-center min-h-[90px]">
-                <p class="m-0 font-primary text-sm font-semibold text-bodybg">{{ $item }}</p>
+        <div class="rounded-[16px] border border-white/10 bg-bodybg/10 backdrop-blur-[30px] shadow-[inset_0_0_50px_rgba(255,255,255,0.06)] p-6 sm:p-8 md:p-12">
+            <div class="text-center mb-6 md:mb-10 max-w-2xl mx-auto">
+                <h2 class="font-primary font-bold text-2xl sm:text-3xl md:text-4xl mb-2"><span class="text-bodybg">{{ $s['h2_a'] ?? 'Tools' }}</span> <span style="color:#FFB237;">{{ $s['h2_b'] ?? 'Powering Our Work' }}</span></h2>
+                <p class="font-secondary text-sm sm:text-base text-bodybg/70 m-0">{{ $s['text'] ?? '' }}</p>
             </div>
-            @endforeach
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4">
+                @foreach(($s['items'] ?? []) as $item)
+                @php $label = is_array($item) ? ($item['name'] ?? '') : $item; $letter = is_array($item) ? ($item['letter'] ?? strtoupper(substr($label, 0, 1))) : strtoupper(substr($label, 0, 1)); $icon = is_array($item) ? ($item['icon'] ?? null) : null; @endphp
+                <div class="svc-hover-card inline-flex items-center gap-3 rounded-[10px] border border-white/10 bg-bodybg/10 backdrop-blur-[20px] px-4 py-3 min-w-[160px]">
+                    <span class="w-8 h-8 rounded-[6px] flex items-center justify-center text-xs font-bold" style="background:rgba(255,178,55,0.2);color:#FFB237;">
+                        @if($icon)
+                        <img src="{{ $icon }}" alt="" width="18" height="18" class="w-[18px] h-[18px] object-contain">
+                        @else
+                        {{ $letter }}
+                        @endif
+                    </span>
+                    <span class="w-px h-6 bg-white/15"></span>
+                    <span class="font-primary text-sm text-bodybg whitespace-nowrap">{{ $label }}</span>
+                </div>
+                @endforeach
+            </div>
         </div>
     </div>
 </section>
